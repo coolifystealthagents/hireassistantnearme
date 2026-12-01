@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, type FormEvent } from "react";
+import { positionOptions, referralSourceOptions } from "../contact-options";
 
 type Props = { endpoint?: string; encoding?: "json" | "form" };
 type LeadPayload = Record<string, string>;
@@ -46,9 +47,12 @@ export default function StandardContactForm({ endpoint = "/api/contact", encodin
       <label><span>Work email</span><input type="email" name="email" autoComplete="email" required /></label>
       <label><span>Phone</span><input type="tel" name="phone" autoComplete="tel" required /></label>
       <label className="wide"><span>Company</span><input name="company" autoComplete="organization" /></label>
+      <label className="wide"><span>Website URL <small>Optional</small></span><input type="url" name="businessWebsite" autoComplete="url" inputMode="url" maxLength={500} placeholder="https://example.com" /></label>
       <label><span>Team size</span><select name="teamSize" required defaultValue=""><option value="" disabled>Select one</option><option>Just me</option><option>2 to 10</option><option>11 to 50</option><option>51 or more</option></select></label>
       <label><span>Primary support area</span><select name="supportArea" required defaultValue=""><option value="" disabled>Select one</option><option>Executive and administrative</option><option>Customer support</option><option>Sales and CRM operations</option><option>Research and content support</option><option>Other recurring operations</option></select></label>
-      <label className="wide"><span>What would you like the assistant to own?</span><textarea name="message" rows={5} required placeholder="Describe the recurring work, systems, schedule, and approval points." /></label>
+      <label><span>Number of positions</span><select name="positions" required defaultValue=""><option value="" disabled>Select one</option>{positionOptions.map((option) => <option value={option.value} key={option.value}>{option.label}</option>)}</select></label>
+      <label><span>How did you hear about us?</span><select name="referralSource" required defaultValue=""><option value="" disabled>Select one</option>{referralSourceOptions.map((option) => <option value={option.value} key={option.value}>{option.label}</option>)}</select></label>
+      <label className="wide"><span>What would you like the assistant to own?</span><textarea name="message" rows={5} maxLength={4000} required placeholder="Describe the recurring work, systems, schedule, and approval points." /></label>
     </div>
     <label className="consent-row"><input type="checkbox" name="consent" value="yes" required /><span>I agree to be contacted about this request. I understand this is a remote staffing conversation, not a local job application.</span></label>
     <div className="form-action"><button type="submit" className="submit-button" disabled={busy}>{busy ? "Sending..." : "Continue to scheduling"}</button><p aria-live="polite" role="status">{status}</p></div>

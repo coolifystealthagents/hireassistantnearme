@@ -21,6 +21,7 @@ html, body { overflow-x: clip !important; }
 @keyframes site-review-loop { to { transform: translateX(calc(-50% - 7px)); } }
 .sa-testimonials .sa-testimonial-track { animation: site-review-loop 100s linear infinite !important; }
 .sa-testimonials .sa-testimonial-viewport { overflow-x: hidden !important; scroll-snap-type: none; }
+.sa-testimonial-viewport:hover .sa-testimonial-track,
 .sa-testimonial-viewport:focus-within .sa-testimonial-track { animation-play-state: paused !important; }
 @media(prefers-reduced-motion:reduce) {
   .sa-testimonials .sa-testimonial-track { animation: none !important; transform: none !important; }

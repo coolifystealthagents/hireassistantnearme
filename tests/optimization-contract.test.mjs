@@ -188,9 +188,11 @@ test('contact form classes are styled and service hero images are unique with in
     assert.match(css, new RegExp(`\\.${className}(?:[,{.:])`));
   }
   const servicePage = read('app/services/[slug]/page.tsx');
-  const imagePaths = [...servicePage.matchAll(/src: '([^']+)'/g)].map((match) => match[1]);
+  const serviceMedia = read('app/service-media.ts');
+  const imagePaths = [...serviceMedia.matchAll(/^  '[^']+': \{ src: '([^']+)'/gm)].map((match) => match[1]);
   assert.equal(imagePaths.length, 10);
   assert.equal(new Set(imagePaths).size, 10);
+  assert.match(servicePage, /serviceMediaFor\(slug\)/);
   assert.match(servicePage, /width=\{image\.width\} height=\{image\.height\}/);
   assert.equal((servicePage.match(/^  '[^']+': \[[^\n]+\],$/gm) || []).length, 10);
   assert.match(servicePage, /relatedServiceSlugs\[slug\]/);
@@ -306,7 +308,7 @@ test('testimonial rail loops the same ten sourced reviews with keyboard and redu
   assert.match(css, /animation:none/);
   const motionCss = read('app/site-chrome-fixes.css');
   assert.match(motionCss, /animation: site-review-loop 100s linear infinite/);
-  assert.match(motionCss, /:focus-within[\s\S]*animation-play-state: paused/);
+  assert.match(motionCss, /:hover[\s\S]*:focus-within[\s\S]*animation-play-state: paused/);
   assert.match(motionCss, /prefers-reduced-motion:reduce/);
   assert.match(motionCss, /data-review-copy/);
   assert.match(systemCss, /height:auto;min-height:196px/);

@@ -1,6 +1,7 @@
 import { after, NextRequest, NextResponse } from 'next/server';
 import { isIP } from 'node:net';
 import { sendLeadFallbackToMattermost } from '../../lib/lead-fallback-mattermost';
+import { positionOptions, referralSourceOptions } from '../../contact-options';
 
 const MAX_BODY_BYTES = 64_000;
 const MAX_FIELD_LENGTH = 4_000;
@@ -9,9 +10,21 @@ const WINDOW_MS = 15 * 60_000;
 const MAX_RATE_KEYS = 5_000;
 const CANONICAL_ORIGIN = 'https://hireassistantnearme.com';
 const attempts = new Map<string, number[]>();
+const positionValues = new Set<string>(positionOptions.map((option) => option.value));
+const referralSourceValues = new Set<string>(referralSourceOptions.map((option) => option.value));
 
 function text(form: URLSearchParams, key: string, max = MAX_FIELD_LENGTH) {
   return (form.get(key) || '').trim().slice(0, max);
+}
+
+function validBusinessWebsite(value: string) {
+  if (!value) return true;
+  try {
+    const url = new URL(value);
+    return (url.protocol === 'https:' || url.protocol === 'http:') && Boolean(url.hostname);
+  } catch {
+    return false;
+  }
 }
 
 function errorPage(status: number) {
@@ -95,7 +108,7 @@ export async function POST(request: NextRequest) {
   if (new TextEncoder().encode(body).byteLength > MAX_BODY_BYTES) return errorPage(413);
   const form = new URLSearchParams(body);
 
-  if (text(form, 'websiteConfirm') || text(form, 'website_confirm') || text(form, 'website_url') || text(form, 'company_homepage')) return errorPage(400);
+  if (text(form, 'websiteConfirm') || text(form, 'website_confirm') || text(form, 'company_homepage')) return errorPage(400);
   if (text(form, 'consent', 10) !== 'yes') return errorPage(422);
 
   const first = text(form, 'firstName', 100);
@@ -104,10 +117,13 @@ export async function POST(request: NextRequest) {
   const email = text(form, 'email', 320).toLowerCase();
   const phone = text(form, 'phone', 100);
   const business = text(form, 'company', 300);
+  const businessWebsite = text(form, 'businessWebsite', 500);
   const teamSize = text(form, 'teamSize', 100);
   const supportArea = text(form, 'supportArea', 200);
+  const positions = text(form, 'positions', 100);
+  const referralSource = text(form, 'referralSource', 200);
   const requestMessage = text(form, 'message');
-  if (!name || !email || !EMAIL_RE.test(email) || !phone || !teamSize || !supportArea || !requestMessage) return errorPage(422);
+  if (!name || !email || !EMAIL_RE.test(email) || !phone || !teamSize || !supportArea || !positionValues.has(positions) || !referralSourceValues.has(referralSource) || !requestMessage || !validBusinessWebsite(businessWebsite)) return errorPage(422);
   if (limited(`email:${email}`, 3)) return errorPage(429);
   const clientLimit = clientKey(request);
   if (limited(clientLimit.key, clientLimit.max)) return errorPage(429);
@@ -116,6 +132,9 @@ export async function POST(request: NextRequest) {
   const message = [
     `Team size: ${teamSize}`,
     `Primary support area: ${supportArea}`,
+    `Positions sought: ${positions}`,
+    `Referral source: ${referralSource}`,
+    ...(businessWebsite ? [`Website: ${businessWebsite}`] : []),
     requestMessage,
   ].join('\n');
   const clientEventId = crypto.randomUUID();
@@ -124,8 +143,10 @@ export async function POST(request: NextRequest) {
     email,
     phone,
     company_name: business,
+    website_url: businessWebsite,
+    positions_sought: positions,
     message,
-    how_they_heard: 'Website contact form',
+    how_they_heard: referralSource,
     client_event_id: clientEventId,
     attribution: {
       source_page: pageUrl,
@@ -157,10 +178,11 @@ export async function POST(request: NextRequest) {
     email,
     phone,
     business,
+    website: businessWebsite,
     message,
     companySize: teamSize,
-    positions: supportArea,
-    referral: 'Website contact form',
+    positions,
+    referral: referralSource,
     pageUrl,
     userAgent: request.headers.get('user-agent') || '',
   });

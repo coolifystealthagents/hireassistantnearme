@@ -4,19 +4,7 @@ import { CTA, Footer, Header, JsonLd } from '../../components';
 import { site } from '../../data';
 import { fleetServices } from '../../fleet-data';
 import { serviceDetails } from '../../service-content';
-
-const serviceImages: Record<string, { src: string; alt: string; width: number; height: number }> = {
-  'executive-assistance': { src: '/images/assistant-maya.jpg', alt: 'Portrait of a remote assistant at a workspace', width: 800, height: 1200 },
-  'calendar-and-inbox-support': { src: '/images/calendar-assistant.jpg', alt: 'Remote assistant reviewing calendar information on a laptop', width: 1400, height: 933 },
-  'customer-service-assistance': { src: '/images/aug20-blog-support-escalations.webp', alt: 'Editorial illustration of a customer-support escalation workflow', width: 1024, height: 1024 },
-  'sales-administrative-support': { src: '/images/aug20-blog-crm-cleanup.webp', alt: 'Editorial illustration of CRM record cleanup', width: 1024, height: 1024 },
-  'ecommerce-assistance': { src: '/images/aug20-blog-order-exceptions.webp', alt: 'Editorial illustration of an ecommerce order exception queue', width: 1024, height: 1024 },
-  'real-estate-assistance': { src: '/images/aug20-blog-listing-admin.webp', alt: 'Editorial illustration of real-estate listing administration', width: 1024, height: 1024 },
-  'marketing-coordination': { src: '/images/aug20-blog-content-calendar.webp', alt: 'Editorial illustration of a marketing content calendar', width: 1024, height: 1024 },
-  'bookkeeping-administration': { src: '/images/aug20-blog-invoice-followup.webp', alt: 'Editorial illustration of an invoice follow-up workflow', width: 1024, height: 1024 },
-  'recruitment-assistance': { src: '/images/aug21-blog-interview-notes.webp', alt: 'Editorial illustration of structured interview notes', width: 1536, height: 1024 },
-  'project-coordination': { src: '/images/aug20-blog-meeting-notes.webp', alt: 'Editorial illustration of project meeting notes and actions', width: 1024, height: 1024 },
-};
+import { serviceMediaFor } from '../../service-media';
 
 const relatedServiceSlugs: Record<string, string[]> = {
   'executive-assistance': ['calendar-and-inbox-support', 'project-coordination', 'recruitment-assistance'],
@@ -41,7 +29,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     title: service.title,
     description: service.desc,
     alternates: { canonical: `${site.url}/services/${slug}` },
-    openGraph: { title: service.title, description: service.desc, url: `${site.url}/services/${slug}`, images: [serviceImages[slug]?.src || '/images/local-team.jpg'] },
+    openGraph: { title: service.title, description: service.desc, url: `${site.url}/services/${slug}`, images: [serviceMediaFor(slug).src] },
   };
 }
 
@@ -50,7 +38,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
   const service = fleetServices.find((item) => item.slug === slug);
   const detail = serviceDetails[slug];
   if (!service || !detail) notFound();
-  const image = serviceImages[slug];
+  const image = serviceMediaFor(slug);
   const related = (relatedServiceSlugs[slug] || [])
     .map((relatedSlug) => fleetServices.find((item) => item.slug === relatedSlug))
     .filter((item): item is (typeof fleetServices)[number] => Boolean(item));
@@ -69,6 +57,8 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
       <article><span>Reviewable work</span><h3>Outputs to expect</h3><ul>{detail.outputs.map((item) => <li key={item}>{item}</li>)}</ul></article>
       <article><span>Owner review</span><h3>Quality checks</h3><ul>{detail.quality.map((item) => <li key={item}>{item}</li>)}</ul></article>
     </div></div></section>
+
+    <section className="service-workflow-band"><div className="container service-workflow-grid"><figure className="service-workflow-visual"><img src={image.workflow.src} alt={image.workflow.alt} width={image.workflow.width} height={image.workflow.height} loading="lazy" /><figcaption>Build the lane around visible work, a named reviewer, and a repeatable handoff.</figcaption></figure><div className="service-workflow-copy"><p className="eyebrow light">From brief to reviewed output</p><h2>Make the handoff visible before adding access.</h2><div className="service-workflow-steps"><article><span>Input</span><h3>Name the starting material</h3><p>{detail.inputs[0]}</p></article><article><span>Prepared work</span><h3>Define what comes back</h3><p>{detail.outputs[0]}</p></article><article><span>Owner check</span><h3>Keep a review rule</h3><p>{detail.quality[0]}</p></article></div></div></div></section>
 
     <section className="service-fit-section"><div className="container service-fit-grid"><div className="service-fit-copy"><p className="eyebrow light">Remote versus local</p><h2>Use remote support for tool-based preparation.</h2><p>In this role, the remote lane can cover {service.tasks[0].toLowerCase()}. The accountable owner still controls {service.controls[0].toLowerCase()}.</p><a className="text-link light-link" href="/compare/local-vs-remote-assistant">Read the local versus remote comparison →</a></div><div className="service-fit-board"><article><span>Good remote lane</span><ul>{service.tasks.map((item) => <li key={item}>{item}</li>)}</ul></article><article><span>Owner controls</span><ul>{service.controls.map((item) => <li key={item}>{item}</li>)}</ul></article></div></div></section>
 

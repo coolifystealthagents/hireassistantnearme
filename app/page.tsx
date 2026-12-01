@@ -22,9 +22,14 @@ export default function Home() {
           <p className="eyebrow">Philippines-based remote support</p>
           <h1>Find an assistant who fits your workday.</h1>
           <p className="hero-deck">Keep in-person work with your local team. Give repeat online work a clear owner, documented boundaries, and hours that fit your workday.</p>
+          <ol className="hero-role-path" aria-label="Build a focused assistant role">
+            <li><span>Work</span><b>Name the repeated work</b></li>
+            <li><span>Boundary</span><b>Mark the decisions you keep</b></li>
+            <li><span>Review</span><b>Set the review rhythm</b></li>
+          </ol>
           <div className="hero-actions">
             <a className="btn primary" href="/contact-us" id="cta-page-action-1">Build my role brief</a>
-            <a className="text-link" href="/services" id="cta-page-action-2">Explore role plans <span>↗</span></a>
+            <a className="text-link" href="#roles" id="cta-page-action-2">See common starting lanes <span>↓</span></a>
           </div>
         </div>
         <figure className="hero-visual editorial-hero-media">

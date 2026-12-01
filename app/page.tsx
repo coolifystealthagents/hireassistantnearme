@@ -54,7 +54,7 @@ export default function Home() {
         <div className="section-heading"><div><p className="eyebrow">Choose the lane, then the person</p><h2>Give recurring work a clear edge.</h2></div><p>A tighter brief makes screening, onboarding, and review easier. Start with one workstream and add responsibility only when the handoff is working.</p></div>
         <div className="role-grid editorial-role-grid">
           {roleDetails.map((role, index) => <article className="role-card editorial-role-card" key={role.title}>
-            <figure><img src={role.image} alt={role.alt} width={role.width} height={role.height} loading="lazy" /></figure>
+            <figure><img src={role.image} alt={role.alt} width={role.width} height={role.height} loading="lazy" decoding="async" /></figure>
             <header><small>{role.fit}</small><span>{role.signal}</span></header>
             <div className="role-body"><h3>{role.title}</h3><p>{role.note}</p><a id={`cta-home-role-add-${index}`} href="/contact-us">Add this lane to my brief <span>→</span></a></div>
           </article>)}

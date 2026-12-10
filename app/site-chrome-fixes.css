@@ -17,14 +17,15 @@ html, body { overflow-x: clip !important; }
 
 [data-site-footer] > div > .site-parent-company { width:100%; }
 
-/* Loop the existing review cards without altering their layout or text. */
-@keyframes site-review-loop { to { transform: translateX(calc(-50% - 7px)); } }
-.sa-testimonials .sa-testimonial-track { animation: site-review-loop 100s linear infinite !important; }
-.sa-testimonials .sa-testimonial-viewport { overflow-x: hidden !important; scroll-snap-type: none; }
-.sa-testimonial-viewport:hover .sa-testimonial-track,
-.sa-testimonial-viewport:focus-within .sa-testimonial-track { animation-play-state: paused !important; }
+/* Reviews remain still until a visitor scrolls or uses the explicit controls. */
+.sa-testimonials .sa-testimonial-track { animation:none !important; transform:none !important; }
+.sa-testimonials .sa-testimonial-viewport { overflow-x:auto !important; scroll-snap-type:x mandatory; scroll-behavior:smooth; }
+.sa-testimonial-meta,.sa-testimonial-footer,.sa-testimonial-controls{display:flex;align-items:center}
+.sa-testimonial-meta{gap:14px}.sa-testimonial-meta>span{color:inherit;font-size:12px;font-weight:850;font-variant-numeric:tabular-nums}
+.sa-testimonial-footer{justify-content:space-between;gap:18px;margin-top:12px}.sa-testimonial-footer .sa-testimonial-hint{margin:0}
+.sa-testimonial-controls{flex:0 0 auto;gap:8px}.sa-testimonial-controls button{min-height:42px;padding:8px 13px;border:1px solid currentColor;border-radius:999px;background:transparent;color:inherit;font:inherit;font-size:12px;font-weight:850;cursor:pointer}.sa-testimonial-controls button:hover{background:rgba(127,127,127,.12)}.sa-testimonial-controls button:focus-visible{outline:3px solid #f0bc78;outline-offset:3px}
+@media(max-width:680px){.sa-testimonial-footer{align-items:flex-start;flex-direction:column}.sa-testimonial-controls{width:100%}.sa-testimonial-controls button{flex:1}.sa-testimonial-heading{align-items:flex-start}.sa-testimonial-meta{align-items:flex-end;flex-direction:column;gap:4px}}
 @media(prefers-reduced-motion:reduce) {
   .sa-testimonials .sa-testimonial-track { animation: none !important; transform: none !important; }
-  .sa-testimonials .sa-testimonial-viewport { overflow-x: auto !important; }
-  [data-review-copy="true"] { display:none; }
+  .sa-testimonials .sa-testimonial-viewport { overflow-x: auto !important; scroll-behavior:auto; }
 }

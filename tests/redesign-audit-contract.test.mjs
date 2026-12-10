@@ -52,13 +52,15 @@ test('homepage opening exposes a directed three-step role-building path', () => 
   assert.match(homepage, /href="#roles"/);
 });
 
-test('review rail remains automatic, pausable, keyboard accessible, and motion safe', () => {
+test('review rail is user-controlled, keyboard accessible, and motion safe', () => {
   const rail = read('app/booking-components.tsx');
   const css = read('app/site-chrome-fixes.css');
-  assert.match(rail, /Reviews scroll automatically/);
-  assert.match(rail, /tabIndex=\{index < stealthAgentsReviews\.length \? 0 : -1\}/);
-  assert.match(css, /animation: site-review-loop 100s linear infinite/);
-  assert.match(css, /:hover[\s\S]*:focus-within[\s\S]*animation-play-state: paused/);
+  assert.match(rail, /Reviews move only when you choose/);
+  assert.match(rail, /Show previous review/);
+  assert.match(rail, /Show next review/);
+  assert.match(rail, /data-review-index=\{index\}/);
+  assert.doesNotMatch(css, /site-review-loop/);
+  assert.match(css, /animation:none !important/);
   assert.match(css, /prefers-reduced-motion:reduce/);
 });
 

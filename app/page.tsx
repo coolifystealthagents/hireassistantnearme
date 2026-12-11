@@ -33,7 +33,14 @@ export default function Home() {
           </div>
         </div>
         <figure className="hero-visual editorial-hero-media">
-          <img src="/images/marketing/distributed-operations-office.jpg" alt="A team working across shared desks in a professional office" width="1200" height="800"/>
+          <picture>
+            <source
+              type="image/webp"
+              srcSet="/images/marketing/responsive/distributed-operations-office-480.webp 480w, /images/marketing/responsive/distributed-operations-office-768.webp 768w, /images/marketing/responsive/distributed-operations-office-1200.webp 1200w"
+              sizes="(max-width: 720px) calc(100vw - 28px), (max-width: 1100px) calc(100vw - 48px), 560px"
+            />
+            <img src="/images/marketing/distributed-operations-office.jpg" alt="A team working across shared desks in a professional office" width="1200" height="800" fetchPriority="high"/>
+          </picture>
           <figcaption>Start with the work: the tools, handoffs, decisions, and review rhythm.</figcaption>
         </figure>
         <div className="hero-proof" aria-label="Service boundaries">
@@ -54,7 +61,14 @@ export default function Home() {
         <div className="section-heading"><div><p className="eyebrow">Choose the lane, then the person</p><h2>Give recurring work a clear edge.</h2></div><p>A tighter brief makes screening, onboarding, and review easier. Start with one workstream and add responsibility only when the handoff is working.</p></div>
         <div className="role-grid editorial-role-grid">
           {roleDetails.map((role, index) => <article className="role-card editorial-role-card" key={role.title}>
-            <figure><img src={role.image} alt={role.alt} width={role.width} height={role.height} loading="lazy" decoding="async" /></figure>
+            <figure><picture>
+              <source
+                type="image/webp"
+                srcSet={`${role.image.replace('.jpg', '-480.webp').replace('/marketing/', '/marketing/responsive/')} 480w, ${role.image.replace('.jpg', '-768.webp').replace('/marketing/', '/marketing/responsive/')} 768w, ${role.image.replace('.jpg', '-1200.webp').replace('/marketing/', '/marketing/responsive/')} 1200w`}
+                sizes="(max-width: 760px) calc(100vw - 28px), (max-width: 1040px) calc(50vw - 36px), 378px"
+              />
+              <img src={role.image} alt={role.alt} width={role.width} height={role.height} loading="lazy" decoding="async" />
+            </picture></figure>
             <header><small>{role.fit}</small><span>{role.signal}</span></header>
             <div className="role-body"><h3>{role.title}</h3><p>{role.note}</p><a id={`cta-home-role-add-${index}`} href="/contact-us">Add this lane to my brief <span>→</span></a></div>
           </article>)}

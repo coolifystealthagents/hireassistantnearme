@@ -74,6 +74,24 @@ test('lead form collects website, positions, and referral source with shared exp
   assert.match(options, /export const referralSourceOptions/);
 });
 
+test('shared metadata supplies a large social image to homepage and inherited routes', () => {
+  const layout = read('app/layout.tsx');
+  assert.match(layout, /openGraph:[\s\S]*images: \[\{[\s\S]*distributed-operations-office\.jpg[\s\S]*width: 1200[\s\S]*height: 800/);
+  assert.match(layout, /twitter:[\s\S]*card: 'summary_large_image'[\s\S]*images: \['\/images\/marketing\/distributed-operations-office\.jpg'\]/);
+  assert.ok(existsSync(join(root, 'public/images/marketing/distributed-operations-office.jpg')));
+});
+
+test('homepage audit colors avoid the known sub-AA contrast values', () => {
+  const globals = read('app/globals.css');
+  const system = read('app/site-system.css');
+  assert.match(globals, /--coral:#b64835/);
+  assert.match(globals, /--muted:#4f5d55/);
+  assert.doesNotMatch(globals, /\.board-row small\{color:#747d77/);
+  assert.doesNotMatch(system, /editorial-role-card>header span\{color:#647168/);
+  assert.match(system, /editorial-brief-section \.brief-copy \.eyebrow\{color:#873528/);
+  assert.match(system, /editorial-brief-steps>article>span\{[^}]*color:#873528/);
+});
+
 test('lead ingestion validates and preserves legitimate website, position, and referral data', () => {
   const api = read('app/api/contact/route.ts');
   const fallback = read('app/lib/lead-fallback-mattermost.ts');

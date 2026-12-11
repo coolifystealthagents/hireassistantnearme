@@ -13,8 +13,25 @@ export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: { default: 'Hire Assistant Near Me | Filipino remote assistants', template: '%s | Hire Assistant Near Me' },
   description: 'Plan a Philippines-based remote assistant role for your local business, choose the first tasks, and write a clear hiring brief.',
-  openGraph: { title: 'Hire Assistant Near Me', description: 'Philippines-based remote assistant staffing for local business owners.', url: site.url, siteName: site.brand, type: 'website' },
-  twitter: { card: 'summary_large_image', title: site.brand, description: 'Plan a Filipino remote assistant role around your business hours and online tools.' },
+  openGraph: {
+    title: 'Hire Assistant Near Me',
+    description: 'Philippines-based remote assistant staffing for local business owners.',
+    url: site.url,
+    siteName: site.brand,
+    type: 'website',
+    images: [{
+      url: '/images/marketing/distributed-operations-office.jpg',
+      width: 1200,
+      height: 800,
+      alt: 'A distributed operations team working together in a professional office',
+    }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: site.brand,
+    description: 'Plan a Filipino remote assistant role around your business hours and online tools.',
+    images: ['/images/marketing/distributed-operations-office.jpg'],
+  },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

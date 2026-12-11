@@ -36,7 +36,7 @@ export default function Home() {
           <picture>
             <source
               type="image/webp"
-              srcSet="/images/marketing/responsive/distributed-operations-office-480.webp 480w, /images/marketing/responsive/distributed-operations-office-768.webp 768w, /images/marketing/responsive/distributed-operations-office-1200.webp 1200w"
+              srcSet="/images/marketing/responsive-v1/distributed-operations-office-480.webp 480w, /images/marketing/responsive-v1/distributed-operations-office-640.webp 640w, /images/marketing/responsive-v1/distributed-operations-office-768.webp 768w, /images/marketing/responsive-v1/distributed-operations-office-1200.webp 1200w"
               sizes="(max-width: 720px) calc(100vw - 28px), (max-width: 1100px) calc(100vw - 48px), 560px"
             />
             <img src="/images/marketing/distributed-operations-office.jpg" alt="A team working across shared desks in a professional office" width="1200" height="800" fetchPriority="high"/>
@@ -64,7 +64,7 @@ export default function Home() {
             <figure><picture>
               <source
                 type="image/webp"
-                srcSet={`${role.image.replace('.jpg', '-480.webp').replace('/marketing/', '/marketing/responsive/')} 480w, ${role.image.replace('.jpg', '-768.webp').replace('/marketing/', '/marketing/responsive/')} 768w, ${role.image.replace('.jpg', '-1200.webp').replace('/marketing/', '/marketing/responsive/')} 1200w`}
+                srcSet={`${role.image.replace('.jpg', '-480.webp').replace('/marketing/', '/marketing/responsive-v1/')} 480w, ${role.image.replace('.jpg', '-640.webp').replace('/marketing/', '/marketing/responsive-v1/')} 640w, ${role.image.replace('.jpg', '-768.webp').replace('/marketing/', '/marketing/responsive-v1/')} 768w, ${role.image.replace('.jpg', '-1200.webp').replace('/marketing/', '/marketing/responsive-v1/')} 1200w`}
                 sizes="(max-width: 760px) calc(100vw - 28px), (max-width: 1040px) calc(50vw - 36px), 378px"
               />
               <img src={role.image} alt={role.alt} width={role.width} height={role.height} loading="lazy" decoding="async" />

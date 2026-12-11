@@ -11,7 +11,12 @@ const securityHeaders = [
 /** @type {import("next").NextConfig} */
 const nextConfig = {
   poweredByHeader: false,
-  async headers() { return [{ source: '/(.*)', headers: securityHeaders }]; },
+  async headers() {
+    return [
+      { source: '/(.*)', headers: securityHeaders },
+      { source: '/images/marketing/responsive-v1/:path*', headers: [{ key: 'Cache-Control', value: 'public, max-age=31536000, immutable' }] },
+    ];
+  },
   async redirects() { return [{ source: '/contact', destination: '/contact-us', permanent: true }]; },
   async rewrites() { return [{ source: '/favicon.ico', destination: '/icon.svg' }]; },
 };

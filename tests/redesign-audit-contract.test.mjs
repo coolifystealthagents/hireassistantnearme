@@ -94,12 +94,14 @@ test('homepage audit colors avoid the known sub-AA contrast values', () => {
 
 test('homepage photography uses static responsive WebP delivery', () => {
   const home = read('app/page.tsx');
+  const config = read('next.config.mjs');
   assert.doesNotMatch(home, /from 'next\/image'/);
-  assert.match(home, /distributed-operations-office-480\.webp 480w[\s\S]*distributed-operations-office-768\.webp 768w[\s\S]*distributed-operations-office-1200\.webp 1200w/);
+  assert.match(home, /responsive-v1\/distributed-operations-office-480\.webp 480w[\s\S]*responsive-v1\/distributed-operations-office-640\.webp 640w[\s\S]*responsive-v1\/distributed-operations-office-768\.webp 768w[\s\S]*responsive-v1\/distributed-operations-office-1200\.webp 1200w/);
   assert.match(home, /sizes="\(max-width: 720px\)[^"]+"[\s\S]*fetchPriority="high"/);
-  assert.match(home, /role\.image\.replace\('\.jpg', '-480\.webp'\)[\s\S]*sizes="\(max-width: 760px\)[^"]+"/);
+  assert.match(home, /role\.image\.replace\('\.jpg', '-480\.webp'\)[\s\S]*role\.image\.replace\('\.jpg', '-640\.webp'\)[\s\S]*sizes="\(max-width: 760px\)[^"]+"/);
+  assert.match(config, /responsive-v1\/:path\*[\s\S]*public, max-age=31536000, immutable/);
   for (const name of ['distributed-operations-office', 'team-workflow-review', 'remote-operations-work', 'evidence-review-laptop']) {
-    for (const width of [480, 768, 1200]) assert.ok(existsSync(join(root, `public/images/marketing/responsive/${name}-${width}.webp`)));
+    for (const width of [480, 640, 768, 1200]) assert.ok(existsSync(join(root, `public/images/marketing/responsive-v1/${name}-${width}.webp`)));
   }
 });
 

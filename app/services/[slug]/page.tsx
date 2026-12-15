@@ -1,3 +1,4 @@
+import serviceReviews from "../service-reviews.json";
 import { serviceOperatingGuide } from "../service-operating-guide";
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
@@ -37,6 +38,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 export default async function ServicePage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const guide = serviceOperatingGuide[slug];
+  const review = serviceReviews[slug as keyof typeof serviceReviews];
 
   const service = fleetServices.find((item) => item.slug === slug);
   const detail = serviceDetails[slug];
@@ -65,11 +67,11 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
 
     <section className="service-fit-section"><div className="container service-fit-grid"><div className="service-fit-copy"><p className="eyebrow light">Remote versus local</p><h2>Use remote support for tool-based preparation.</h2><p>In this role, the remote lane can cover {service.tasks[0].toLowerCase()}. The accountable owner still controls {service.controls[0].toLowerCase()}.</p><a className="text-link light-link" href="/compare/local-vs-remote-assistant">Read the local versus remote comparison →</a></div><div className="service-fit-board"><article><span>Good remote lane</span><ul>{service.tasks.map((item) => <li key={item}>{item}</li>)}</ul></article><article><span>Owner controls</span><ul>{service.controls.map((item) => <li key={item}>{item}</li>)}</ul></article></div></div></section>
 
-    <section className="section service-scenarios"><div className="container"><div className="section-heading"><div><p className="eyebrow">Real workflow examples</p><h2>What the handoff looks like.</h2></div><p>The first example, {detail.scenarios[0].title.toLowerCase()}, shows both the prepared work and the point where owner review begins.</p></div><div className="scenario-grid">{detail.scenarios.map((scenario) => <article key={scenario.title}><h3>{scenario.title}</h3><p>{scenario.body}</p></article>)}</div>{guide && <article><h3>{guide.title}</h3><p>{guide.start}</p><p>{guide.example}</p><p>{guide.handoff}</p></article>}</div></section>
+    <section className="section service-scenarios"><div className="container"><div className="section-heading"><div><p className="eyebrow">Real workflow examples</p><h2>What the handoff looks like.</h2></div><p>The first example, {detail.scenarios[0].title.toLowerCase()}, shows both the prepared work and the point where owner review begins.</p></div><div className="scenario-grid">{detail.scenarios.map((scenario) => <article key={scenario.title}><h3>{scenario.title}</h3><p>{scenario.body}</p></article>)}</div>{guide && <article><h3>{guide.title}</h3><p>{guide.start}</p><p>{guide.example}</p><p>{guide.handoff}</p><h3 data-assistant-review="">{review.title}</h3><p>{review.body}</p></article>}</div></section>
 
     <section className="section muted-section"><div className="container"><div className="section-heading"><div><p className="eyebrow">First-week rollout</p><h2>Start narrow enough to review daily.</h2></div><p>The opening checkpoint is specific to this lane: {service.firstWeek[0]}</p></div><ol className="rollout-list">{service.firstWeek.map((item, index) => <li key={item}><span>{index + 1}</span><p>{item}</p></li>)}</ol></div></section>
 
-    <section className="section"><div className="container faq-layout"><div><p className="eyebrow">Common questions</p><h2>{service.title} questions</h2></div><div>{detail.faqs.map((faq) => <details key={faq.question}><summary>{faq.question}</summary><p>{faq.answer}</p></details>)}{guide && <details><summary>{guide.question}</summary><p>{guide.answer}</p></details>}</div></div></section>
+    <section className="section"><div className="container faq-layout"><div><p className="eyebrow">Common questions</p><h2>{service.title} questions</h2></div><div>{detail.faqs.map((faq) => <details key={faq.question}><summary>{faq.question}</summary><p>{faq.answer}</p></details>)}{guide && <details><summary>{guide.question}</summary><p>{guide.answer}</p></details>}<details data-assistant-review-faq=""><summary>{review.question}</summary><p>{review.answer}</p></details></div></div></section>
 
     <section className="section related-services"><div className="container"><p className="eyebrow">Related role plans</p><h2>Compare adjacent support lanes.</h2><div className="related-service-links">{related.map((item) => <a href={`/services/${item.slug}`} key={item.slug}><span>{item.title}</span><small>{item.desc}</small></a>)}</div></div></section>
     <CTA />

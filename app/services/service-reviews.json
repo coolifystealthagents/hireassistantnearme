@@ -1,0 +1,62 @@
+{
+  "bookkeeping-administration": {
+    "title": "Confirm which entries are ready for accounting review",
+    "body": "Compare a sample transaction with the invoice image, bank activity, and client coding instructions. Separate proposed entries from items that already posted and log apparent duplicates for review. Give the bookkeeper the source references and the owner of each outstanding decision.",
+    "question": "Who decides a disputed coding or posting question?",
+    "answer": "The bookkeeping or accounting owner confirms the treatment. Administrative support assembles the documents and keeps the exception assigned until the decision is recorded."
+  },
+  "calendar-and-inbox-support": {
+    "title": "Match the calendar event to the latest request",
+    "body": "Review a message thread where the requester changes both the agenda and meeting time. Compare it with the current invitation and preserve any accepted attendee commitments. Give the executive the remaining conflict and the approved reply before changing the schedule.",
+    "question": "What should be included when a meeting change comes by email?",
+    "answer": "Show the latest request, current invitation, affected attendees, and the timing decision required. Keep the update linked to the source thread."
+  },
+  "customer-service-assistance": {
+    "title": "Make the latest customer promise easy to find",
+    "body": "Review an open case from the incoming shift. Confirm the source of the latest status, what the agent told the customer, and the next update time. Route a requested policy exception to the store or support owner and keep the original ticket in the handoff.",
+    "question": "What should a ticket show when it moves between assistants?",
+    "answer": "Show the last customer message, the approved next action, and the owner who can decide any open exception."
+  },
+  "ecommerce-assistance": {
+    "title": "Check a storefront change on a representative product",
+    "body": "Use a draft with one available variant and another still waiting on inventory information. Compare the approved product fields, listing preview, and current inventory source. Keep any unapproved price or availability change pending with the store owner.",
+    "question": "What should the first store review cover?",
+    "answer": "Pick a defined set of products or order states. Review the input record, the proposed result, and which changes require owner approval."
+  },
+  "executive-assistance": {
+    "title": "Prepare the executive’s next-action brief",
+    "body": "Check one schedule conflict and one promised follow-up against their source records. Show the timing, what can be handled under existing instructions, and which option needs the executive’s decision. Leave a single owner on each open action for the next shift.",
+    "question": "What belongs in a short executive handoff?",
+    "answer": "Include upcoming commitments, pending decisions, and the latest evidence or message behind each. Keep owners and follow-up dates visible."
+  },
+  "marketing-coordination": {
+    "title": "Review a scheduled asset against its current approval",
+    "body": "Compare a scheduled post or email with the approved copy, asset version, and destination link. If a date or offer changed, identify what is still queued and route the update for approval. Record the release version so the next reviewer can confirm what was published.",
+    "question": "Who approves a change to campaign wording or timing?",
+    "answer": "The marketing owner confirms the decision. Coordination updates the schedule and records the approved version and channel."
+  },
+  "project-coordination": {
+    "title": "Track a project action through acceptance",
+    "body": "Use a completed task that another owner still needs to accept. Verify the source deliverable, handoff time, and the receiving owner’s status. Keep acceptance open and share the next check separately from the date the task was submitted.",
+    "question": "What should a weekly project update distinguish?",
+    "answer": "Show what was submitted, what was accepted, and what still needs a decision. Name the owner and the next checkpoint for open items."
+  },
+  "real-estate-assistance": {
+    "title": "Keep transaction milestones tied to approved records",
+    "body": "Compare a changing appointment or document deadline with the authorized transaction checklist. Record the source and who needs to confirm the revision. Route contractual, pricing, or other licensed decisions to the assigned professional before sending a binding update.",
+    "question": "What should a transaction checklist show when dates change?",
+    "answer": "Show the previous date, proposed revision, source, and approving owner. Leave an unapproved update marked as pending."
+  },
+  "recruitment-assistance": {
+    "title": "Confirm the panel and candidate see the same interview details",
+    "body": "Compare the requested slot, panel availability, and candidate confirmation in the approved scheduling record. Document any change in time zone or interview instructions before sending an update. Keep evaluation and hiring decisions with the authorized team.",
+    "question": "Which details should be verified on a rescheduled interview?",
+    "answer": "Check the local time, confirmed attendees, approved instructions, and that the candidate received the latest invitation."
+  },
+  "sales-administrative-support": {
+    "title": "Resolve a missing next step before closing the admin queue",
+    "body": "Review an opportunity record with a completed meeting and no documented follow-up. Confirm the source notes and the owner who can clarify the next action. Keep commercial commitments and changes to opportunity stage with the authorized sales lead.",
+    "question": "What should a sales handoff make easy to find?",
+    "answer": "Show the last confirmed interaction, current owner, open question, and next review date. Link the approved source record."
+  }
+}

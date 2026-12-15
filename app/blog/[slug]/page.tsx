@@ -16,7 +16,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   if (retiredBlogSlugs.has(slug)) return { robots: { index: false, follow: true } };
-  const post = blogPosts.find((item: any) => item.slug === slug);
+  const post = publishedBlogPosts.find((item: any) => item.slug === slug);
   if (!post) return {};
   return {
     title: post.title,
@@ -67,7 +67,7 @@ type RichDetail = {
 export default async function Post({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   if (retiredBlogSlugs.has(slug)) permanentRedirect(consolidationTarget(slug, 'blog'));
-  const post = blogPosts.find((item: any) => item.slug === slug);
+  const post = publishedBlogPosts.find((item: any) => item.slug === slug);
   if (!post) notFound();
 
   const richPost = post as typeof post & {

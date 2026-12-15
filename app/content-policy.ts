@@ -97,7 +97,7 @@ for (const post of blogPosts) if (post.published === '2026-11-09') publishedBatc
 for (const post of blogPosts) if (post.published === '2026-11-11') publishedBatchBlogSlugs.add(post.slug);
 for (const post of blogPosts) if (post.published === '2026-11-10') publishedBatchBlogSlugs.add(post.slug);
 
-export const publishedBlogPosts = blogPosts.filter(item => !retiredArticles.has("/blog/"+item.slug)).filter((post) => approvedBlogSlugs.has(post.slug) || publishedBatchBlogSlugs.has(post.slug));
+export const publishedBlogPosts = blogPosts.filter((post) => approvedBlogSlugs.has(post.slug) || publishedBatchBlogSlugs.has(post.slug)).filter(item => !retiredArticles.has("/blog/"+item.slug));
 
 const editorialCards: Record<string, { src: string; alt: string; width: number; height: number }> = {
   ...Object.fromEntries(blogPosts.filter((post) => post.published === '2026-11-05').map((post) => [post.slug, { src: post.image, alt: post.title, width: 1200, height: 630 }])),
@@ -232,7 +232,7 @@ for (const post of researchPosts) if (post.published === '2026-11-08') oct28Rese
 for (const post of researchPosts) if (post.published === '2026-11-09') oct28ResearchSlugs.add(post.slug);
 for (const post of researchPosts) if (post.published === '2026-11-11') oct28ResearchSlugs.add(post.slug);
 for (const post of researchPosts) if (post.published === '2026-11-10') oct28ResearchSlugs.add(post.slug);
-export const publishedResearchPosts = researchPosts.filter(item => !retiredArticles.has("/research/"+item.slug)).filter((post) => oct22ResearchSlugs.has(post.slug) || oct28ResearchSlugs.has(post.slug));
+export const publishedResearchPosts = researchPosts.filter((post) => oct22ResearchSlugs.has(post.slug) || oct28ResearchSlugs.has(post.slug)).filter(item => !retiredArticles.has("/research/"+item.slug));
 export const retiredResearchSlugs = new Set(researchPosts.filter((post) => !oct22ResearchSlugs.has(post.slug) && !oct28ResearchSlugs.has(post.slug)).map((post) => post.slug));
 
 function topicTarget(slug: string) {

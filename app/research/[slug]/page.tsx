@@ -14,7 +14,7 @@ export function generateStaticParams() { return publishedResearchPosts.map((post
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
   if (retiredResearchSlugs.has(slug)) return { robots: { index: false, follow: true } };
-  const post = researchPosts.find((item) => item.slug === slug);
+  const post = publishedResearchPosts.find((item) => item.slug === slug);
   if (!post) return {};
   return { title: post.title, description: post.excerpt, alternates: { canonical: `${site.url}/research/${post.slug}` }, openGraph: { title: post.title, description: post.excerpt, url: `${site.url}/research/${post.slug}`, images: [post.image] } };
 }
@@ -22,7 +22,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 export default async function ResearchArticle({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   if (retiredResearchSlugs.has(slug)) permanentRedirect(consolidationTarget(slug, 'research'));
-  const post = researchPosts.find((item) => item.slug === slug);
+  const post = publishedResearchPosts.find((item) => item.slug === slug);
   if (!post) notFound();
   const schema = [
     { '@context': 'https://schema.org', '@type': 'TechArticle', headline: post.title, description: post.excerpt, datePublished: post.published, dateModified: post.published, image: `${site.url}${post.image}`, mainEntityOfPage: `${site.url}/research/${post.slug}`, author: { '@type': 'Organization', name: site.brand }, publisher: { '@type': 'Organization', name: site.brand } },

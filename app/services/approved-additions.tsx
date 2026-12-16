@@ -32,7 +32,7 @@ export function ApprovedServicePage({ service }: { service: ApprovedService }) {
           <Link className={design.cta} href="/contact-us">{service.cta}</Link>
         </div>
         <figure className={`${design.photo} approved-service-photo`}>
-          <Image src={service.image} alt={service.alt} fill sizes="(max-width: 760px) 95vw, 52vw" priority />
+          <Image unoptimized src={service.image} alt={service.alt} fill sizes="(max-width: 760px) 95vw, 52vw" priority />
         </figure>
       </div>
     </section>
@@ -100,7 +100,7 @@ export function ApprovedServiceDirectory() {
       <ul className="approved-directory-cards">
         {additionalServices.filter(s => s.category === c.label).map(s => <li key={s.slug}>
           <Link href={`/services/${s.slug}`}>
-            <Image src={s.image} width={480} height={300} sizes="(max-width: 650px) 90vw, 280px" alt="" />
+            <Image unoptimized src={s.image} width={480} height={300} sizes="(max-width: 650px) 90vw, 280px" alt="" />
             <div><h4>{s.title}</h4><p>{s.summary}</p></div>
           </Link>
         </li>)}

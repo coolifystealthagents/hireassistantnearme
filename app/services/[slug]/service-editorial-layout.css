@@ -1,0 +1,162 @@
+.service-editorial-page { --service-layout-width: 1260px; }
+
+.service-editorial-page {
+  --service-layout-line: color-mix(in srgb, currentColor 22%, transparent);
+  --service-layout-tint: color-mix(in srgb, currentColor 5%, transparent);
+}
+
+.service-editorial-page .service-layout-jumps {
+  box-sizing: border-box;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 0.3rem clamp(0.4rem, 2vw, 1.2rem);
+  width: min(calc(100% - 2rem), var(--service-layout-width));
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 0.55rem 0;
+  border-block: 1px solid var(--service-layout-line);
+  position: static;
+}
+
+.service-editorial-page .service-layout-jumps a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0.25rem 0.45rem;
+  font-weight: 650;
+  text-underline-offset: 0.25em;
+}
+
+.service-editorial-page .service-layout-jumps a:not([class]) {
+  color: inherit;
+}
+
+.service-editorial-page .service-layout-jumps a:focus-visible,
+.service-editorial-page summary:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
+.service-editorial-page .service-review-example {
+  box-sizing: border-box;
+  width: min(calc(100% - 2rem), var(--service-layout-width));
+  max-width: 100%;
+  margin: clamp(2rem, 5vw, 4.5rem) auto;
+  padding: clamp(1.3rem, 4vw, 3.5rem);
+  border: 1px solid var(--service-layout-line);
+  border-inline-start: 4px solid currentColor;
+  background: var(--service-layout-tint);
+}
+
+.service-editorial-page .service-review-example > div {
+  max-width: 76ch;
+}
+
+.service-editorial-page .service-review-example h2 {
+  color: inherit;
+  font-size: clamp(1.65rem, 3.1vw, 2.65rem);
+  line-height: 1.12;
+  margin: 0 0 0.85rem;
+  text-wrap: balance;
+}
+
+.service-editorial-page .service-review-example p {
+  color: inherit;
+  margin: 0;
+  line-height: 1.65;
+}
+
+@media (max-width: 700px) {
+  .service-editorial-page .service-layout-jumps {
+    column-gap: 0.3rem;
+  }
+  .service-editorial-page .service-review-example {
+    width: min(100%, calc(100% - 1.5rem));
+  }
+}
+
+.service-editorial-page :is(#service-workflow, #service-scenarios, #service-review-example, #service-questions) {
+  scroll-margin-top: 10rem;
+}
+
+.service-editorial-page .service-hero-grid h1 {
+  font-size: clamp(2rem, 4.45vw, 4.25rem);
+  line-height: 1.06;
+  text-wrap: balance;
+  overflow-wrap: break-word;
+}
+
+.service-editorial-page .service-hero-grid > * {
+  min-width: 0;
+}
+
+.service-editorial-page .faq-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
+  justify-items: stretch;
+}
+
+.service-editorial-page .faq-layout > :is(h2, header, div:first-child) {
+  max-width: 100%;
+}
+
+.service-editorial-page .faq-layout h2 {
+  max-width: 28ch;
+  margin-inline: auto;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.service-editorial-page .faq-layout > :is(details, article[data-assistant-review-faq]) {
+  width: min(100%, 58rem);
+  margin-inline: auto;
+}
+
+.service-editorial-page .faq-layout summary {
+  line-height: 1.4;
+  padding-block: 0.85rem;
+}
+
+@media (max-width: 760px) {
+  .service-editorial-page .service-hero-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.5rem;
+  }
+
+  .service-editorial-page .service-hero-grid h1 {
+    font-size: clamp(1.85rem, 7vw, 2.7rem);
+  }
+}
+
+@media (min-width: 761px) {
+  .service-editorial-page .service-hero-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: clamp(1.8rem, 3vw, 3.2rem);
+  }
+
+  .service-editorial-page .service-hero-grid > :first-child { max-width: min(76ch, 100%); }
+
+  .service-editorial-page .service-hero-grid > :nth-child(2) {
+    width: 100%;
+    min-height: 0;
+    height: auto;
+  }
+
+  .service-editorial-page .service-hero-grid figure, .service-editorial-page .service-hero-grid .svc-hero__frame {
+    width: 100%;
+    min-height: 0;
+    height: auto;
+    aspect-ratio: 2.45 / 1;
+    overflow: hidden;
+  }
+
+  .service-editorial-page .service-hero-grid img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+}

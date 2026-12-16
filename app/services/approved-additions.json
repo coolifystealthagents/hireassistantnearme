@@ -1,0 +1,773 @@
+{
+  "directoryTitle": "Remote support for focused workstreams",
+  "categories": [
+    {
+      "id": "approved-1",
+      "label": "Sales and marketing"
+    },
+    {
+      "id": "approved-2",
+      "label": "Business and property administration"
+    },
+    {
+      "id": "approved-3",
+      "label": "Customer support"
+    }
+  ],
+  "services": [
+    {
+      "slug": "lead-generation-virtual-assistant",
+      "title": "Lead Generation Assistance",
+      "category": "Sales and marketing",
+      "image": "/approved-service-photos/lead-generation-virtual-assistant.webp",
+      "alt": "Remote assistant researching prospect information at a workstation",
+      "summary": "Build and verify approved prospect queues with context for a named sales owner.",
+      "problem": "A name without the source date or outreach permission is difficult to use responsibly.",
+      "scope": [
+        "LinkedIn Outreach and Email Prospecting",
+        "Prospect List Building and Data Verification",
+        "CRM Updates and Lead Pipeline Tracking"
+      ],
+      "inputs": [
+        "Target-account rules",
+        "Allowed sources and fields",
+        "Sales owner and exclusions"
+      ],
+      "outputs": [
+        "Dated account and contact list",
+        "Excluded and held records",
+        "Research handoff for approved outreach"
+      ],
+      "workflow": [
+        {
+          "title": "Confirm inputs",
+          "body": "Confirm audience and disqualifiers"
+        },
+        {
+          "title": "Run the approved work",
+          "body": "Validate account domains and record sources"
+        },
+        {
+          "title": "Hand off for review",
+          "body": "Route uncertain matches before activating any outreach"
+        }
+      ],
+      "boundary": "Client sales owners approve targeting, channels and outreach permissions.",
+      "handoff": "Route uncertain matches before activating any outreach",
+      "example": "Two contacts share a title but one recently changed companies. Preserve the source dates and submit the likely match for review.",
+      "faq": [
+        {
+          "question": "Do you guarantee meetings?",
+          "answer": "The service prepares and maintains focused lead research. Meeting outcomes depend on the campaign and prospect response."
+        },
+        {
+          "question": "What should we provide to scope the work?",
+          "answer": "Bring a recent example and the target-account rules. These help us review the required access, the workflow and who approves exceptions before work starts."
+        }
+      ],
+      "cta": "Discuss lead generation assistance",
+      "closeTitle": "Lead Generation Assistance",
+      "closeBody": "Bring a current request, the target-account rules, and the name of the person who can approve exceptions.",
+      "related": {
+        "href": "/services/sales-administrative-support",
+        "label": "Related: Sales administrative support"
+      }
+    },
+    {
+      "slug": "cold-calling-virtual-assistant",
+      "title": "Cold Calling and Appointment Setting",
+      "category": "Sales and marketing",
+      "image": "/approved-service-photos/cold-calling-virtual-assistant.webp",
+      "alt": "Remote assistant at a workstation using a headset",
+      "summary": "Work approved calling lists, document qualification, and book appointments under an agreed script.",
+      "problem": "A calendar booking can look useful until the account owner learns the caller does not meet the agreed qualification rules.",
+      "scope": [
+        "Lead Qualification Calling",
+        "Appointment Scheduling",
+        "Prospect Data Tracking"
+      ],
+      "inputs": [
+        "Contact and suppression rules",
+        "Approved qualification script",
+        "Sales calendar and owner"
+      ],
+      "outputs": [
+        "Call outcome and disposition log",
+        "Qualified appointment record",
+        "No-show and follow-up queue"
+      ],
+      "workflow": [
+        {
+          "title": "Confirm inputs",
+          "body": "Validate the permitted list and available time slots"
+        },
+        {
+          "title": "Run the approved work",
+          "body": "Use approved questions and document the stated need and timing"
+        },
+        {
+          "title": "Hand off for review",
+          "body": "Route exceptions and send a calendar handoff with relevant context"
+        }
+      ],
+      "boundary": "The client authorizes outreach and approves any commercial terms. Respect opt-outs and channel restrictions.",
+      "handoff": "Route exceptions and send a calendar handoff with relevant context",
+      "example": "A caller requests no further contact. Update the suppression record and stop subsequent attempts through the approved workflow.",
+      "faq": [
+        {
+          "question": "Can a caller promise pricing or terms?",
+          "answer": "Only approved routine language is used. Pricing or commitments go to the named sales owner."
+        },
+        {
+          "question": "What should we provide to scope the work?",
+          "answer": "Bring a recent example and the contact and suppression rules. These help us review the required access, the workflow and who approves exceptions before work starts."
+        }
+      ],
+      "cta": "Discuss cold calling and appointment setting",
+      "closeTitle": "Cold Calling and Appointment Setting",
+      "closeBody": "Bring a current request, the contact and suppression rules, and the name of the person who can approve exceptions.",
+      "related": {
+        "href": "/services/sales-administrative-support",
+        "label": "Related: Sales administrative support"
+      }
+    },
+    {
+      "slug": "social-media-management-virtual-assistant",
+      "title": "Social Media Management Assistance",
+      "category": "Sales and marketing",
+      "image": "/approved-service-photos/social-media-management-virtual-assistant.webp",
+      "alt": "Remote team member planning content at a desk",
+      "summary": "Maintain publishing and response queues under your approved brand guidelines.",
+      "problem": "A post accepted for one channel may have restrictions about timing, language or imagery on another.",
+      "scope": [
+        "Social media account management",
+        "Content calendar scheduling",
+        "Engagement and performance reporting"
+      ],
+      "inputs": [
+        "Brand guidance and channel permissions",
+        "Editable calendar and assets",
+        "Approvals and response rules"
+      ],
+      "outputs": [
+        "Channel-ready publishing calendar",
+        "Approval and content register",
+        "Monitoring and exception report"
+      ],
+      "workflow": [
+        {
+          "title": "Confirm inputs",
+          "body": "Map each post to the intended audience and channel"
+        },
+        {
+          "title": "Run the approved work",
+          "body": "Stage approved media and copy while tracking dates and changes"
+        },
+        {
+          "title": "Hand off for review",
+          "body": "Send sentiment trends and sensitive messages to the owner"
+        }
+      ],
+      "boundary": "Client reviewers approve public claims, policy statements and sensitive replies.",
+      "handoff": "Send sentiment trends and sensitive messages to the owner",
+      "example": "An announcement slips after scheduling. Pause all affected slots and send the owner a list of channels and draft versions to confirm.",
+      "faq": [
+        {
+          "question": "Can the assistant respond to public comments?",
+          "answer": "Routine responses follow approved guidance. Complaints and commitments go to the owner."
+        },
+        {
+          "question": "What should we provide to scope the work?",
+          "answer": "Bring a recent example and the brand guidance and channel permissions. These help us review the required access, the workflow and who approves exceptions before work starts."
+        }
+      ],
+      "cta": "Discuss social media management assistance",
+      "closeTitle": "Social Media Management Assistance",
+      "closeBody": "Bring a current request, the brand guidance and channel permissions, and the name of the person who can approve exceptions.",
+      "related": {
+        "href": "/services/sales-administrative-support",
+        "label": "Related: Sales administrative support"
+      }
+    },
+    {
+      "slug": "real-estate-listing-support",
+      "title": "Real Estate Listing Administration",
+      "category": "Business and property administration",
+      "image": "/approved-service-photos/real-estate-listing-support.webp",
+      "alt": "Assistant reviewing listing and document information at a desk",
+      "summary": "Prepare approved listing records, photo assortments and update logs for a licensed real estate team.",
+      "problem": "A property detail can be updated on one channel while a different listing remains stale. Maintain a source and an approval record before syndication.",
+      "scope": [
+        "New Listing Posting",
+        "Existing Listing Updates",
+        "Performance Monitoring and Expiring Listing Follow-Up"
+      ],
+      "inputs": [
+        "Property data and authorized images",
+        "Broker-approved listing rules",
+        "Change approver and publishing access"
+      ],
+      "outputs": [
+        "Listing worksheet with verified sources",
+        "Channel update checklist",
+        "Approval and discrepancy record"
+      ],
+      "workflow": [
+        {
+          "title": "Confirm inputs",
+          "body": "Confirm the source, address and authorized listing information"
+        },
+        {
+          "title": "Run the approved work",
+          "body": "Prepare approved descriptions and flag conflicting details"
+        },
+        {
+          "title": "Hand off for review",
+          "body": "Coordinate channel updates and report any remaining differences"
+        }
+      ],
+      "boundary": "Licensed personnel approve offers, terms, disclosures and publishing permissions.",
+      "handoff": "Coordinate channel updates and report any remaining differences",
+      "example": "The tax record and the seller’s notes show different floor area. Hold the field and give the broker both sources.",
+      "faq": [
+        {
+          "question": "Can you sign listing documents?",
+          "answer": "No. The role prepares and routes authorized records. The licensed team and client retain signature authority."
+        },
+        {
+          "question": "What should we provide to scope the work?",
+          "answer": "Bring a recent example and the property data and authorized images. These help us review the required access, the workflow and who approves exceptions before work starts."
+        }
+      ],
+      "cta": "Discuss real estate listing administration",
+      "closeTitle": "Real Estate Listing Administration",
+      "closeBody": "Bring a current request, the property data and authorized images, and the name of the person who can approve exceptions.",
+      "related": {
+        "href": "/services/executive-assistance",
+        "label": "Related: Executive assistance"
+      }
+    },
+    {
+      "slug": "real-estate-market-research-assistant",
+      "title": "Real Estate Market Research Assistance",
+      "category": "Business and property administration",
+      "image": "/approved-service-photos/real-estate-market-research-assistant.webp",
+      "alt": "Analyst desk with an open visual reporting workbook",
+      "summary": "Collect property and market data in a dated research file with visible assumptions and source links.",
+      "problem": "Comparable records can use different dates, geography and property types. Keep source dates and inclusion rules available for review.",
+      "scope": [
+        "Neighborhood Research",
+        "Market Trend Summaries",
+        "Buyer and Seller Lead Prospecting"
+      ],
+      "inputs": [
+        "Market definition and approved sources",
+        "Requested comparison criteria",
+        "Licensed reviewer and delivery cadence"
+      ],
+      "outputs": [
+        "Source-linked property list",
+        "Comparable records worksheet",
+        "Coverage and gap notes"
+      ],
+      "workflow": [
+        {
+          "title": "Confirm inputs",
+          "body": "Confirm area, property types and observation dates"
+        },
+        {
+          "title": "Run the approved work",
+          "body": "Gather permitted records and flag fields needing verification"
+        },
+        {
+          "title": "Hand off for review",
+          "body": "Summarize coverage and inconsistencies for the reviewer"
+        }
+      ],
+      "boundary": "Licensed or qualified advisers interpret valuations and legal details. The assistant compiles research.",
+      "handoff": "Summarize coverage and inconsistencies for the reviewer",
+      "example": "A recent transaction has no verified closing price. Keep it visible with the missing field and exclude it from calculations until confirmed.",
+      "faq": [
+        {
+          "question": "Does the service provide property valuations?",
+          "answer": "It prepares source records. Qualified reviewers determine valuations and how to use the comparisons."
+        },
+        {
+          "question": "What should we provide to scope the work?",
+          "answer": "Bring a recent example and the market definition and approved sources. These help us review the required access, the workflow and who approves exceptions before work starts."
+        }
+      ],
+      "cta": "Discuss real estate market research assistance",
+      "closeTitle": "Real Estate Market Research Assistance",
+      "closeBody": "Bring a current request, the market definition and approved sources, and the name of the person who can approve exceptions.",
+      "related": {
+        "href": "/services/executive-assistance",
+        "label": "Related: Executive assistance"
+      }
+    },
+    {
+      "slug": "website-maintenance-support",
+      "title": "Website Content Maintenance",
+      "category": "Sales and marketing",
+      "image": "/approved-service-photos/website-maintenance-support.webp",
+      "alt": "Specialist checking work on a laptop beside a desk",
+      "summary": "Stage approved page updates and check basic links, content and mobile display before publishing.",
+      "problem": "A minor copy revision can replace a contact link or change a legacy URL. Preserve existing routes and verify how the page reads on mobile.",
+      "scope": [
+        "What Is Covered: routine content edits, plugin and theme update coordination, broken link and form checks, and basic issue reporting",
+        "How Requests Are Handled: shared task log, access via your own admin accounts, defined response windows, and escalation of developer-level problems",
+        "Scope Limits and Reporting: no custom coding or security engineering unless specified, plus regular summaries of completed tasks"
+      ],
+      "inputs": [
+        "Approved copy and image assets",
+        "CMS permissions and publishing workflow",
+        "Owner for URL and tracking changes"
+      ],
+      "outputs": [
+        "Staged changes and revision notes",
+        "Link and mobile preview checklist",
+        "Release handoff record"
+      ],
+      "workflow": [
+        {
+          "title": "Confirm inputs",
+          "body": "Confirm which pages and elements can change"
+        },
+        {
+          "title": "Run the approved work",
+          "body": "Apply approved copy and media to a preview and verify links"
+        },
+        {
+          "title": "Hand off for review",
+          "body": "Send the preview and any issues to the publishing owner"
+        }
+      ],
+      "boundary": "Production changes and redirect decisions require assigned permissions and approval.",
+      "handoff": "Send the preview and any issues to the publishing owner",
+      "example": "A product name update suggests a new slug. Keep the existing URL and ask the site owner how it should be handled before changing it.",
+      "faq": [
+        {
+          "question": "Can the assistant publish in Webflow?",
+          "answer": "With client-approved permissions and workflow, the role can stage or publish scoped updates. Larger platform changes are separately reviewed."
+        },
+        {
+          "question": "What should we provide to scope the work?",
+          "answer": "Bring a recent example and the approved copy and image assets. These help us review the required access, the workflow and who approves exceptions before work starts."
+        }
+      ],
+      "cta": "Discuss website content maintenance",
+      "closeTitle": "Website Content Maintenance",
+      "closeBody": "Bring a current request, the approved copy and image assets, and the name of the person who can approve exceptions.",
+      "related": {
+        "href": "/services/sales-administrative-support",
+        "label": "Related: Sales administrative support"
+      }
+    },
+    {
+      "slug": "transcription-services",
+      "title": "Transcription and Document Typing",
+      "category": "Business and property administration",
+      "image": "/approved-service-photos/transcription-services.webp",
+      "alt": "Remote assistant organizing written notes at a desk",
+      "summary": "Prepare reviewable typed documents or transcripts from authorized source materials.",
+      "problem": "Unclear names and figures should remain flagged rather than interpreted from incomplete audio or handwriting.",
+      "scope": [
+        "Audio and video transcription for meetings and interviews",
+        "Call and voicemail logging with summaries",
+        "Document formatting, cleanup, and proofreading"
+      ],
+      "inputs": [
+        "Authorized recording or document",
+        "Formatting and speaker rules",
+        "Reviewer and retention requirements"
+      ],
+      "outputs": [
+        "Editable draft with source references",
+        "Unclear terms and timestamp list",
+        "Reviewed version and handoff"
+      ],
+      "workflow": [
+        {
+          "title": "Confirm inputs",
+          "body": "Confirm the permitted materials and desired format"
+        },
+        {
+          "title": "Run the approved work",
+          "body": "Type the content and mark uncertain words and speaker labels"
+        },
+        {
+          "title": "Hand off for review",
+          "body": "Compare names and figures with authorized references and route open issues"
+        }
+      ],
+      "boundary": "The client approves record accuracy, sensitive circulation and retention.",
+      "handoff": "Compare names and figures with authorized references and route open issues",
+      "example": "A name and a dollar amount are unclear in a recording. Leave a timestamped marker and ask the reviewer to confirm both before publication.",
+      "faq": [
+        {
+          "question": "Can you summarize a recording as well?",
+          "answer": "If requested, provide a clearly labeled summary separately from the transcript. The reviewer confirms accuracy and distribution."
+        },
+        {
+          "question": "What should we provide to scope the work?",
+          "answer": "Bring a recent example and the authorized recording or document. These help us review the required access, the workflow and who approves exceptions before work starts."
+        }
+      ],
+      "cta": "Discuss transcription and document typing",
+      "closeTitle": "Transcription and Document Typing",
+      "closeBody": "Bring a current request, the authorized recording or document, and the name of the person who can approve exceptions.",
+      "related": {
+        "href": "/services/executive-assistance",
+        "label": "Related: Executive assistance"
+      }
+    },
+    {
+      "slug": "personal-assistant-services",
+      "title": "Remote Personal Assistant Support",
+      "category": "Business and property administration",
+      "image": "/approved-service-photos/personal-assistant-services.webp",
+      "alt": "Assistant working through schedule details beside a laptop",
+      "summary": "Coordinate approved reminders, personal scheduling and bookings within a defined service brief.",
+      "problem": "Mixing logical and private calendar details can expose information to colleagues who do not need it.",
+      "scope": [
+        "Online Tasks Covered: calendar, inbox, travel research, bookings, and reminders",
+        "Local Physical Task Coordination: arranging errands and local help through vetted contacts",
+        "How Support Is Managed: daily check-ins, task tracking, and communication preferences"
+      ],
+      "inputs": [
+        "Approved tasks and availability",
+        "Preferred contacts and gift or spend limits",
+        "Exceptions and privacy rules"
+      ],
+      "outputs": [
+        "Private appointment and errand queue",
+        "Booking confirmations and reminders",
+        "Handoff for approval exceptions"
+      ],
+      "workflow": [
+        {
+          "title": "Confirm inputs",
+          "body": "Set visibility rules and limits before receiving requests"
+        },
+        {
+          "title": "Run the approved work",
+          "body": "Maintain confirmations and travel buffers without exposing private details"
+        },
+        {
+          "title": "Hand off for review",
+          "body": "Summarize upcoming approvals and unresolved changes"
+        }
+      ],
+      "boundary": "The client approves sensitive arrangements and purchases. Professional advice remains with qualified providers.",
+      "handoff": "Summarize upcoming approvals and unresolved changes",
+      "example": "A personal appointment moves onto a shared work calendar. Maintain a private hold and update only the availability used by the work team.",
+      "faq": [
+        {
+          "question": "Can the assistant handle bookings and purchases?",
+          "answer": "Within the written task list and limits. Sensitive, unusual or out-of-scope requests are sent to the client."
+        },
+        {
+          "question": "What should we provide to scope the work?",
+          "answer": "Bring a recent example and the approved tasks and availability. These help us review the required access, the workflow and who approves exceptions before work starts."
+        }
+      ],
+      "cta": "Discuss remote personal assistant support",
+      "closeTitle": "Remote Personal Assistant Support",
+      "closeBody": "Bring a current request, the approved tasks and availability, and the name of the person who can approve exceptions.",
+      "related": {
+        "href": "/services/executive-assistance",
+        "label": "Related: Executive assistance"
+      }
+    },
+    {
+      "slug": "multilingual-chat-support",
+      "title": "Multilingual Chat and Messaging",
+      "category": "Customer support",
+      "image": "/approved-service-photos/multilingual-chat-support.webp",
+      "alt": "Support colleague working from a laptop and notes",
+      "summary": "Coordinate documented chat coverage across agreed languages and messaging channels.",
+      "problem": "A customer switching languages across channels can lose context unless conversation records and approved translations remain linked.",
+      "scope": [
+        "Supported Chat Channels & Platforms",
+        "Brand Tone & Cultural Adaptation Guidelines",
+        "Unified Inbox & Escalation Handling"
+      ],
+      "inputs": [
+        "Languages and hours requested",
+        "Glossaries, channels and permissions",
+        "Escalation decision rules"
+      ],
+      "outputs": [
+        "Coverage and channel matrix",
+        "Customer case and response log",
+        "Language-related escalation record"
+      ],
+      "workflow": [
+        {
+          "title": "Confirm inputs",
+          "body": "Confirm language proficiency and authorized messaging scopes"
+        },
+        {
+          "title": "Run the approved work",
+          "body": "Use approved phrasing and preserve source context when conversations transfer"
+        },
+        {
+          "title": "Hand off for review",
+          "body": "Send uncertain translations and policy matters to the designated owner"
+        }
+      ],
+      "boundary": "Staffing depends on verified language proficiency and availability. Specialists review legal or policy language.",
+      "handoff": "Send uncertain translations and policy matters to the designated owner",
+      "example": "A customer repeats a refund question in a second channel. Link the history and escalate an ambiguous policy translation before replying.",
+      "faq": [
+        {
+          "question": "Which languages are supported?",
+          "answer": "The scope review confirms the languages, channels, qualified staffing and hours before coverage is agreed."
+        },
+        {
+          "question": "What should we provide to scope the work?",
+          "answer": "Bring a recent example and the languages and hours requested. These help us review the required access, the workflow and who approves exceptions before work starts."
+        }
+      ],
+      "cta": "Discuss multilingual chat and messaging",
+      "closeTitle": "Multilingual Chat and Messaging",
+      "closeBody": "Bring a current request, the languages and hours requested, and the name of the person who can approve exceptions.",
+      "related": {
+        "href": "/services/customer-service-assistance",
+        "label": "Related: Customer service assistance"
+      }
+    },
+    {
+      "slug": "multilingual-tech-support",
+      "title": "Multilingual Product Support",
+      "category": "Customer support",
+      "image": "/approved-service-photos/multilingual-tech-support.webp",
+      "alt": "Remote support assistant checking a request on a computer",
+      "summary": "Prepare multilingual first-line product assistance with approved guides and a technical escalation path.",
+      "problem": "A translated error message may be less useful than the original screen and product version. Capture both through an authorized channel.",
+      "scope": [
+        "Product Knowledge Onboarding Process",
+        "Tiered Troubleshooting & Escalation Paths",
+        "Language-Specific Knowledge Base Use"
+      ],
+      "inputs": [
+        "Supported products and knowledge base",
+        "Languages and escalation rules",
+        "Named technical owner"
+      ],
+      "outputs": [
+        "Product issue record",
+        "Approved guidance and follow-up notes",
+        "Technical escalation queue"
+      ],
+      "workflow": [
+        {
+          "title": "Confirm inputs",
+          "body": "Verify product version and language needs before using guidance"
+        },
+        {
+          "title": "Run the approved work",
+          "body": "Record steps tried from the authorized knowledge base"
+        },
+        {
+          "title": "Hand off for review",
+          "body": "Send unresolved issues to the technical owner with allowed evidence"
+        }
+      ],
+      "boundary": "Product and security teams own technical fixes, incident procedures and credential management.",
+      "handoff": "Send unresolved issues to the technical owner with allowed evidence",
+      "example": "A customer sends an error screenshot with private information. Follow the approved redaction or transfer procedure and preserve the actual error text for engineering.",
+      "faq": [
+        {
+          "question": "Will the assistant troubleshoot outside the knowledge base?",
+          "answer": "They use verified guidance within scope. Unresolved or sensitive issues pass to the technical owner."
+        },
+        {
+          "question": "What should we provide to scope the work?",
+          "answer": "Bring a recent example and the supported products and knowledge base. These help us review the required access, the workflow and who approves exceptions before work starts."
+        }
+      ],
+      "cta": "Discuss multilingual product support",
+      "closeTitle": "Multilingual Product Support",
+      "closeBody": "Bring a current request, the supported products and knowledge base, and the name of the person who can approve exceptions.",
+      "related": {
+        "href": "/services/customer-service-assistance",
+        "label": "Related: Customer service assistance"
+      }
+    },
+    {
+      "slug": "travel-planning-assistance",
+      "title": "Travel Coordination Assistance",
+      "category": "Business and property administration",
+      "image": "/approved-service-photos/travel-planning-assistance.webp",
+      "alt": "Assistant reviewing planning details at a home-office desk",
+      "summary": "Prepare flight, lodging and schedule options with confirmed handoffs when travel changes.",
+      "problem": "A change in arrival time can affect hotel check-in, ground transport and the next day's meetings. Track the whole chain instead of one booking.",
+      "scope": [
+        "Scope: research of destinations, flights, lodging and activities, assembly of day-by-day itineraries, and logistics tracking by remote assistants",
+        "Deliverables: itinerary document, comparison shortlists of options, booking-ready checklists and confirmation tracking",
+        "Boundaries: client-approved budgets and preferences, bookings made via client-authorized accounts, no licensed travel-agency claims without verification"
+      ],
+      "inputs": [
+        "Traveler preferences and travel policy",
+        "Approved contacts and spending limits",
+        "Meeting agenda and local time zones"
+      ],
+      "outputs": [
+        "Confirmed trip itinerary and contacts",
+        "Change and cost log",
+        "Approvals and pending bookings"
+      ],
+      "workflow": [
+        {
+          "title": "Confirm inputs",
+          "body": "Confirm trip objective, schedule constraints and approval authority"
+        },
+        {
+          "title": "Run the approved work",
+          "body": "Compare options and reconcile dates with calendar commitments"
+        },
+        {
+          "title": "Hand off for review",
+          "body": "Record approved changes and notify the people affected"
+        }
+      ],
+      "boundary": "The client approves spending, policy exceptions and travel decisions. Authorities determine entry requirements.",
+      "handoff": "Record approved changes and notify the people affected",
+      "example": "A connection change makes the traveler's airport pickup too early. Update the itinerary draft and notify the pickup owner after the traveler approves the new plan.",
+      "faq": [
+        {
+          "question": "Can the assistant book and rebook travel?",
+          "answer": "Within agreed limits and authorized booking channels. Exceptions are sent to the designated approver."
+        },
+        {
+          "question": "What should we provide to scope the work?",
+          "answer": "Bring a recent example and the traveler preferences and travel policy. These help us review the required access, the workflow and who approves exceptions before work starts."
+        }
+      ],
+      "cta": "Discuss travel coordination assistance",
+      "closeTitle": "Travel Coordination Assistance",
+      "closeBody": "Bring a current request, the traveler preferences and travel policy, and the name of the person who can approve exceptions.",
+      "related": {
+        "href": "/services/executive-assistance",
+        "label": "Related: Executive assistance"
+      }
+    },
+    {
+      "slug": "expense-report-processing-virtual-assistant",
+      "title": "Expense Report and Receipt Matching",
+      "category": "Business and property administration",
+      "image": "/approved-service-photos/expense-report-processing-virtual-assistant.webp",
+      "alt": "Assistant comparing records on a large work surface",
+      "summary": "Prepare an expense report package with matched receipts, exceptions and an approval handoff.",
+      "problem": "A partial refund can leave the card charge valid while the original receipt no longer matches the final cost.",
+      "scope": [
+        "Scope: expense report preparation, receipt collection, receipt-to-transaction matching, and policy-flag notes",
+        "Workflow: weekly intake of receipts, categorization in your tools, reviewer-ready batch handoff, and follow-up on missing receipts",
+        "Controls: batch-level approval trail, turnaround targets, and a clear boundary that final accounting sign-off stays with your finance owner"
+      ],
+      "inputs": [
+        "Expense policy and reporting cutoff",
+        "Card charges and receipts",
+        "Finance reviewer and exception owner"
+      ],
+      "outputs": [
+        "Matched expense report",
+        "Missing or unmatched receipt register",
+        "Policy and approval notes"
+      ],
+      "workflow": [
+        {
+          "title": "Confirm inputs",
+          "body": "Confirm dates, currency and approval rules"
+        },
+        {
+          "title": "Run the approved work",
+          "body": "Link receipts to charges, including credits and trip records"
+        },
+        {
+          "title": "Hand off for review",
+          "body": "Prepare a reviewer handoff that shows unresolved items separately"
+        }
+      ],
+      "boundary": "Finance chooses categories, approves reimbursement and releases funds.",
+      "handoff": "Prepare a reviewer handoff that shows unresolved items separately",
+      "example": "A hotel charge includes an extra item without a receipt. Keep the expense line visible and ask finance how to handle the missing evidence.",
+      "faq": [
+        {
+          "question": "Can the assistant approve reimbursement?",
+          "answer": "No. The assistant prepares the record and exception notes for the authorized approver."
+        },
+        {
+          "question": "What should we provide to scope the work?",
+          "answer": "Bring a recent example and the expense policy and reporting cutoff. These help us review the required access, the workflow and who approves exceptions before work starts."
+        }
+      ],
+      "cta": "Discuss expense report and receipt matching",
+      "closeTitle": "Expense Report and Receipt Matching",
+      "closeBody": "Bring a current request, the expense policy and reporting cutoff, and the name of the person who can approve exceptions.",
+      "related": {
+        "href": "/services/executive-assistance",
+        "label": "Related: Executive assistance"
+      }
+    },
+    {
+      "slug": "email-automation-setup-va",
+      "title": "Email Automation Assistance",
+      "category": "Sales and marketing",
+      "image": "/approved-service-photos/email-automation-setup-va.webp",
+      "alt": "Desk prepared for email automation work with laptop and notes",
+      "summary": "Set up and test approved email workflows, reporting checks and handoffs in your marketing tools.",
+      "problem": "A change in CRM status can accidentally qualify a customer for both a welcome and a renewal campaign.",
+      "scope": [
+        "Welcome sequence builds",
+        "Abandoned cart flows",
+        "Post-purchase follow-up automation"
+      ],
+      "inputs": [
+        "Approved workflow brief and audience consent rules",
+        "Sending and testing tools",
+        "Campaign owner and technical contact"
+      ],
+      "outputs": [
+        "Automation map and version log",
+        "Test records and send checklist",
+        "Performance and exception notes"
+      ],
+      "workflow": [
+        {
+          "title": "Confirm inputs",
+          "body": "Confirm triggers, exits and suppressions for each workflow"
+        },
+        {
+          "title": "Run the approved work",
+          "body": "Use approved test records and inspect timing, links and segmentation"
+        },
+        {
+          "title": "Hand off for review",
+          "body": "Handoff test results and get the owner to approve activation"
+        }
+      ],
+      "boundary": "The owner sets consent rules, publishing permissions and domain changes.",
+      "handoff": "Handoff test results and get the owner to approve activation",
+      "example": "A test customer becomes ineligible after a status change. Check that the exit suppresses the next delivery and document the test before release.",
+      "faq": [
+        {
+          "question": "Can you work across CRM and email tools?",
+          "answer": "Yes under a documented data map, supported platforms and explicit permissions for configuration and testing."
+        },
+        {
+          "question": "What should we provide to scope the work?",
+          "answer": "Bring a recent example and the approved workflow brief and audience consent rules. These help us review the required access, the workflow and who approves exceptions before work starts."
+        }
+      ],
+      "cta": "Discuss email automation assistance",
+      "closeTitle": "Email Automation Assistance",
+      "closeBody": "Bring a current request, the approved workflow brief and audience consent rules, and the name of the person who can approve exceptions.",
+      "related": {
+        "href": "/services/sales-administrative-support",
+        "label": "Related: Sales administrative support"
+      }
+    }
+  ]
+}

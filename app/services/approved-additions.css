@@ -1,0 +1,34 @@
+.approved-service-page :is(section, h3)[id],
+.approved-service-directory h3[id] { scroll-margin-top: 10rem; }
+.approved-service-page h1 { text-wrap: balance; overflow-wrap: anywhere; }
+.approved-service-photo { position: relative; overflow: hidden; margin: 0; width: 100%; min-height: 260px; aspect-ratio: 1.54; }
+.approved-service-photo img { object-fit: cover; }
+.approved-service-steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: 1.5rem; padding-inline-start: 1.3rem; }
+.approved-service-steps li { padding-inline-start: .5rem; }
+.approved-service-example { border-inline-start: 3px solid currentColor; padding: 1.25rem; }
+.approved-service-questions { text-align: center; }
+.approved-service-questions details { text-align: start; width: min(100%, 54rem); margin-inline: auto; border-bottom: 1px solid currentColor; }
+.approved-service-questions summary { padding-block: .85rem; cursor: pointer; }
+.approved-service-close { padding-block: 2rem; }
+.approved-service-close a { display: inline-block; }
+.approved-directory-jumps { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; margin-block-end: 1rem; }
+.approved-directory-jumps a { display: inline-block; padding-block: .6rem; text-decoration: underline; text-underline-offset: .2em; }
+.approved-service-directory > section { margin-block: 2rem; }
+.approved-directory-cards { list-style: none; padding-inline-start: 0; margin-block: .8rem 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: 1.25rem; }
+.approved-directory-cards li { min-width: 0; }
+.approved-directory-cards a { display: block; height: 100%; border: 1px solid currentColor; color: inherit; border-radius: .4rem; overflow: hidden; }
+.approved-directory-cards a > div { padding: 1rem; }
+.approved-directory-cards img { display: block; width: 100%; height: auto; aspect-ratio: 1.6; object-fit: cover; }
+.approved-directory-cards h4 { text-decoration: underline; text-underline-offset: .2em; }
+.approved-service-page a:focus-visible, .approved-service-page summary:focus-visible, .approved-service-directory a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+@media (max-width: 760px) {
+  .approved-service-photo { min-height: 210px; }
+  .approved-service-page h1 { font-size: clamp(1.85rem, 7vw, 2.8rem); }
+}
+
+.approved-container { max-width: 73rem; width: min(calc(100% - 2rem), 73rem); margin-inline: auto; }
+.approved-jumps { display: flex; flex-wrap: wrap; gap: 1rem; padding-block: 1rem; }
+.approved-jumps a { padding-block: .2rem; text-decoration: underline; }
+.approved-chat-frame,.approved-executive-frame,.approved-team-frame { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); align-items: center; gap: clamp(1.4rem,4vw,4rem); min-width: 0; }
+.approved-service-page .section-rule { padding-block: 2rem; }
+@media(max-width: 760px) { .approved-chat-frame,.approved-executive-frame,.approved-team-frame { grid-template-columns: minmax(0, 1fr); } }

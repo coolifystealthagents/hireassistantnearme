@@ -1,3 +1,4 @@
+import additions from "../services/approved-additions.json";
 import { site } from '../data';
 import { fleetServices, postsPerPage } from '../fleet-data';
 import { publishedBlogPosts, publishedResearchPosts } from '../content-policy';
@@ -9,6 +10,7 @@ export function GET() {
   const paths = [...new Set([
     '', '/about', '/services', '/blog', '/research', '/research/archive',
     '/compare/local-vs-remote-assistant', '/contact-us', '/privacy', '/terms', '/cancellation-policy',
+    ...additions.services.map((s) => "/services/" + s.slug),
     ...fleetServices.map((service) => `/services/${service.slug}`),
     ...publishedBlogPosts.map((post) => `/blog/${post.slug}`),
     ...Array.from({ length: Math.max(0, pages - 1) }, (_, index) => `/blog/page/${index + 2}`),

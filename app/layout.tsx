@@ -46,5 +46,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     data-website-id="dc_8owz7ms1nwbt60"
     data-domain="hireassistantnearme.com"
     strategy="afterInteractive"
-  /></body></html>;
+  /><PostCoverAssets /></body></html>;
 }
+
+import PostCoverAssets from "./PostCoverAssets";

@@ -120,3 +120,17 @@ time{text-transform:none}
 
 /* Contrast for editorial labels, controls and section headings */
 html:root:has(link[rel="canonical"][href$="/research"]) body main > section.fleet-hero.editorial-index-hero > div.container.editorial-index-opening > div.editorial-index-copy > p.eyebrow{color:#d5aca5!important}
+
+/* Leave the description available to screen readers. */
+html:root:has(link[rel="canonical"]:is([href$="hireassistantnearme.com/"],[href$="hireassistantnearme.com"])) body main figure.hero-visual > figcaption:not(:has(a,button,input,h1,h2,h3,blockquote)),
+html:root:has(link[rel="canonical"][href$="hireassistantnearme.com/blog"]) body main figure.index-hero-visual > figcaption:not(:has(a,button,input,h1,h2,h3,blockquote)),
+html:root:has(link[rel="canonical"][href$="hireassistantnearme.com/blog/hire-filipino-virtual-assistant"]) body main figure.article-hero-image > figcaption:not(:has(a,button,input,h1,h2,h3,blockquote)),
+html:root:has(link[rel="canonical"][href$="hireassistantnearme.com/compare/local-vs-remote-assistant"]) body main figure.index-hero-visual > figcaption:not(:has(a,button,input,h1,h2,h3,blockquote)),
+html:root:has(link[rel="canonical"][href$="hireassistantnearme.com/research"]) body main figure.research-hero-visual > figcaption:not(:has(a,button,input,h1,h2,h3,blockquote)),
+html:root:has(link[rel="canonical"][href$="hireassistantnearme.com/services"]) body main figure.index-hero-visual > figcaption:not(:has(a,button,input,h1,h2,h3,blockquote)){position:absolute!important;inset:auto!important;width:1px!important;height:1px!important;min-height:0!important;min-width:0!important;overflow:hidden!important;clip-path:inset(50%)!important;white-space:nowrap!important;margin:-1px!important;padding:0!important;border:0!important;box-shadow:none!important;pointer-events:none!important}
+html:root:has(link[rel="canonical"]:is([href$="hireassistantnearme.com/"],[href$="hireassistantnearme.com"])) body main figure.hero-visual,
+html:root:has(link[rel="canonical"][href$="hireassistantnearme.com/blog"]) body main figure.index-hero-visual,
+html:root:has(link[rel="canonical"][href$="hireassistantnearme.com/blog/hire-filipino-virtual-assistant"]) body main figure.article-hero-image,
+html:root:has(link[rel="canonical"][href$="hireassistantnearme.com/compare/local-vs-remote-assistant"]) body main figure.index-hero-visual,
+html:root:has(link[rel="canonical"][href$="hireassistantnearme.com/research"]) body main figure.research-hero-visual,
+html:root:has(link[rel="canonical"][href$="hireassistantnearme.com/services"]) body main figure.index-hero-visual{border-bottom:0!important;padding-bottom:0!important}

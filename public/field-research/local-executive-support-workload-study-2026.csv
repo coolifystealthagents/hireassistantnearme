@@ -1,0 +1,892 @@
+Series,Occupation,Question,Answer,Value,N,Period,Lower bound,Upper bound,Source URL
+Occupations (%),Chief Executives,Telephone Conversations,Every day,91.98,35,08/2023,72.5514,98.0326,https://www.onetonline.org/link/details/11-1011.00
+Occupations (%),Chief Sustainability Officers,Telephone Conversations,Every day,81.48,27,08/2021,,,https://www.onetonline.org/link/details/11-1011.03
+Occupations (%),General and Operations Managers,Telephone Conversations,Every day,88.23,22,08/2023,49.0846,98.3144,https://www.onetonline.org/link/details/11-1021.00
+Occupations (%),Advertising and Promotions Managers,Telephone Conversations,Every day,73.85,17,08/2026,47.8123,89.7004,https://www.onetonline.org/link/details/11-2011.00
+Occupations (%),Marketing Managers,Telephone Conversations,Every day,89.89,19,08/2026,55.9091,98.4206,https://www.onetonline.org/link/details/11-2021.00
+Occupations (%),Sales Managers,Telephone Conversations,Every day,100.0,20,08/2025,,,https://www.onetonline.org/link/details/11-2022.00
+Occupations (%),Public Relations Managers,Telephone Conversations,Every day,77.78,36,08/2026,,,https://www.onetonline.org/link/details/11-2032.00
+Occupations (%),Administrative Services Managers,Telephone Conversations,Every day,80.17,45,07/2017,59.7812,91.6631,https://www.onetonline.org/link/details/11-3012.00
+Occupations (%),Facilities Managers,Telephone Conversations,Every day,83.0,31,08/2024,58.8782,94.3316,https://www.onetonline.org/link/details/11-3013.00
+Occupations (%),Security Managers,Telephone Conversations,Every day,88.89,18,08/2025,,,https://www.onetonline.org/link/details/11-3013.01
+Occupations (%),Computer and Information Systems Managers,Telephone Conversations,Every day,48.09,21,07/2016,18.2335,79.3730,https://www.onetonline.org/link/details/11-3021.00
+Occupations (%),Financial Managers,Telephone Conversations,Every day,57.55,21,08/2022,25.6718,84.1816,https://www.onetonline.org/link/details/11-3031.00
+Occupations (%),Treasurers and Controllers,Telephone Conversations,Every day,91.67,24,08/2026,,,https://www.onetonline.org/link/details/11-3031.01
+Occupations (%),Investment Fund Managers,Telephone Conversations,Every day,92.25,29,07/2014,74.4734,97.9809,https://www.onetonline.org/link/details/11-3031.03
+Occupations (%),Industrial Production Managers,Telephone Conversations,Every day,69.8,44,08/2021,50.3601,84.0380,https://www.onetonline.org/link/details/11-3051.00
+Occupations (%),Quality Control Systems Managers,Telephone Conversations,Every day,82.96,21,08/2022,53.6910,95.3383,https://www.onetonline.org/link/details/11-3051.01
+Occupations (%),Geothermal Production Managers,Telephone Conversations,Every day,100.0,17,07/2011,,,https://www.onetonline.org/link/details/11-3051.02
+Occupations (%),Biofuels Production Managers,Telephone Conversations,Every day,96.46,20,07/2016,77.3746,99.5407,https://www.onetonline.org/link/details/11-3051.03
+Occupations (%),Biomass Power Plant Managers,Telephone Conversations,Every day,82.77,21,08/2020,41.6860,96.9953,https://www.onetonline.org/link/details/11-3051.04
+Occupations (%),Hydroelectric Production Managers,Telephone Conversations,Every day,97.9,28,07/2016,85.3210,99.7344,https://www.onetonline.org/link/details/11-3051.06
+Occupations (%),Purchasing Managers,Telephone Conversations,Every day,94.74,19,08/2023,,,https://www.onetonline.org/link/details/11-3061.00
+Occupations (%),Supply Chain Managers,Telephone Conversations,Every day,100.0,20,07/2017,,,https://www.onetonline.org/link/details/11-3071.04
+Occupations (%),Compensation and Benefits Managers,Telephone Conversations,Every day,94.74,19,08/2023,,,https://www.onetonline.org/link/details/11-3111.00
+Occupations (%),Human Resources Managers,Telephone Conversations,Every day,85.0,20,08/2025,,,https://www.onetonline.org/link/details/11-3121.00
+Occupations (%),Training and Development Managers,Telephone Conversations,Every day,75.0,28,08/2024,,,https://www.onetonline.org/link/details/11-3131.00
+Occupations (%),Construction Managers,Telephone Conversations,Every day,89.47,19,08/2025,,,https://www.onetonline.org/link/details/11-9021.00
+Occupations (%),"Education and Childcare Administrators, Preschool and Daycare",Telephone Conversations,Every day,83.33,48,08/2026,,,https://www.onetonline.org/link/details/11-9031.00
+Occupations (%),"Education Administrators, Kindergarten through Secondary",Telephone Conversations,Every day,58.18,41,08/2026,27.8552,83.3687,https://www.onetonline.org/link/details/11-9032.00
+Occupations (%),"Education Administrators, Postsecondary",Telephone Conversations,Every day,73.37,40,08/2018,55.8001,85.7408,https://www.onetonline.org/link/details/11-9033.00
+Occupations (%),Architectural and Engineering Managers,Telephone Conversations,Every day,92.26,20,08/2020,67.0666,98.5851,https://www.onetonline.org/link/details/11-9041.00
+Occupations (%),Biofuels/Biodiesel Technology and Product Development Managers,Telephone Conversations,Every day,67.4,36,07/2014,37.0647,87.8935,https://www.onetonline.org/link/details/11-9041.01
+Occupations (%),Food Service Managers,Telephone Conversations,Every day,80.11,34,08/2025,51.2017,93.9230,https://www.onetonline.org/link/details/11-9051.00
+Occupations (%),Gambling Managers,Telephone Conversations,Every day,56.84,27,08/2023,31.6970,78.8885,https://www.onetonline.org/link/details/11-9071.00
+Occupations (%),"Entertainment and Recreation Managers, Except Gambling",Telephone Conversations,Every day,66.38,30,08/2026,41.2347,84.7490,https://www.onetonline.org/link/details/11-9072.00
+Occupations (%),Lodging Managers,Telephone Conversations,Every day,91.55,15,07/2017,51.5290,99.1026,https://www.onetonline.org/link/details/11-9081.00
+Occupations (%),Medical and Health Services Managers,Telephone Conversations,Every day,92.86,28,08/2022,,,https://www.onetonline.org/link/details/11-9111.00
+Occupations (%),Natural Sciences Managers,Telephone Conversations,Every day,42.29,21,08/2021,15.6125,74.3781,https://www.onetonline.org/link/details/11-9121.00
+Occupations (%),Clinical Research Coordinators,Telephone Conversations,Every day,37.57,19,08/2021,14.1332,68.7471,https://www.onetonline.org/link/details/11-9121.01
+Occupations (%),Water Resource Specialists,Telephone Conversations,Every day,80.0,20,08/2020,,,https://www.onetonline.org/link/details/11-9121.02
+Occupations (%),Postmasters and Mail Superintendents,Telephone Conversations,Every day,89.59,28,07/2016,64.5111,97.6024,https://www.onetonline.org/link/details/11-9131.00
+Occupations (%),"Property, Real Estate, and Community Association Managers",Telephone Conversations,Every day,74.07,27,08/2026,,,https://www.onetonline.org/link/details/11-9141.00
+Occupations (%),Social and Community Service Managers,Telephone Conversations,Every day,98.19,23,08/2018,86.3058,99.7860,https://www.onetonline.org/link/details/11-9151.00
+Occupations (%),Emergency Management Directors,Telephone Conversations,Every day,80.95,21,08/2023,,,https://www.onetonline.org/link/details/11-9161.00
+Occupations (%),Funeral Home Managers,Telephone Conversations,Every day,100.0,20,08/2024,,,https://www.onetonline.org/link/details/11-9171.00
+Occupations (%),Fitness and Wellness Coordinators,Telephone Conversations,Every day,68.0,25,08/2022,,,https://www.onetonline.org/link/details/11-9179.01
+Occupations (%),Regulatory Affairs Managers,Telephone Conversations,Every day,63.64,22,08/2024,,,https://www.onetonline.org/link/details/11-9199.01
+Occupations (%),Compliance Managers,Telephone Conversations,Every day,80.77,26,08/2019,50.1466,94.6082,https://www.onetonline.org/link/details/11-9199.02
+Occupations (%),Loss Prevention Managers,Telephone Conversations,Every day,80.95,21,08/2019,,,https://www.onetonline.org/link/details/11-9199.08
+Occupations (%),Wind Energy Operations Managers,Telephone Conversations,Every day,100.0,21,08/2021,,,https://www.onetonline.org/link/details/11-9199.09
+Occupations (%),Wind Energy Development Managers,Telephone Conversations,Every day,85.19,19,07/2016,38.3388,98.1548,https://www.onetonline.org/link/details/11-9199.10
+Occupations (%),Brownfield Redevelopment Specialists and Site Managers,Telephone Conversations,Every day,68.18,22,08/2021,,,https://www.onetonline.org/link/details/11-9199.11
+Occupations (%),"Agents and Business Managers of Artists, Performers, and Athletes",Telephone Conversations,Every day,100.0,22,08/2020,,,https://www.onetonline.org/link/details/13-1011.00
+Occupations (%),"Purchasing Agents, Except Wholesale, Retail, and Farm Products",Telephone Conversations,Every day,94.74,19,08/2025,,,https://www.onetonline.org/link/details/13-1023.00
+Occupations (%),"Claims Adjusters, Examiners, and Investigators",Telephone Conversations,Every day,100.0,46,08/2022,,,https://www.onetonline.org/link/details/13-1031.00
+Occupations (%),"Insurance Appraisers, Auto Damage",Telephone Conversations,Every day,100.0,22,07/2016,,,https://www.onetonline.org/link/details/13-1032.00
+Occupations (%),Environmental Compliance Inspectors,Telephone Conversations,Every day,95.0,20,08/2021,,,https://www.onetonline.org/link/details/13-1041.01
+Occupations (%),Equal Opportunity Representatives and Officers,Telephone Conversations,Every day,87.73,42,07/2015,75.0885,94.4330,https://www.onetonline.org/link/details/13-1041.03
+Occupations (%),Government Property Inspectors and Investigators,Telephone Conversations,Every day,81.69,18,07/2016,43.0434,96.3409,https://www.onetonline.org/link/details/13-1041.04
+Occupations (%),Coroners,Telephone Conversations,Every day,100.0,19,08/2024,,,https://www.onetonline.org/link/details/13-1041.06
+Occupations (%),Regulatory Affairs Specialists,Telephone Conversations,Every day,62.96,27,08/2026,,,https://www.onetonline.org/link/details/13-1041.07
+Occupations (%),Customs Brokers,Telephone Conversations,Every day,100.0,19,08/2026,,,https://www.onetonline.org/link/details/13-1041.08
+Occupations (%),Cost Estimators,Telephone Conversations,Every day,80.0,20,08/2023,,,https://www.onetonline.org/link/details/13-1051.00
+Occupations (%),Human Resources Specialists,Telephone Conversations,Every day,100.0,38,08/2019,,,https://www.onetonline.org/link/details/13-1071.00
+Occupations (%),Farm Labor Contractors,Telephone Conversations,Every day,70.38,14,08/2026,45.9006,86.9392,https://www.onetonline.org/link/details/13-1074.00
+Occupations (%),Labor Relations Specialists,Telephone Conversations,Every day,78.95,19,08/2023,,,https://www.onetonline.org/link/details/13-1075.00
+Occupations (%),Logisticians,Telephone Conversations,Every day,100.0,23,07/2016,,,https://www.onetonline.org/link/details/13-1081.00
+Occupations (%),Logistics Engineers,Telephone Conversations,Every day,65.22,23,08/2025,,,https://www.onetonline.org/link/details/13-1081.01
+Occupations (%),Logistics Analysts,Telephone Conversations,Every day,81.82,22,08/2020,,,https://www.onetonline.org/link/details/13-1081.02
+Occupations (%),Project Management Specialists,Telephone Conversations,Every day,48.48,33,08/2026,,,https://www.onetonline.org/link/details/13-1082.00
+Occupations (%),Management Analysts,Telephone Conversations,Every day,89.47,19,08/2022,,,https://www.onetonline.org/link/details/13-1111.00
+Occupations (%),"Meeting, Convention, and Event Planners",Telephone Conversations,Every day,93.64,25,07/2016,73.3741,98.7455,https://www.onetonline.org/link/details/13-1121.00
+Occupations (%),Fundraisers,Telephone Conversations,Every day,95.24,21,08/2021,,,https://www.onetonline.org/link/details/13-1131.00
+Occupations (%),"Compensation, Benefits, and Job Analysis Specialists",Telephone Conversations,Every day,85.71,21,08/2024,,,https://www.onetonline.org/link/details/13-1141.00
+Occupations (%),Training and Development Specialists,Telephone Conversations,Every day,52.17,23,08/2022,,,https://www.onetonline.org/link/details/13-1151.00
+Occupations (%),Market Research Analysts and Marketing Specialists,Telephone Conversations,Every day,40.0,20,08/2026,,,https://www.onetonline.org/link/details/13-1161.00
+Occupations (%),Search Marketing Strategists,Telephone Conversations,Every day,39.13,23,08/2021,,,https://www.onetonline.org/link/details/13-1161.01
+Occupations (%),Business Continuity Planners,Telephone Conversations,Every day,71.43,21,08/2025,,,https://www.onetonline.org/link/details/13-1199.04
+Occupations (%),Sustainability Specialists,Telephone Conversations,Every day,71.43,21,08/2020,,,https://www.onetonline.org/link/details/13-1199.05
+Occupations (%),Online Merchants,Telephone Conversations,Every day,80.6,26,07/2014,61.0028,91.6932,https://www.onetonline.org/link/details/13-1199.06
+Occupations (%),Security Management Specialists,Telephone Conversations,Every day,83.33,18,08/2025,,,https://www.onetonline.org/link/details/13-1199.07
+Occupations (%),Accountants and Auditors,Telephone Conversations,Every day,72.41,29,08/2026,,,https://www.onetonline.org/link/details/13-2011.00
+Occupations (%),Appraisers of Personal and Business Property,Telephone Conversations,Every day,65.22,23,08/2025,,,https://www.onetonline.org/link/details/13-2022.00
+Occupations (%),Appraisers and Assessors of Real Estate,Telephone Conversations,Every day,69.57,23,08/2025,,,https://www.onetonline.org/link/details/13-2023.00
+Occupations (%),Budget Analysts,Telephone Conversations,Every day,63.65,15,08/2024,31.5518,86.9290,https://www.onetonline.org/link/details/13-2031.00
+Occupations (%),Credit Analysts,Telephone Conversations,Every day,68.42,19,08/2020,,,https://www.onetonline.org/link/details/13-2041.00
+Occupations (%),Personal Financial Advisors,Telephone Conversations,Every day,68.0,25,08/2024,,,https://www.onetonline.org/link/details/13-2052.00
+Occupations (%),Insurance Underwriters,Telephone Conversations,Every day,89.66,29,08/2018,,,https://www.onetonline.org/link/details/13-2053.00
+Occupations (%),Financial Examiners,Telephone Conversations,Every day,47.83,23,08/2020,,,https://www.onetonline.org/link/details/13-2061.00
+Occupations (%),Credit Counselors,Telephone Conversations,Every day,67.86,28,08/2026,,,https://www.onetonline.org/link/details/13-2071.00
+Occupations (%),Loan Officers,Telephone Conversations,Every day,100.0,22,08/2020,,,https://www.onetonline.org/link/details/13-2072.00
+Occupations (%),"Tax Examiners and Collectors, and Revenue Agents",Telephone Conversations,Every day,66.23,23,08/2022,37.7910,86.3556,https://www.onetonline.org/link/details/13-2081.00
+Occupations (%),Tax Preparers,Telephone Conversations,Every day,65.0,20,08/2025,,,https://www.onetonline.org/link/details/13-2082.00
+Occupations (%),Financial Quantitative Analysts,Telephone Conversations,Every day,44.44,18,08/2023,,,https://www.onetonline.org/link/details/13-2099.01
+Occupations (%),"Fraud Examiners, Investigators and Analysts",Telephone Conversations,Every day,45.83,24,08/2026,,,https://www.onetonline.org/link/details/13-2099.04
+Occupations (%),Computer Systems Analysts,Telephone Conversations,Every day,78.56,22,08/2023,49.2177,93.2657,https://www.onetonline.org/link/details/15-1211.00
+Occupations (%),Health Informatics Specialists,Telephone Conversations,Every day,80.95,21,08/2024,,,https://www.onetonline.org/link/details/15-1211.01
+Occupations (%),Information Security Analysts,Telephone Conversations,Every day,65.43,25,08/2018,37.2707,85.7770,https://www.onetonline.org/link/details/15-1212.00
+Occupations (%),Computer and Information Research Scientists,Telephone Conversations,Every day,63.93,17,08/2019,31.8374,87.0566,https://www.onetonline.org/link/details/15-1221.00
+Occupations (%),Computer Network Support Specialists,Telephone Conversations,Every day,93.38,42,07/2014,67.1118,98.9861,https://www.onetonline.org/link/details/15-1231.00
+Occupations (%),Computer Network Architects,Telephone Conversations,Every day,60.0,20,08/2024,,,https://www.onetonline.org/link/details/15-1241.00
+Occupations (%),Telecommunications Engineering Specialists,Telephone Conversations,Every day,93.33,30,08/2026,,,https://www.onetonline.org/link/details/15-1241.01
+Occupations (%),Database Architects,Telephone Conversations,Every day,47.62,21,08/2023,,,https://www.onetonline.org/link/details/15-1243.00
+Occupations (%),Data Warehousing Specialists,Telephone Conversations,Every day,50.0,22,08/2018,,,https://www.onetonline.org/link/details/15-1243.01
+Occupations (%),Network and Computer Systems Administrators,Telephone Conversations,Every day,76.67,30,08/2026,,,https://www.onetonline.org/link/details/15-1244.00
+Occupations (%),Computer Programmers,Telephone Conversations,Every day,33.29,22,08/2018,9.6159,70.0669,https://www.onetonline.org/link/details/15-1251.00
+Occupations (%),Software Quality Assurance Analysts and Testers,Telephone Conversations,Every day,42.42,33,08/2022,,,https://www.onetonline.org/link/details/15-1253.00
+Occupations (%),Web Developers,Telephone Conversations,Every day,41.67,24,07/2017,,,https://www.onetonline.org/link/details/15-1254.00
+Occupations (%),Video Game Designers,Telephone Conversations,Every day,10.0,20,08/2022,,,https://www.onetonline.org/link/details/15-1255.01
+Occupations (%),Web Administrators,Telephone Conversations,Every day,50.0,20,08/2018,,,https://www.onetonline.org/link/details/15-1299.01
+Occupations (%),Geographic Information Systems Technologists and Technicians,Telephone Conversations,Every day,16.19,16,08/2026,3.8600,48.1723,https://www.onetonline.org/link/details/15-1299.02
+Occupations (%),Document Management Specialists,Telephone Conversations,Every day,73.68,19,08/2021,,,https://www.onetonline.org/link/details/15-1299.03
+Occupations (%),Penetration Testers,Telephone Conversations,Every day,52.63,19,08/2026,,,https://www.onetonline.org/link/details/15-1299.04
+Occupations (%),Information Security Engineers,Telephone Conversations,Every day,73.68,19,08/2025,,,https://www.onetonline.org/link/details/15-1299.05
+Occupations (%),Digital Forensics Analysts,Telephone Conversations,Every day,57.69,26,08/2026,,,https://www.onetonline.org/link/details/15-1299.06
+Occupations (%),Blockchain Engineers,Telephone Conversations,Every day,50.0,14,08/2026,,,https://www.onetonline.org/link/details/15-1299.07
+Occupations (%),Computer Systems Engineers/Architects,Telephone Conversations,Every day,60.0,20,08/2024,,,https://www.onetonline.org/link/details/15-1299.08
+Occupations (%),Information Technology Project Managers,Telephone Conversations,Every day,80.0,20,08/2019,,,https://www.onetonline.org/link/details/15-1299.09
+Occupations (%),Actuaries,Telephone Conversations,Every day,48.48,33,08/2026,,,https://www.onetonline.org/link/details/15-2011.00
+Occupations (%),Mathematicians,Telephone Conversations,Every day,15.79,19,08/2025,,,https://www.onetonline.org/link/details/15-2021.00
+Occupations (%),Operations Research Analysts,Telephone Conversations,Every day,28.57,21,08/2024,,,https://www.onetonline.org/link/details/15-2031.00
+Occupations (%),Statisticians,Telephone Conversations,Every day,50.0,18,08/2024,,,https://www.onetonline.org/link/details/15-2041.00
+Occupations (%),Biostatisticians,Telephone Conversations,Every day,29.17,24,08/2021,,,https://www.onetonline.org/link/details/15-2041.01
+Occupations (%),Data Scientists,Telephone Conversations,Every day,27.27,22,08/2026,,,https://www.onetonline.org/link/details/15-2051.00
+Occupations (%),Business Intelligence Analysts,Telephone Conversations,Every day,36.84,19,08/2024,,,https://www.onetonline.org/link/details/15-2051.01
+Occupations (%),Clinical Data Managers,Telephone Conversations,Every day,50.0,20,07/2016,,,https://www.onetonline.org/link/details/15-2051.02
+Occupations (%),Bioinformatics Technicians,Telephone Conversations,Every day,10.22,22,07/2014,2.3180,35.3411,https://www.onetonline.org/link/details/15-2099.01
+Occupations (%),"Architects, Except Landscape and Naval",Telephone Conversations,Every day,82.61,23,08/2026,,,https://www.onetonline.org/link/details/17-1011.00
+Occupations (%),Landscape Architects,Telephone Conversations,Every day,65.0,20,08/2025,,,https://www.onetonline.org/link/details/17-1012.00
+Occupations (%),Cartographers and Photogrammetrists,Telephone Conversations,Every day,68.29,16,08/2018,42.2563,86.3758,https://www.onetonline.org/link/details/17-1021.00
+Occupations (%),Surveyors,Telephone Conversations,Every day,75.0,20,08/2023,,,https://www.onetonline.org/link/details/17-1022.00
+Occupations (%),Geodetic Surveyors,Telephone Conversations,Every day,54.17,24,08/2022,,,https://www.onetonline.org/link/details/17-1022.01
+Occupations (%),Agricultural Engineers,Telephone Conversations,Every day,35.0,20,08/2024,,,https://www.onetonline.org/link/details/17-2021.00
+Occupations (%),Bioengineers and Biomedical Engineers,Telephone Conversations,Every day,17.39,23,08/2024,,,https://www.onetonline.org/link/details/17-2031.00
+Occupations (%),Chemical Engineers,Telephone Conversations,Every day,52.17,23,08/2025,,,https://www.onetonline.org/link/details/17-2041.00
+Occupations (%),Civil Engineers,Telephone Conversations,Every day,90.48,21,08/2021,,,https://www.onetonline.org/link/details/17-2051.00
+Occupations (%),Transportation Engineers,Telephone Conversations,Every day,86.36,22,08/2023,,,https://www.onetonline.org/link/details/17-2051.01
+Occupations (%),Water/Wastewater Engineers,Telephone Conversations,Every day,78.26,23,08/2020,,,https://www.onetonline.org/link/details/17-2051.02
+Occupations (%),Computer Hardware Engineers,Telephone Conversations,Every day,39.29,28,08/2021,,,https://www.onetonline.org/link/details/17-2061.00
+Occupations (%),Electrical Engineers,Telephone Conversations,Every day,79.94,19,08/2023,44.3559,95.2222,https://www.onetonline.org/link/details/17-2071.00
+Occupations (%),"Electronics Engineers, Except Computer",Telephone Conversations,Every day,26.11,19,08/2022,9.6424,53.9239,https://www.onetonline.org/link/details/17-2072.00
+Occupations (%),Radio Frequency Identification Device Specialists,Telephone Conversations,Every day,68.75,30,07/2015,43.8985,86.0781,https://www.onetonline.org/link/details/17-2072.01
+Occupations (%),Environmental Engineers,Telephone Conversations,Every day,88.89,18,08/2024,,,https://www.onetonline.org/link/details/17-2081.00
+Occupations (%),Fire-Prevention and Protection Engineers,Telephone Conversations,Every day,70.83,24,08/2025,,,https://www.onetonline.org/link/details/17-2111.02
+Occupations (%),Industrial Engineers,Telephone Conversations,Every day,73.45,22,08/2020,47.0968,89.5783,https://www.onetonline.org/link/details/17-2112.00
+Occupations (%),Human Factors Engineers and Ergonomists,Telephone Conversations,Every day,73.68,19,08/2024,,,https://www.onetonline.org/link/details/17-2112.01
+Occupations (%),Validation Engineers,Telephone Conversations,Every day,52.63,19,08/2018,,,https://www.onetonline.org/link/details/17-2112.02
+Occupations (%),Manufacturing Engineers,Telephone Conversations,Every day,61.54,26,07/2017,,,https://www.onetonline.org/link/details/17-2112.03
+Occupations (%),Marine Engineers and Naval Architects,Telephone Conversations,Every day,58.82,17,08/2025,,,https://www.onetonline.org/link/details/17-2121.00
+Occupations (%),Materials Engineers,Telephone Conversations,Every day,64.0,25,08/2026,,,https://www.onetonline.org/link/details/17-2131.00
+Occupations (%),Mechanical Engineers,Telephone Conversations,Every day,48.83,28,08/2024,28.7519,69.2985,https://www.onetonline.org/link/details/17-2141.00
+Occupations (%),Fuel Cell Engineers,Telephone Conversations,Every day,40.91,22,08/2022,,,https://www.onetonline.org/link/details/17-2141.01
+Occupations (%),Automotive Engineers,Telephone Conversations,Every day,70.0,20,08/2022,,,https://www.onetonline.org/link/details/17-2141.02
+Occupations (%),"Mining and Geological Engineers, Including Mining Safety Engineers",Telephone Conversations,Every day,43.99,19,08/2018,16.0829,76.2986,https://www.onetonline.org/link/details/17-2151.00
+Occupations (%),Nuclear Engineers,Telephone Conversations,Every day,65.0,20,08/2024,,,https://www.onetonline.org/link/details/17-2161.00
+Occupations (%),Petroleum Engineers,Telephone Conversations,Every day,87.35,19,08/2020,61.1720,96.8025,https://www.onetonline.org/link/details/17-2171.00
+Occupations (%),"Energy Engineers, Except Wind and Solar",Telephone Conversations,Every day,75.0,20,08/2026,,,https://www.onetonline.org/link/details/17-2199.03
+Occupations (%),Mechatronics Engineers,Telephone Conversations,Every day,40.09,20,08/2022,15.7975,70.4759,https://www.onetonline.org/link/details/17-2199.05
+Occupations (%),Microsystems Engineers,Telephone Conversations,Every day,51.6,18,07/2016,22.8017,79.3747,https://www.onetonline.org/link/details/17-2199.06
+Occupations (%),Photonics Engineers,Telephone Conversations,Every day,30.43,23,08/2018,,,https://www.onetonline.org/link/details/17-2199.07
+Occupations (%),Robotics Engineers,Telephone Conversations,Every day,60.0,30,08/2018,,,https://www.onetonline.org/link/details/17-2199.08
+Occupations (%),Nanosystems Engineers,Telephone Conversations,Every day,33.33,21,08/2023,,,https://www.onetonline.org/link/details/17-2199.09
+Occupations (%),Wind Energy Engineers,Telephone Conversations,Every day,48.59,37,07/2012,30.4856,67.0738,https://www.onetonline.org/link/details/17-2199.10
+Occupations (%),Solar Energy Systems Engineers,Telephone Conversations,Every day,89.29,28,08/2023,,,https://www.onetonline.org/link/details/17-2199.11
+Occupations (%),Architectural and Civil Drafters,Telephone Conversations,Every day,58.22,19,08/2026,27.6699,83.5398,https://www.onetonline.org/link/details/17-3011.00
+Occupations (%),Electrical and Electronics Drafters,Telephone Conversations,Every day,40.37,70,08/2022,22.0163,61.8853,https://www.onetonline.org/link/details/17-3012.00
+Occupations (%),Mechanical Drafters,Telephone Conversations,Every day,27.57,18,08/2026,11.1501,53.5952,https://www.onetonline.org/link/details/17-3013.00
+Occupations (%),Aerospace Engineering and Operations Technologists and Technicians,Telephone Conversations,Every day,73.85,17,08/2019,45.1278,90.6486,https://www.onetonline.org/link/details/17-3021.00
+Occupations (%),Civil Engineering Technologists and Technicians,Telephone Conversations,Every day,56.39,30,07/2017,25.9214,82.6905,https://www.onetonline.org/link/details/17-3022.00
+Occupations (%),Electrical and Electronic Engineering Technologists and Technicians,Telephone Conversations,Every day,27.44,25,08/2026,6.5175,67.2373,https://www.onetonline.org/link/details/17-3023.00
+Occupations (%),Electro-Mechanical and Mechatronics Technologists and Technicians,Telephone Conversations,Every day,59.57,42,08/2022,26.1594,85.9732,https://www.onetonline.org/link/details/17-3024.00
+Occupations (%),Robotics Technicians,Telephone Conversations,Every day,50.0,22,08/2018,,,https://www.onetonline.org/link/details/17-3024.01
+Occupations (%),Industrial Engineering Technologists and Technicians,Telephone Conversations,Every day,76.04,17,08/2026,49.9613,90.9764,https://www.onetonline.org/link/details/17-3026.00
+Occupations (%),Nanotechnology Engineering Technologists and Technicians,Telephone Conversations,Every day,10.0,20,08/2025,,,https://www.onetonline.org/link/details/17-3026.01
+Occupations (%),Mechanical Engineering Technologists and Technicians,Telephone Conversations,Every day,50.3,34,08/2022,30.8338,69.6835,https://www.onetonline.org/link/details/17-3027.00
+Occupations (%),Automotive Engineering Technicians,Telephone Conversations,Every day,48.15,27,07/2016,,,https://www.onetonline.org/link/details/17-3027.01
+Occupations (%),Calibration Technologists and Technicians,Telephone Conversations,Every day,28.4,15,08/2026,6.8031,68.3120,https://www.onetonline.org/link/details/17-3028.00
+Occupations (%),Non-Destructive Testing Specialists,Telephone Conversations,Every day,50.0,18,08/2023,,,https://www.onetonline.org/link/details/17-3029.01
+Occupations (%),Photonics Technicians,Telephone Conversations,Every day,54.55,22,08/2024,,,https://www.onetonline.org/link/details/17-3029.08
+Occupations (%),Surveying and Mapping Technicians,Telephone Conversations,Every day,38.91,37,08/2026,21.4614,59.7515,https://www.onetonline.org/link/details/17-3031.00
+Occupations (%),Animal Scientists,Telephone Conversations,Every day,73.91,23,08/2022,,,https://www.onetonline.org/link/details/19-1011.00
+Occupations (%),Food Scientists and Technologists,Telephone Conversations,Every day,70.0,20,08/2025,,,https://www.onetonline.org/link/details/19-1012.00
+Occupations (%),Soil and Plant Scientists,Telephone Conversations,Every day,42.86,21,08/2021,,,https://www.onetonline.org/link/details/19-1013.00
+Occupations (%),Biochemists and Biophysicists,Telephone Conversations,Every day,22.22,18,08/2020,,,https://www.onetonline.org/link/details/19-1021.00
+Occupations (%),Microbiologists,Telephone Conversations,Every day,47.37,19,08/2024,,,https://www.onetonline.org/link/details/19-1022.00
+Occupations (%),Zoologists and Wildlife Biologists,Telephone Conversations,Every day,55.17,29,08/2026,,,https://www.onetonline.org/link/details/19-1023.00
+Occupations (%),Molecular and Cellular Biologists,Telephone Conversations,Every day,7.69,26,08/2021,,,https://www.onetonline.org/link/details/19-1029.02
+Occupations (%),Geneticists,Telephone Conversations,Every day,8.0,25,08/2021,,,https://www.onetonline.org/link/details/19-1029.03
+Occupations (%),Biologists,Telephone Conversations,Every day,26.02,16,08/2025,7.9147,58.9934,https://www.onetonline.org/link/details/19-1029.04
+Occupations (%),Conservation Scientists,Telephone Conversations,Every day,73.91,23,08/2022,,,https://www.onetonline.org/link/details/19-1031.00
+Occupations (%),Range Managers,Telephone Conversations,Every day,58.33,24,08/2026,,,https://www.onetonline.org/link/details/19-1031.02
+Occupations (%),Park Naturalists,Telephone Conversations,Every day,55.56,27,08/2026,,,https://www.onetonline.org/link/details/19-1031.03
+Occupations (%),Foresters,Telephone Conversations,Every day,69.39,49,08/2026,,,https://www.onetonline.org/link/details/19-1032.00
+Occupations (%),Epidemiologists,Telephone Conversations,Every day,66.67,18,08/2023,,,https://www.onetonline.org/link/details/19-1041.00
+Occupations (%),"Medical Scientists, Except Epidemiologists",Telephone Conversations,Every day,22.34,26,08/2021,4.6738,62.8057,https://www.onetonline.org/link/details/19-1042.00
+Occupations (%),Astronomers,Telephone Conversations,Every day,4.35,23,08/2024,,,https://www.onetonline.org/link/details/19-2011.00
+Occupations (%),Physicists,Telephone Conversations,Every day,26.67,30,08/2026,,,https://www.onetonline.org/link/details/19-2012.00
+Occupations (%),Atmospheric and Space Scientists,Telephone Conversations,Every day,60.0,20,08/2024,,,https://www.onetonline.org/link/details/19-2021.00
+Occupations (%),Chemists,Telephone Conversations,Every day,40.37,18,08/2023,15.8229,70.9237,https://www.onetonline.org/link/details/19-2031.00
+Occupations (%),Materials Scientists,Telephone Conversations,Every day,42.86,21,08/2024,,,https://www.onetonline.org/link/details/19-2032.00
+Occupations (%),"Environmental Scientists and Specialists, Including Health",Telephone Conversations,Every day,75.32,30,08/2023,40.8967,93.0850,https://www.onetonline.org/link/details/19-2041.00
+Occupations (%),Climate Change Policy Analysts,Telephone Conversations,Every day,63.64,22,08/2021,,,https://www.onetonline.org/link/details/19-2041.01
+Occupations (%),Environmental Restoration Planners,Telephone Conversations,Every day,68.18,22,08/2021,,,https://www.onetonline.org/link/details/19-2041.02
+Occupations (%),Industrial Ecologists,Telephone Conversations,Every day,40.91,22,08/2021,,,https://www.onetonline.org/link/details/19-2041.03
+Occupations (%),"Geoscientists, Except Hydrologists and Geographers",Telephone Conversations,Every day,42.31,26,08/2026,,,https://www.onetonline.org/link/details/19-2042.00
+Occupations (%),Hydrologists,Telephone Conversations,Every day,38.1,21,08/2026,,,https://www.onetonline.org/link/details/19-2043.00
+Occupations (%),Remote Sensing Scientists and Technologists,Telephone Conversations,Every day,41.67,24,08/2023,,,https://www.onetonline.org/link/details/19-2099.01
+Occupations (%),Economists,Telephone Conversations,Every day,54.17,24,08/2024,,,https://www.onetonline.org/link/details/19-3011.00
+Occupations (%),Environmental Economists,Telephone Conversations,Every day,0.0,27,08/2020,,,https://www.onetonline.org/link/details/19-3011.01
+Occupations (%),Survey Researchers,Telephone Conversations,Every day,50.0,26,08/2025,,,https://www.onetonline.org/link/details/19-3022.00
+Occupations (%),Industrial-Organizational Psychologists,Telephone Conversations,Every day,64.0,25,08/2023,,,https://www.onetonline.org/link/details/19-3032.00
+Occupations (%),Clinical and Counseling Psychologists,Telephone Conversations,Every day,52.0,25,08/2024,,,https://www.onetonline.org/link/details/19-3033.00
+Occupations (%),School Psychologists,Telephone Conversations,Every day,69.23,26,08/2026,,,https://www.onetonline.org/link/details/19-3034.00
+Occupations (%),Neuropsychologists,Telephone Conversations,Every day,44.0,25,08/2024,,,https://www.onetonline.org/link/details/19-3039.02
+Occupations (%),Clinical Neuropsychologists,Telephone Conversations,Every day,26.09,23,08/2024,,,https://www.onetonline.org/link/details/19-3039.03
+Occupations (%),Sociologists,Telephone Conversations,Every day,10.53,19,08/2023,,,https://www.onetonline.org/link/details/19-3041.00
+Occupations (%),Urban and Regional Planners,Telephone Conversations,Every day,76.0,25,08/2021,,,https://www.onetonline.org/link/details/19-3051.00
+Occupations (%),Anthropologists and Archeologists,Telephone Conversations,Every day,23.53,17,08/2024,,,https://www.onetonline.org/link/details/19-3091.00
+Occupations (%),Geographers,Telephone Conversations,Every day,10.0,20,08/2023,,,https://www.onetonline.org/link/details/19-3092.00
+Occupations (%),Historians,Telephone Conversations,Every day,8.11,20,08/2025,2.0834,26.8204,https://www.onetonline.org/link/details/19-3093.00
+Occupations (%),Political Scientists,Telephone Conversations,Every day,16.0,25,08/2022,,,https://www.onetonline.org/link/details/19-3094.00
+Occupations (%),Transportation Planners,Telephone Conversations,Every day,73.68,19,08/2023,,,https://www.onetonline.org/link/details/19-3099.01
+Occupations (%),Agricultural Technicians,Telephone Conversations,Every day,28.25,18,08/2024,12.8172,51.3138,https://www.onetonline.org/link/details/19-4012.00
+Occupations (%),Precision Agriculture Technicians,Telephone Conversations,Every day,86.36,22,08/2023,,,https://www.onetonline.org/link/details/19-4012.01
+Occupations (%),Food Science Technicians,Telephone Conversations,Every day,24.95,16,08/2023,9.1978,52.1758,https://www.onetonline.org/link/details/19-4013.00
+Occupations (%),Biological Technicians,Telephone Conversations,Every day,25.13,16,08/2026,7.6890,57.5037,https://www.onetonline.org/link/details/19-4021.00
+Occupations (%),Chemical Technicians,Telephone Conversations,Every day,16.39,17,08/2021,3.0636,54.8774,https://www.onetonline.org/link/details/19-4031.00
+Occupations (%),"Environmental Science and Protection Technicians, Including Health",Telephone Conversations,Every day,68.18,22,08/2023,,,https://www.onetonline.org/link/details/19-4042.00
+Occupations (%),Nuclear Monitoring Technicians,Telephone Conversations,Every day,85.55,37,07/2014,71.0786,93.4527,https://www.onetonline.org/link/details/19-4051.02
+Occupations (%),Social Science Research Assistants,Telephone Conversations,Every day,12.97,28,08/2019,3.9383,35.1210,https://www.onetonline.org/link/details/19-4061.00
+Occupations (%),Forest and Conservation Technicians,Telephone Conversations,Every day,67.4,31,08/2018,36.3357,88.2168,https://www.onetonline.org/link/details/19-4071.00
+Occupations (%),Quality Control Analysts,Telephone Conversations,Every day,19.74,17,08/2020,6.3187,47.2725,https://www.onetonline.org/link/details/19-4099.01
+Occupations (%),Remote Sensing Technicians,Telephone Conversations,Every day,33.24,19,07/2012,8.2255,73.4514,https://www.onetonline.org/link/details/19-4099.03
+Occupations (%),Occupational Health and Safety Specialists,Telephone Conversations,Every day,73.91,23,08/2024,,,https://www.onetonline.org/link/details/19-5011.00
+Occupations (%),Occupational Health and Safety Technicians,Telephone Conversations,Every day,85.0,20,08/2024,,,https://www.onetonline.org/link/details/19-5012.00
+Occupations (%),Substance Abuse and Behavioral Disorder Counselors,Telephone Conversations,Every day,63.64,22,08/2026,,,https://www.onetonline.org/link/details/21-1011.00
+Occupations (%),"Educational, Guidance, and Career Counselors and Advisors",Telephone Conversations,Every day,95.62,30,08/2024,85.5515,98.7706,https://www.onetonline.org/link/details/21-1012.00
+Occupations (%),Marriage and Family Therapists,Telephone Conversations,Every day,53.57,28,08/2026,,,https://www.onetonline.org/link/details/21-1013.00
+Occupations (%),Mental Health Counselors,Telephone Conversations,Every day,59.26,27,08/2025,,,https://www.onetonline.org/link/details/21-1014.00
+Occupations (%),Rehabilitation Counselors,Telephone Conversations,Every day,97.06,34,08/2026,,,https://www.onetonline.org/link/details/21-1015.00
+Occupations (%),"Child, Family, and School Social Workers",Telephone Conversations,Every day,95.03,21,08/2018,66.7792,99.4530,https://www.onetonline.org/link/details/21-1021.00
+Occupations (%),Healthcare Social Workers,Telephone Conversations,Every day,100.0,26,08/2021,,,https://www.onetonline.org/link/details/21-1022.00
+Occupations (%),Mental Health and Substance Abuse Social Workers,Telephone Conversations,Every day,79.69,23,08/2021,58.4276,91.6349,https://www.onetonline.org/link/details/21-1023.00
+Occupations (%),Health Education Specialists,Telephone Conversations,Every day,76.53,19,08/2019,39.0629,94.3126,https://www.onetonline.org/link/details/21-1091.00
+Occupations (%),Probation Officers and Correctional Treatment Specialists,Telephone Conversations,Every day,85.67,35,08/2020,71.7321,93.3742,https://www.onetonline.org/link/details/21-1092.00
+Occupations (%),Social and Human Service Assistants,Telephone Conversations,Every day,82.04,27,08/2020,62.9524,92.4730,https://www.onetonline.org/link/details/21-1093.00
+Occupations (%),Community Health Workers,Telephone Conversations,Every day,99.63,16,08/2026,96.5980,99.9615,https://www.onetonline.org/link/details/21-1094.00
+Occupations (%),Clergy,Telephone Conversations,Every day,75.35,23,08/2023,48.4997,90.8420,https://www.onetonline.org/link/details/21-2011.00
+Occupations (%),"Directors, Religious Activities and Education",Telephone Conversations,Every day,47.33,17,08/2023,21.7025,74.4462,https://www.onetonline.org/link/details/21-2021.00
+Occupations (%),Lawyers,Telephone Conversations,Every day,88.6,23,08/2024,62.3919,97.3256,https://www.onetonline.org/link/details/23-1011.00
+Occupations (%),"Administrative Law Judges, Adjudicators, and Hearing Officers",Telephone Conversations,Every day,32.35,34,08/2026,,,https://www.onetonline.org/link/details/23-1021.00
+Occupations (%),"Arbitrators, Mediators, and Conciliators",Telephone Conversations,Every day,21.05,19,08/2024,,,https://www.onetonline.org/link/details/23-1022.00
+Occupations (%),"Judges, Magistrate Judges, and Magistrates",Telephone Conversations,Every day,57.59,20,08/2020,27.3447,83.0514,https://www.onetonline.org/link/details/23-1023.00
+Occupations (%),Paralegals and Legal Assistants,Telephone Conversations,Every day,72.8,18,08/2024,36.4759,92.5782,https://www.onetonline.org/link/details/23-2011.00
+Occupations (%),"Title Examiners, Abstractors, and Searchers",Telephone Conversations,Every day,62.39,22,08/2026,38.1428,81.6975,https://www.onetonline.org/link/details/23-2093.00
+Occupations (%),"Business Teachers, Postsecondary",Telephone Conversations,Every day,31.94,36,08/2019,12.2699,61.1711,https://www.onetonline.org/link/details/25-1011.00
+Occupations (%),"Computer Science Teachers, Postsecondary",Telephone Conversations,Every day,39.42,31,08/2019,17.2272,67.0402,https://www.onetonline.org/link/details/25-1021.00
+Occupations (%),"Mathematical Science Teachers, Postsecondary",Telephone Conversations,Every day,2.68,41,08/2019,0.4307,14.9393,https://www.onetonline.org/link/details/25-1022.00
+Occupations (%),"Architecture Teachers, Postsecondary",Telephone Conversations,Every day,14.33,27,08/2019,3.0566,46.9989,https://www.onetonline.org/link/details/25-1031.00
+Occupations (%),"Engineering Teachers, Postsecondary",Telephone Conversations,Every day,17.22,21,08/2019,5.4538,42.8663,https://www.onetonline.org/link/details/25-1032.00
+Occupations (%),"Biological Science Teachers, Postsecondary",Telephone Conversations,Every day,0.33,43,08/2019,0.0750,1.4783,https://www.onetonline.org/link/details/25-1042.00
+Occupations (%),"Forestry and Conservation Science Teachers, Postsecondary",Telephone Conversations,Every day,27.2,18,08/2020,13.4244,47.3715,https://www.onetonline.org/link/details/25-1043.00
+Occupations (%),"Atmospheric, Earth, Marine, and Space Sciences Teachers, Postsecondary",Telephone Conversations,Every day,13.89,36,08/2019,3.6413,40.7834,https://www.onetonline.org/link/details/25-1051.00
+Occupations (%),"Chemistry Teachers, Postsecondary",Telephone Conversations,Every day,29.55,33,08/2019,12.0901,56.1255,https://www.onetonline.org/link/details/25-1052.00
+Occupations (%),"Environmental Science Teachers, Postsecondary",Telephone Conversations,Every day,14.6,49,08/2019,4.4248,38.7127,https://www.onetonline.org/link/details/25-1053.00
+Occupations (%),"Physics Teachers, Postsecondary",Telephone Conversations,Every day,17.25,41,08/2019,6.2097,39.6398,https://www.onetonline.org/link/details/25-1054.00
+Occupations (%),"Anthropology and Archeology Teachers, Postsecondary",Telephone Conversations,Every day,4.76,21,08/2025,,,https://www.onetonline.org/link/details/25-1061.00
+Occupations (%),"Area, Ethnic, and Cultural Studies Teachers, Postsecondary",Telephone Conversations,Every day,0.9,40,08/2019,0.1818,4.3714,https://www.onetonline.org/link/details/25-1062.00
+Occupations (%),"Economics Teachers, Postsecondary",Telephone Conversations,Every day,18.78,25,08/2019,5.2163,49.2813,https://www.onetonline.org/link/details/25-1063.00
+Occupations (%),"Geography Teachers, Postsecondary",Telephone Conversations,Every day,13.91,38,08/2019,4.2770,36.8841,https://www.onetonline.org/link/details/25-1064.00
+Occupations (%),"Political Science Teachers, Postsecondary",Telephone Conversations,Every day,28.66,37,08/2019,9.2359,61.3264,https://www.onetonline.org/link/details/25-1065.00
+Occupations (%),"Psychology Teachers, Postsecondary",Telephone Conversations,Every day,11.18,29,08/2019,2.8489,35.0815,https://www.onetonline.org/link/details/25-1066.00
+Occupations (%),"Sociology Teachers, Postsecondary",Telephone Conversations,Every day,11.18,34,08/2019,2.6371,36.8849,https://www.onetonline.org/link/details/25-1067.00
+Occupations (%),"Health Specialties Teachers, Postsecondary",Telephone Conversations,Every day,48.5,19,08/2019,18.6332,79.4785,https://www.onetonline.org/link/details/25-1071.00
+Occupations (%),"Nursing Instructors and Teachers, Postsecondary",Telephone Conversations,Every day,40.79,35,08/2019,19.2068,66.6173,https://www.onetonline.org/link/details/25-1072.00
+Occupations (%),"Education Teachers, Postsecondary",Telephone Conversations,Every day,41.38,18,08/2019,18.4717,68.7393,https://www.onetonline.org/link/details/25-1081.00
+Occupations (%),"Criminal Justice and Law Enforcement Teachers, Postsecondary",Telephone Conversations,Every day,53.34,22,08/2019,26.2135,78.6192,https://www.onetonline.org/link/details/25-1111.00
+Occupations (%),"Law Teachers, Postsecondary",Telephone Conversations,Every day,3.85,26,08/2026,,,https://www.onetonline.org/link/details/25-1112.00
+Occupations (%),"Art, Drama, and Music Teachers, Postsecondary",Telephone Conversations,Every day,13.42,56,08/2019,5.2086,30.4388,https://www.onetonline.org/link/details/25-1121.00
+Occupations (%),"Communications Teachers, Postsecondary",Telephone Conversations,Every day,13.04,23,08/2026,,,https://www.onetonline.org/link/details/25-1122.00
+Occupations (%),"English Language and Literature Teachers, Postsecondary",Telephone Conversations,Every day,7.99,34,08/2019,1.8138,28.9895,https://www.onetonline.org/link/details/25-1123.00
+Occupations (%),"Foreign Language and Literature Teachers, Postsecondary",Telephone Conversations,Every day,12.47,23,08/2019,1.7995,52.5415,https://www.onetonline.org/link/details/25-1124.00
+Occupations (%),"History Teachers, Postsecondary",Telephone Conversations,Every day,11.01,22,08/2019,1.7764,45.8536,https://www.onetonline.org/link/details/25-1125.00
+Occupations (%),"Philosophy and Religion Teachers, Postsecondary",Telephone Conversations,Every day,23.54,32,08/2019,7.5356,53.7580,https://www.onetonline.org/link/details/25-1126.00
+Occupations (%),"Family and Consumer Sciences Teachers, Postsecondary",Telephone Conversations,Every day,33.64,27,08/2019,12.3270,64.6427,https://www.onetonline.org/link/details/25-1192.00
+Occupations (%),"Recreation and Fitness Studies Teachers, Postsecondary",Telephone Conversations,Every day,29.08,35,08/2019,12.3082,54.4901,https://www.onetonline.org/link/details/25-1193.00
+Occupations (%),"Career/Technical Education Teachers, Postsecondary",Telephone Conversations,Every day,24.12,41,08/2019,12.1624,42.1920,https://www.onetonline.org/link/details/25-1194.00
+Occupations (%),"Preschool Teachers, Except Special Education",Telephone Conversations,Every day,7.38,31,08/2019,0.9883,38.8590,https://www.onetonline.org/link/details/25-2011.00
+Occupations (%),"Kindergarten Teachers, Except Special Education",Telephone Conversations,Every day,22.97,39,08/2018,10.1399,44.0587,https://www.onetonline.org/link/details/25-2012.00
+Occupations (%),"Middle School Teachers, Except Special and Career/Technical Education",Telephone Conversations,Every day,9.35,22,08/2024,1.3655,43.4275,https://www.onetonline.org/link/details/25-2022.00
+Occupations (%),"Career/Technical Education Teachers, Middle School",Telephone Conversations,Every day,2.45,26,08/2026,0.7418,7.7833,https://www.onetonline.org/link/details/25-2023.00
+Occupations (%),"Secondary School Teachers, Except Special and Career/Technical Education",Telephone Conversations,Every day,24.2,34,08/2025,7.6020,55.3388,https://www.onetonline.org/link/details/25-2031.00
+Occupations (%),"Career/Technical Education Teachers, Secondary School",Telephone Conversations,Every day,21.98,38,08/2025,8.1665,47.1626,https://www.onetonline.org/link/details/25-2032.00
+Occupations (%),"Special Education Teachers, Preschool",Telephone Conversations,Every day,28.57,23,08/2026,11.8340,54.3858,https://www.onetonline.org/link/details/25-2051.00
+Occupations (%),"Special Education Teachers, Kindergarten",Telephone Conversations,Every day,13.69,25,08/2026,2.6995,47.5545,https://www.onetonline.org/link/details/25-2055.00
+Occupations (%),"Special Education Teachers, Elementary School",Telephone Conversations,Every day,21.82,26,08/2025,7.0722,50.5678,https://www.onetonline.org/link/details/25-2056.00
+Occupations (%),"Special Education Teachers, Middle School",Telephone Conversations,Every day,16.08,27,08/2026,3.1044,53.3952,https://www.onetonline.org/link/details/25-2057.00
+Occupations (%),"Special Education Teachers, Secondary School",Telephone Conversations,Every day,19.94,33,08/2025,6.1450,48.6412,https://www.onetonline.org/link/details/25-2058.00
+Occupations (%),Adapted Physical Education Specialists,Telephone Conversations,Every day,9.09,22,08/2026,,,https://www.onetonline.org/link/details/25-2059.01
+Occupations (%),"Adult Basic Education, Adult Secondary Education, and English as a Second Language Instructors",Telephone Conversations,Every day,14.61,22,08/2018,4.1421,40.3784,https://www.onetonline.org/link/details/25-3011.00
+Occupations (%),Self-Enrichment Teachers,Telephone Conversations,Every day,0.86,32,08/2019,0.1978,3.6938,https://www.onetonline.org/link/details/25-3021.00
+Occupations (%),Tutors,Telephone Conversations,Every day,14.29,21,08/2022,,,https://www.onetonline.org/link/details/25-3041.00
+Occupations (%),Archivists,Telephone Conversations,Every day,39.29,28,08/2024,,,https://www.onetonline.org/link/details/25-4011.00
+Occupations (%),Curators,Telephone Conversations,Every day,76.24,35,08/2018,56.8609,88.6501,https://www.onetonline.org/link/details/25-4012.00
+Occupations (%),Museum Technicians and Conservators,Telephone Conversations,Every day,20.0,25,08/2026,,,https://www.onetonline.org/link/details/25-4013.00
+Occupations (%),Librarians and Media Collections Specialists,Telephone Conversations,Every day,24.0,25,08/2026,,,https://www.onetonline.org/link/details/25-4022.00
+Occupations (%),Library Technicians,Telephone Conversations,Every day,60.42,36,07/2017,39.7611,77.9249,https://www.onetonline.org/link/details/25-4031.00
+Occupations (%),Farm and Home Management Educators,Telephone Conversations,Every day,88.89,27,08/2022,,,https://www.onetonline.org/link/details/25-9021.00
+Occupations (%),"Teaching Assistants, Preschool, Elementary, Middle, and Secondary School, Except Special Education",Telephone Conversations,Every day,3.24,21,08/2024,0.8364,11.7570,https://www.onetonline.org/link/details/25-9042.00
+Occupations (%),"Teaching Assistants, Special Education",Telephone Conversations,Every day,1.98,29,08/2025,0.2248,15.3850,https://www.onetonline.org/link/details/25-9043.00
+Occupations (%),"Teaching Assistants, Postsecondary",Telephone Conversations,Every day,3.75,32,07/2016,0.8870,14.4768,https://www.onetonline.org/link/details/25-9044.00
+Occupations (%),Art Directors,Telephone Conversations,Every day,40.32,16,08/2023,18.2691,67.1243,https://www.onetonline.org/link/details/27-1011.00
+Occupations (%),Craft Artists,Telephone Conversations,Every day,19.05,21,08/2025,,,https://www.onetonline.org/link/details/27-1012.00
+Occupations (%),"Fine Artists, Including Painters, Sculptors, and Illustrators",Telephone Conversations,Every day,28.69,17,07/2017,9.2192,61.4399,https://www.onetonline.org/link/details/27-1013.00
+Occupations (%),Commercial and Industrial Designers,Telephone Conversations,Every day,70.29,18,08/2019,28.5168,93.3477,https://www.onetonline.org/link/details/27-1021.00
+Occupations (%),Fashion Designers,Telephone Conversations,Every day,28.49,21,08/2024,12.5745,52.4610,https://www.onetonline.org/link/details/27-1022.00
+Occupations (%),Floral Designers,Telephone Conversations,Every day,95.45,22,08/2026,,,https://www.onetonline.org/link/details/27-1023.00
+Occupations (%),Graphic Designers,Telephone Conversations,Every day,52.63,19,08/2023,,,https://www.onetonline.org/link/details/27-1024.00
+Occupations (%),Interior Designers,Telephone Conversations,Every day,87.5,24,08/2024,,,https://www.onetonline.org/link/details/27-1025.00
+Occupations (%),Merchandise Displayers and Window Trimmers,Telephone Conversations,Every day,66.57,20,07/2015,27.8551,91.1269,https://www.onetonline.org/link/details/27-1026.00
+Occupations (%),Set and Exhibit Designers,Telephone Conversations,Every day,36.84,19,08/2021,,,https://www.onetonline.org/link/details/27-1027.00
+Occupations (%),Actors,Telephone Conversations,Every day,8.57,35,08/2026,,,https://www.onetonline.org/link/details/27-2011.00
+Occupations (%),Producers and Directors,Telephone Conversations,Every day,85.09,38,08/2022,63.7781,94.8684,https://www.onetonline.org/link/details/27-2012.00
+Occupations (%),Media Programming Directors,Telephone Conversations,Every day,49.67,19,08/2023,21.1128,78.4498,https://www.onetonline.org/link/details/27-2012.03
+Occupations (%),Talent Directors,Telephone Conversations,Every day,78.55,20,08/2019,41.7427,94.9256,https://www.onetonline.org/link/details/27-2012.04
+Occupations (%),Media Technical Directors/Managers,Telephone Conversations,Every day,93.86,17,08/2019,64.9342,99.2125,https://www.onetonline.org/link/details/27-2012.05
+Occupations (%),Athletes and Sports Competitors,Telephone Conversations,Every day,40.96,24,07/2016,18.3123,68.2153,https://www.onetonline.org/link/details/27-2021.00
+Occupations (%),Coaches and Scouts,Telephone Conversations,Every day,44.69,39,08/2019,20.8878,71.2082,https://www.onetonline.org/link/details/27-2022.00
+Occupations (%),"Umpires, Referees, and Other Sports Officials",Telephone Conversations,Every day,9.52,21,08/2021,,,https://www.onetonline.org/link/details/27-2023.00
+Occupations (%),Dancers,Telephone Conversations,Every day,2.91,16,08/2019,0.3371,21.0002,https://www.onetonline.org/link/details/27-2031.00
+Occupations (%),Choreographers,Telephone Conversations,Every day,47.62,21,08/2024,,,https://www.onetonline.org/link/details/27-2032.00
+Occupations (%),Music Directors and Composers,Telephone Conversations,Every day,41.72,45,08/2022,21.4616,65.2199,https://www.onetonline.org/link/details/27-2041.00
+Occupations (%),Musicians and Singers,Telephone Conversations,Every day,4.18,48,08/2022,0.8201,18.7184,https://www.onetonline.org/link/details/27-2042.00
+Occupations (%),"Disc Jockeys, Except Radio",Telephone Conversations,Every day,25.0,24,08/2026,,,https://www.onetonline.org/link/details/27-2091.00
+Occupations (%),Broadcast Announcers and Radio Disc Jockeys,Telephone Conversations,Every day,67.29,16,08/2025,34.6134,88.8851,https://www.onetonline.org/link/details/27-3011.00
+Occupations (%),"News Analysts, Reporters, and Journalists",Telephone Conversations,Every day,76.22,20,08/2026,50.5325,90.9548,https://www.onetonline.org/link/details/27-3023.00
+Occupations (%),Public Relations Specialists,Telephone Conversations,Every day,86.36,22,08/2022,,,https://www.onetonline.org/link/details/27-3031.00
+Occupations (%),Editors,Telephone Conversations,Every day,67.54,19,08/2026,46.7958,83.1123,https://www.onetonline.org/link/details/27-3041.00
+Occupations (%),Writers and Authors,Telephone Conversations,Every day,27.78,18,08/2026,,,https://www.onetonline.org/link/details/27-3043.00
+Occupations (%),"Poets, Lyricists and Creative Writers",Telephone Conversations,Every day,9.52,21,08/2024,,,https://www.onetonline.org/link/details/27-3043.05
+Occupations (%),Interpreters and Translators,Telephone Conversations,Every day,32.81,20,08/2021,11.8412,63.9747,https://www.onetonline.org/link/details/27-3091.00
+Occupations (%),Court Reporters and Simultaneous Captioners,Telephone Conversations,Every day,19.05,21,08/2026,,,https://www.onetonline.org/link/details/27-3092.00
+Occupations (%),Audio and Video Technicians,Telephone Conversations,Every day,39.46,22,08/2018,15.4078,69.9905,https://www.onetonline.org/link/details/27-4011.00
+Occupations (%),Broadcast Technicians,Telephone Conversations,Every day,22.83,12,08/2026,3.7023,69.4744,https://www.onetonline.org/link/details/27-4012.00
+Occupations (%),Sound Engineering Technicians,Telephone Conversations,Every day,38.1,21,08/2025,,,https://www.onetonline.org/link/details/27-4014.00
+Occupations (%),Photographers,Telephone Conversations,Every day,85.71,21,08/2021,,,https://www.onetonline.org/link/details/27-4021.00
+Occupations (%),"Camera Operators, Television, Video, and Film",Telephone Conversations,Every day,64.03,19,08/2019,26.7770,89.6497,https://www.onetonline.org/link/details/27-4031.00
+Occupations (%),Film and Video Editors,Telephone Conversations,Every day,57.74,19,08/2020,25.2864,84.6508,https://www.onetonline.org/link/details/27-4032.00
+Occupations (%),Chiropractors,Telephone Conversations,Every day,48.85,18,08/2026,21.3218,77.0876,https://www.onetonline.org/link/details/29-1011.00
+Occupations (%),"Dentists, General",Telephone Conversations,Every day,31.0,20,08/2026,10.4926,63.2581,https://www.onetonline.org/link/details/29-1021.00
+Occupations (%),Oral and Maxillofacial Surgeons,Telephone Conversations,Every day,61.54,26,08/2026,,,https://www.onetonline.org/link/details/29-1022.00
+Occupations (%),Orthodontists,Telephone Conversations,Every day,43.45,21,08/2023,20.7988,69.2144,https://www.onetonline.org/link/details/29-1023.00
+Occupations (%),Prosthodontists,Telephone Conversations,Every day,69.2,15,08/2024,36.8874,89.6197,https://www.onetonline.org/link/details/29-1024.00
+Occupations (%),Dietitians and Nutritionists,Telephone Conversations,Every day,73.33,30,08/2021,,,https://www.onetonline.org/link/details/29-1031.00
+Occupations (%),Optometrists,Telephone Conversations,Every day,40.0,20,08/2021,,,https://www.onetonline.org/link/details/29-1041.00
+Occupations (%),Pharmacists,Telephone Conversations,Every day,85.71,28,08/2026,,,https://www.onetonline.org/link/details/29-1051.00
+Occupations (%),Physician Assistants,Telephone Conversations,Every day,83.78,37,08/2021,,,https://www.onetonline.org/link/details/29-1071.00
+Occupations (%),Anesthesiologist Assistants,Telephone Conversations,Every day,33.33,27,08/2026,,,https://www.onetonline.org/link/details/29-1071.01
+Occupations (%),Podiatrists,Telephone Conversations,Every day,55.33,27,08/2022,23.9913,82.9363,https://www.onetonline.org/link/details/29-1081.00
+Occupations (%),Occupational Therapists,Telephone Conversations,Every day,40.91,22,08/2021,,,https://www.onetonline.org/link/details/29-1122.00
+Occupations (%),"Low Vision Therapists, Orientation and Mobility Specialists, and Vision Rehabilitation Therapists",Telephone Conversations,Every day,39.13,23,08/2021,,,https://www.onetonline.org/link/details/29-1122.01
+Occupations (%),Physical Therapists,Telephone Conversations,Every day,56.64,25,08/2020,31.7904,78.5406,https://www.onetonline.org/link/details/29-1123.00
+Occupations (%),Radiation Therapists,Telephone Conversations,Every day,81.95,36,07/2013,61.3745,92.8424,https://www.onetonline.org/link/details/29-1124.00
+Occupations (%),Recreational Therapists,Telephone Conversations,Every day,43.24,37,08/2022,,,https://www.onetonline.org/link/details/29-1125.00
+Occupations (%),Speech-Language Pathologists,Telephone Conversations,Every day,19.41,21,08/2022,4.7479,53.7977,https://www.onetonline.org/link/details/29-1127.00
+Occupations (%),Exercise Physiologists,Telephone Conversations,Every day,72.0,25,08/2026,,,https://www.onetonline.org/link/details/29-1128.00
+Occupations (%),Art Therapists,Telephone Conversations,Every day,42.86,35,08/2026,,,https://www.onetonline.org/link/details/29-1129.01
+Occupations (%),Music Therapists,Telephone Conversations,Every day,26.92,26,08/2021,,,https://www.onetonline.org/link/details/29-1129.02
+Occupations (%),Veterinarians,Telephone Conversations,Every day,96.67,24,08/2020,76.5289,99.6152,https://www.onetonline.org/link/details/29-1131.00
+Occupations (%),Registered Nurses,Telephone Conversations,Every day,95.7,34,08/2021,83.9184,98.9553,https://www.onetonline.org/link/details/29-1141.00
+Occupations (%),Acute Care Nurses,Telephone Conversations,Every day,95.0,20,08/2025,,,https://www.onetonline.org/link/details/29-1141.01
+Occupations (%),Advanced Practice Psychiatric Nurses,Telephone Conversations,Every day,77.27,22,08/2023,,,https://www.onetonline.org/link/details/29-1141.02
+Occupations (%),Critical Care Nurses,Telephone Conversations,Every day,96.3,27,08/2021,,,https://www.onetonline.org/link/details/29-1141.03
+Occupations (%),Clinical Nurse Specialists,Telephone Conversations,Every day,90.0,20,08/2025,,,https://www.onetonline.org/link/details/29-1141.04
+Occupations (%),Nurse Anesthetists,Telephone Conversations,Every day,61.54,26,08/2021,,,https://www.onetonline.org/link/details/29-1151.00
+Occupations (%),Nurse Midwives,Telephone Conversations,Every day,84.38,32,08/2021,,,https://www.onetonline.org/link/details/29-1161.00
+Occupations (%),Nurse Practitioners,Telephone Conversations,Every day,100.0,22,08/2021,,,https://www.onetonline.org/link/details/29-1171.00
+Occupations (%),Audiologists,Telephone Conversations,Every day,90.48,21,08/2021,,,https://www.onetonline.org/link/details/29-1181.00
+Occupations (%),Anesthesiologists,Telephone Conversations,Every day,78.26,20,08/2026,55.6213,91.1776,https://www.onetonline.org/link/details/29-1211.00
+Occupations (%),Dermatologists,Telephone Conversations,Every day,59.06,26,08/2021,29.6255,83.1700,https://www.onetonline.org/link/details/29-1213.00
+Occupations (%),Emergency Medicine Physicians,Telephone Conversations,Every day,96.67,30,08/2025,,,https://www.onetonline.org/link/details/29-1214.00
+Occupations (%),General Internal Medicine Physicians,Telephone Conversations,Every day,72.65,22,08/2021,35.3359,92.8089,https://www.onetonline.org/link/details/29-1216.00
+Occupations (%),Neurologists,Telephone Conversations,Every day,82.27,21,07/2012,50.7487,95.4340,https://www.onetonline.org/link/details/29-1217.00
+Occupations (%),Obstetricians and Gynecologists,Telephone Conversations,Every day,93.41,17,08/2023,63.8176,99.1297,https://www.onetonline.org/link/details/29-1218.00
+Occupations (%),"Pediatricians, General",Telephone Conversations,Every day,65.57,21,08/2020,30.2322,89.3258,https://www.onetonline.org/link/details/29-1221.00
+Occupations (%),"Physicians, Pathologists",Telephone Conversations,Every day,83.05,24,08/2020,54.8943,95.1776,https://www.onetonline.org/link/details/29-1222.00
+Occupations (%),Psychiatrists,Telephone Conversations,Every day,91.18,15,08/2026,66.7561,98.1544,https://www.onetonline.org/link/details/29-1223.00
+Occupations (%),Radiologists,Telephone Conversations,Every day,94.08,22,08/2023,69.7941,99.0921,https://www.onetonline.org/link/details/29-1224.00
+Occupations (%),Allergists and Immunologists,Telephone Conversations,Every day,84.2,27,08/2022,66.2750,93.5320,https://www.onetonline.org/link/details/29-1229.01
+Occupations (%),Hospitalists,Telephone Conversations,Every day,100.0,24,08/2021,,,https://www.onetonline.org/link/details/29-1229.02
+Occupations (%),Physical Medicine and Rehabilitation Physicians,Telephone Conversations,Every day,64.0,25,08/2026,,,https://www.onetonline.org/link/details/29-1229.04
+Occupations (%),Preventive Medicine Physicians,Telephone Conversations,Every day,82.35,17,08/2023,,,https://www.onetonline.org/link/details/29-1229.05
+Occupations (%),Sports Medicine Physicians,Telephone Conversations,Every day,43.75,32,08/2026,,,https://www.onetonline.org/link/details/29-1229.06
+Occupations (%),Acupuncturists,Telephone Conversations,Every day,51.85,27,08/2025,,,https://www.onetonline.org/link/details/29-1291.00
+Occupations (%),Dental Hygienists,Telephone Conversations,Every day,33.31,17,08/2021,9.2972,70.8806,https://www.onetonline.org/link/details/29-1292.00
+Occupations (%),Naturopathic Physicians,Telephone Conversations,Every day,80.0,25,08/2021,,,https://www.onetonline.org/link/details/29-1299.01
+Occupations (%),Orthoptists,Telephone Conversations,Every day,50.0,32,08/2026,,,https://www.onetonline.org/link/details/29-1299.02
+Occupations (%),Medical and Clinical Laboratory Technologists,Telephone Conversations,Every day,99.38,32,08/2025,94.6518,99.9312,https://www.onetonline.org/link/details/29-2011.00
+Occupations (%),Cytogenetic Technologists,Telephone Conversations,Every day,20.0,20,08/2026,,,https://www.onetonline.org/link/details/29-2011.01
+Occupations (%),Cytotechnologists,Telephone Conversations,Every day,40.91,22,08/2021,,,https://www.onetonline.org/link/details/29-2011.02
+Occupations (%),Histotechnologists,Telephone Conversations,Every day,52.38,21,08/2024,,,https://www.onetonline.org/link/details/29-2011.04
+Occupations (%),Medical and Clinical Laboratory Technicians,Telephone Conversations,Every day,58.69,21,08/2026,31.5096,81.4320,https://www.onetonline.org/link/details/29-2012.00
+Occupations (%),Histology Technicians,Telephone Conversations,Every day,40.0,25,08/2025,,,https://www.onetonline.org/link/details/29-2012.01
+Occupations (%),Cardiovascular Technologists and Technicians,Telephone Conversations,Every day,60.54,35,07/2014,36.5654,80.3270,https://www.onetonline.org/link/details/29-2031.00
+Occupations (%),Diagnostic Medical Sonographers,Telephone Conversations,Every day,49.18,23,08/2026,21.8931,76.9584,https://www.onetonline.org/link/details/29-2032.00
+Occupations (%),Nuclear Medicine Technologists,Telephone Conversations,Every day,88.99,40,07/2013,69.9228,96.5613,https://www.onetonline.org/link/details/29-2033.00
+Occupations (%),Radiologic Technologists and Technicians,Telephone Conversations,Every day,82.14,28,08/2026,,,https://www.onetonline.org/link/details/29-2034.00
+Occupations (%),Magnetic Resonance Imaging Technologists,Telephone Conversations,Every day,73.91,23,08/2023,,,https://www.onetonline.org/link/details/29-2035.00
+Occupations (%),Medical Dosimetrists,Telephone Conversations,Every day,80.0,20,08/2024,,,https://www.onetonline.org/link/details/29-2036.00
+Occupations (%),Paramedics,Telephone Conversations,Every day,48.28,29,08/2026,,,https://www.onetonline.org/link/details/29-2043.00
+Occupations (%),Dietetic Technicians,Telephone Conversations,Every day,57.86,16,08/2021,31.8990,80.0938,https://www.onetonline.org/link/details/29-2051.00
+Occupations (%),Pharmacy Technicians,Telephone Conversations,Every day,100.0,26,08/2021,,,https://www.onetonline.org/link/details/29-2052.00
+Occupations (%),Psychiatric Technicians,Telephone Conversations,Every day,76.56,22,08/2023,44.3969,93.0340,https://www.onetonline.org/link/details/29-2053.00
+Occupations (%),Surgical Technologists,Telephone Conversations,Every day,49.73,20,08/2026,22.9770,76.6328,https://www.onetonline.org/link/details/29-2055.00
+Occupations (%),Veterinary Technologists and Technicians,Telephone Conversations,Every day,77.98,33,08/2020,53.0695,91.7312,https://www.onetonline.org/link/details/29-2056.00
+Occupations (%),Ophthalmic Medical Technicians,Telephone Conversations,Every day,81.82,22,08/2020,,,https://www.onetonline.org/link/details/29-2057.00
+Occupations (%),Licensed Practical and Licensed Vocational Nurses,Telephone Conversations,Every day,84.12,36,08/2021,66.9506,93.2621,https://www.onetonline.org/link/details/29-2061.00
+Occupations (%),Medical Records Specialists,Telephone Conversations,Every day,78.94,25,08/2026,45.0740,94.4844,https://www.onetonline.org/link/details/29-2072.00
+Occupations (%),"Opticians, Dispensing",Telephone Conversations,Every day,100.0,24,08/2022,,,https://www.onetonline.org/link/details/29-2081.00
+Occupations (%),Orthotists and Prosthetists,Telephone Conversations,Every day,95.0,20,08/2024,,,https://www.onetonline.org/link/details/29-2091.00
+Occupations (%),Hearing Aid Specialists,Telephone Conversations,Every day,78.24,16,08/2020,43.8839,94.2985,https://www.onetonline.org/link/details/29-2092.00
+Occupations (%),Neurodiagnostic Technologists,Telephone Conversations,Every day,70.97,31,08/2022,,,https://www.onetonline.org/link/details/29-2099.01
+Occupations (%),Ophthalmic Medical Technologists,Telephone Conversations,Every day,70.0,20,08/2020,,,https://www.onetonline.org/link/details/29-2099.05
+Occupations (%),Patient Representatives,Telephone Conversations,Every day,84.62,26,08/2026,,,https://www.onetonline.org/link/details/29-2099.08
+Occupations (%),Athletic Trainers,Telephone Conversations,Every day,38.26,19,08/2021,16.3860,66.2134,https://www.onetonline.org/link/details/29-9091.00
+Occupations (%),Genetic Counselors,Telephone Conversations,Every day,90.0,20,08/2026,,,https://www.onetonline.org/link/details/29-9092.00
+Occupations (%),Surgical Assistants,Telephone Conversations,Every day,62.67,13,08/2026,31.1536,86.1621,https://www.onetonline.org/link/details/29-9093.00
+Occupations (%),Midwives,Telephone Conversations,Every day,66.48,22,08/2021,42.9611,83.9342,https://www.onetonline.org/link/details/29-9099.01
+Occupations (%),Home Health Aides,Telephone Conversations,Every day,54.44,15,08/2026,21.6536,83.7860,https://www.onetonline.org/link/details/31-1121.00
+Occupations (%),Nursing Assistants,Telephone Conversations,Every day,25.0,29,08/2020,9.4945,51.4490,https://www.onetonline.org/link/details/31-1131.00
+Occupations (%),Orderlies,Telephone Conversations,Every day,90.17,31,07/2016,74.1411,96.7051,https://www.onetonline.org/link/details/31-1132.00
+Occupations (%),Psychiatric Aides,Telephone Conversations,Every day,46.97,20,08/2023,24.7884,70.4253,https://www.onetonline.org/link/details/31-1133.00
+Occupations (%),Occupational Therapy Aides,Telephone Conversations,Every day,33.27,18,08/2020,11.2208,66.2969,https://www.onetonline.org/link/details/31-2012.00
+Occupations (%),Physical Therapist Assistants,Telephone Conversations,Every day,35.27,20,08/2020,24.1610,48.2358,https://www.onetonline.org/link/details/31-2021.00
+Occupations (%),Physical Therapist Aides,Telephone Conversations,Every day,53.29,20,08/2023,25.1621,79.4713,https://www.onetonline.org/link/details/31-2022.00
+Occupations (%),Massage Therapists,Telephone Conversations,Every day,32.14,28,08/2026,,,https://www.onetonline.org/link/details/31-9011.00
+Occupations (%),Dental Assistants,Telephone Conversations,Every day,65.87,18,08/2021,35.4703,87.1376,https://www.onetonline.org/link/details/31-9091.00
+Occupations (%),Medical Assistants,Telephone Conversations,Every day,80.41,20,08/2021,41.2491,95.9982,https://www.onetonline.org/link/details/31-9092.00
+Occupations (%),Medical Equipment Preparers,Telephone Conversations,Every day,60.3,16,08/2026,35.3141,80.8611,https://www.onetonline.org/link/details/31-9093.00
+Occupations (%),Medical Transcriptionists,Telephone Conversations,Every day,65.48,16,08/2021,33.2810,87.8241,https://www.onetonline.org/link/details/31-9094.00
+Occupations (%),Pharmacy Aides,Telephone Conversations,Every day,96.36,15,08/2026,77.3533,99.5161,https://www.onetonline.org/link/details/31-9095.00
+Occupations (%),Veterinary Assistants and Laboratory Animal Caretakers,Telephone Conversations,Every day,66.51,24,08/2020,38.7918,86.1538,https://www.onetonline.org/link/details/31-9096.00
+Occupations (%),Phlebotomists,Telephone Conversations,Every day,83.33,24,08/2026,,,https://www.onetonline.org/link/details/31-9097.00
+Occupations (%),Speech-Language Pathology Assistants,Telephone Conversations,Every day,32.4,16,08/2022,11.2596,64.4102,https://www.onetonline.org/link/details/31-9099.01
+Occupations (%),Endoscopy Technicians,Telephone Conversations,Every day,34.78,23,08/2023,,,https://www.onetonline.org/link/details/31-9099.02
+Occupations (%),First-Line Supervisors of Correctional Officers,Telephone Conversations,Every day,91.73,28,08/2020,68.8305,98.2357,https://www.onetonline.org/link/details/33-1011.00
+Occupations (%),First-Line Supervisors of Police and Detectives,Telephone Conversations,Every day,100.0,28,08/2024,,,https://www.onetonline.org/link/details/33-1012.00
+Occupations (%),First-Line Supervisors of Firefighting and Prevention Workers,Telephone Conversations,Every day,94.73,16,08/2026,69.9681,99.2842,https://www.onetonline.org/link/details/33-1021.00
+Occupations (%),First-Line Supervisors of Security Workers,Telephone Conversations,Every day,95.2,20,08/2025,67.4128,99.4775,https://www.onetonline.org/link/details/33-1091.00
+Occupations (%),Firefighters,Telephone Conversations,Every day,8.16,28,08/2026,2.1045,26.8607,https://www.onetonline.org/link/details/33-2011.00
+Occupations (%),Fire Inspectors and Investigators,Telephone Conversations,Every day,92.58,43,08/2022,78.8680,97.6569,https://www.onetonline.org/link/details/33-2021.00
+Occupations (%),Forest Fire Inspectors and Prevention Specialists,Telephone Conversations,Every day,77.22,18,08/2019,50.6459,91.8044,https://www.onetonline.org/link/details/33-2022.00
+Occupations (%),Bailiffs,Telephone Conversations,Every day,35.99,17,08/2020,13.8922,66.2084,https://www.onetonline.org/link/details/33-3011.00
+Occupations (%),Correctional Officers and Jailers,Telephone Conversations,Every day,85.47,27,08/2023,62.5062,95.4012,https://www.onetonline.org/link/details/33-3012.00
+Occupations (%),Detectives and Criminal Investigators,Telephone Conversations,Every day,100.0,21,08/2026,,,https://www.onetonline.org/link/details/33-3021.00
+Occupations (%),Police Identification and Records Officers,Telephone Conversations,Every day,59.08,20,08/2025,26.3089,85.3780,https://www.onetonline.org/link/details/33-3021.02
+Occupations (%),Intelligence Analysts,Telephone Conversations,Every day,78.26,23,08/2024,,,https://www.onetonline.org/link/details/33-3021.06
+Occupations (%),Fish and Game Wardens,Telephone Conversations,Every day,95.72,19,08/2026,68.6382,99.5634,https://www.onetonline.org/link/details/33-3031.00
+Occupations (%),Parking Enforcement Workers,Telephone Conversations,Every day,14.56,12,08/2026,3.0552,47.9550,https://www.onetonline.org/link/details/33-3041.00
+Occupations (%),Police and Sheriff's Patrol Officers,Telephone Conversations,Every day,67.82,40,08/2026,49.2607,82.0619,https://www.onetonline.org/link/details/33-3051.00
+Occupations (%),Customs and Border Protection Officers,Telephone Conversations,Every day,83.92,27,07/2012,52.5329,96.0956,https://www.onetonline.org/link/details/33-3051.04
+Occupations (%),Animal Control Workers,Telephone Conversations,Every day,100.0,26,08/2025,,,https://www.onetonline.org/link/details/33-9011.00
+Occupations (%),Private Detectives and Investigators,Telephone Conversations,Every day,93.63,35,07/2015,71.7902,98.8353,https://www.onetonline.org/link/details/33-9021.00
+Occupations (%),Gambling Surveillance Officers and Gambling Investigators,Telephone Conversations,Every day,92.83,30,08/2019,75.2758,98.2167,https://www.onetonline.org/link/details/33-9031.00
+Occupations (%),Crossing Guards and Flaggers,Telephone Conversations,Every day,11.06,32,07/2016,1.8517,45.0428,https://www.onetonline.org/link/details/33-9091.00
+Occupations (%),"Lifeguards, Ski Patrol, and Other Recreational Protective Service Workers",Telephone Conversations,Every day,31.3,33,08/2020,13.8850,56.2810,https://www.onetonline.org/link/details/33-9092.00
+Occupations (%),Transportation Security Screeners,Telephone Conversations,Every day,25.93,27,06/2009,,,https://www.onetonline.org/link/details/33-9093.00
+Occupations (%),School Bus Monitors,Telephone Conversations,Every day,28.84,35,08/2026,11.0940,56.8190,https://www.onetonline.org/link/details/33-9094.00
+Occupations (%),Retail Loss Prevention Specialists,Telephone Conversations,Every day,79.84,31,07/2014,51.1691,93.7359,https://www.onetonline.org/link/details/33-9099.02
+Occupations (%),Chefs and Head Cooks,Telephone Conversations,Every day,70.83,24,08/2025,,,https://www.onetonline.org/link/details/35-1011.00
+Occupations (%),First-Line Supervisors of Food Preparation and Serving Workers,Telephone Conversations,Every day,80.09,24,08/2025,47.0290,94.7956,https://www.onetonline.org/link/details/35-1012.00
+Occupations (%),"Cooks, Fast Food",Telephone Conversations,Every day,23.73,36,08/2026,10.4464,45.3517,https://www.onetonline.org/link/details/35-2011.00
+Occupations (%),"Cooks, Institution and Cafeteria",Telephone Conversations,Every day,35.37,49,08/2019,18.4176,57.0108,https://www.onetonline.org/link/details/35-2012.00
+Occupations (%),"Cooks, Private Household",Telephone Conversations,Every day,19.23,26,08/2023,,,https://www.onetonline.org/link/details/35-2013.00
+Occupations (%),"Cooks, Restaurant",Telephone Conversations,Every day,10.93,23,08/2025,2.0664,41.6637,https://www.onetonline.org/link/details/35-2014.00
+Occupations (%),Food Preparation Workers,Telephone Conversations,Every day,45.71,22,08/2024,16.4660,78.2454,https://www.onetonline.org/link/details/35-2021.00
+Occupations (%),Bartenders,Telephone Conversations,Every day,38.93,25,07/2017,15.2075,69.3841,https://www.onetonline.org/link/details/35-3011.00
+Occupations (%),Baristas,Telephone Conversations,Every day,28.91,21,08/2026,14.8395,48.7006,https://www.onetonline.org/link/details/35-3023.01
+Occupations (%),Waiters and Waitresses,Telephone Conversations,Every day,50.55,40,08/2025,23.9882,76.8019,https://www.onetonline.org/link/details/35-3031.00
+Occupations (%),"Food Servers, Nonrestaurant",Telephone Conversations,Every day,41.46,29,08/2020,14.5250,74.6895,https://www.onetonline.org/link/details/35-3041.00
+Occupations (%),Dishwashers,Telephone Conversations,Every day,14.47,24,08/2025,1.7951,61.0152,https://www.onetonline.org/link/details/35-9021.00
+Occupations (%),"Hosts and Hostesses, Restaurant, Lounge, and Coffee Shop",Telephone Conversations,Every day,62.81,23,08/2025,29.8417,87.0191,https://www.onetonline.org/link/details/35-9031.00
+Occupations (%),First-Line Supervisors of Housekeeping and Janitorial Workers,Telephone Conversations,Every day,76.09,22,08/2020,46.7286,92.0320,https://www.onetonline.org/link/details/37-1011.00
+Occupations (%),"First-Line Supervisors of Landscaping, Lawn Service, and Groundskeeping Workers",Telephone Conversations,Every day,84.55,17,08/2021,52.9811,96.3724,https://www.onetonline.org/link/details/37-1012.00
+Occupations (%),"Janitors and Cleaners, Except Maids and Housekeeping Cleaners",Telephone Conversations,Every day,23.67,24,08/2023,7.9241,52.7649,https://www.onetonline.org/link/details/37-2011.00
+Occupations (%),Maids and Housekeeping Cleaners,Telephone Conversations,Every day,26.78,28,08/2020,9.8023,55.1822,https://www.onetonline.org/link/details/37-2012.00
+Occupations (%),Pest Control Workers,Telephone Conversations,Every day,71.99,43,07/2015,49.7806,86.9569,https://www.onetonline.org/link/details/37-2021.00
+Occupations (%),Landscaping and Groundskeeping Workers,Telephone Conversations,Every day,10.73,26,08/2026,0.9730,59.5404,https://www.onetonline.org/link/details/37-3011.00
+Occupations (%),Tree Trimmers and Pruners,Telephone Conversations,Every day,56.53,18,08/2018,25.9180,82.8532,https://www.onetonline.org/link/details/37-3013.00
+Occupations (%),"First-Line Supervisors of Entertainment and Recreation Workers, Except Gambling Services",Telephone Conversations,Every day,64.05,36,08/2026,40.2895,82.4640,https://www.onetonline.org/link/details/39-1014.00
+Occupations (%),First-Line Supervisors of Personal Service Workers,Telephone Conversations,Every day,83.78,16,08/2024,42.8841,97.2625,https://www.onetonline.org/link/details/39-1022.00
+Occupations (%),Animal Trainers,Telephone Conversations,Every day,47.49,40,07/2014,28.1537,67.6120,https://www.onetonline.org/link/details/39-2011.00
+Occupations (%),Animal Caretakers,Telephone Conversations,Every day,52.16,35,08/2019,30.3095,73.2170,https://www.onetonline.org/link/details/39-2021.00
+Occupations (%),Gambling Dealers,Telephone Conversations,Every day,7.14,26,08/2019,0.8794,39.9876,https://www.onetonline.org/link/details/39-3011.00
+Occupations (%),Gambling and Sports Book Writers and Runners,Telephone Conversations,Every day,16.93,26,07/2014,6.1724,38.6985,https://www.onetonline.org/link/details/39-3012.00
+Occupations (%),Motion Picture Projectionists,Telephone Conversations,Every day,40.61,25,08/2020,16.5478,70.2279,https://www.onetonline.org/link/details/39-3021.00
+Occupations (%),"Ushers, Lobby Attendants, and Ticket Takers",Telephone Conversations,Every day,38.7,20,08/2026,14.8053,69.6371,https://www.onetonline.org/link/details/39-3031.00
+Occupations (%),Amusement and Recreation Attendants,Telephone Conversations,Every day,16.5,24,08/2020,5.3995,40.6271,https://www.onetonline.org/link/details/39-3091.00
+Occupations (%),Costume Attendants,Telephone Conversations,Every day,30.3,35,07/2016,16.9817,48.0167,https://www.onetonline.org/link/details/39-3092.00
+Occupations (%),"Locker Room, Coatroom, and Dressing Room Attendants",Telephone Conversations,Every day,36.35,22,08/2026,13.0444,68.4864,https://www.onetonline.org/link/details/39-3093.00
+Occupations (%),Embalmers,Telephone Conversations,Every day,93.93,19,08/2021,59.0919,99.4004,https://www.onetonline.org/link/details/39-4011.00
+Occupations (%),Funeral Attendants,Telephone Conversations,Every day,61.39,21,08/2024,33.5807,83.3316,https://www.onetonline.org/link/details/39-4021.00
+Occupations (%),Barbers,Telephone Conversations,Every day,93.94,33,08/2026,,,https://www.onetonline.org/link/details/39-5011.00
+Occupations (%),"Hairdressers, Hairstylists, and Cosmetologists",Telephone Conversations,Every day,71.38,14,08/2026,32.6396,92.7710,https://www.onetonline.org/link/details/39-5012.00
+Occupations (%),"Makeup Artists, Theatrical and Performance",Telephone Conversations,Every day,45.0,20,08/2025,,,https://www.onetonline.org/link/details/39-5091.00
+Occupations (%),Baggage Porters and Bellhops,Telephone Conversations,Every day,79.38,16,08/2018,49.9460,93.6882,https://www.onetonline.org/link/details/39-6011.00
+Occupations (%),Concierges,Telephone Conversations,Every day,90.91,22,08/2025,,,https://www.onetonline.org/link/details/39-6012.00
+Occupations (%),Tour Guides and Escorts,Telephone Conversations,Every day,11.34,25,08/2020,2.3468,40.4815,https://www.onetonline.org/link/details/39-7011.00
+Occupations (%),Travel Guides,Telephone Conversations,Every day,92.84,20,08/2022,72.1550,98.4812,https://www.onetonline.org/link/details/39-7012.00
+Occupations (%),Childcare Workers,Telephone Conversations,Every day,20.35,64,08/2018,7.2665,45.4335,https://www.onetonline.org/link/details/39-9011.00
+Occupations (%),Nannies,Telephone Conversations,Every day,23.81,21,08/2023,,,https://www.onetonline.org/link/details/39-9011.01
+Occupations (%),Exercise Trainers and Group Fitness Instructors,Telephone Conversations,Every day,28.57,21,08/2025,,,https://www.onetonline.org/link/details/39-9031.00
+Occupations (%),Recreation Workers,Telephone Conversations,Every day,65.36,25,07/2017,34.6365,87.0393,https://www.onetonline.org/link/details/39-9032.00
+Occupations (%),Residential Advisors,Telephone Conversations,Every day,39.75,31,08/2019,19.1457,64.7689,https://www.onetonline.org/link/details/39-9041.00
+Occupations (%),First-Line Supervisors of Retail Sales Workers,Telephone Conversations,Every day,73.54,23,08/2018,35.0262,93.4777,https://www.onetonline.org/link/details/41-1011.00
+Occupations (%),First-Line Supervisors of Non-Retail Sales Workers,Telephone Conversations,Every day,97.39,34,08/2020,85.2110,99.5879,https://www.onetonline.org/link/details/41-1012.00
+Occupations (%),Cashiers,Telephone Conversations,Every day,78.26,19,08/2024,46.9155,93.6179,https://www.onetonline.org/link/details/41-2011.00
+Occupations (%),Gambling Change Persons and Booth Cashiers,Telephone Conversations,Every day,48.61,30,08/2019,25.0228,72.8375,https://www.onetonline.org/link/details/41-2012.00
+Occupations (%),Counter and Rental Clerks,Telephone Conversations,Every day,100.0,21,08/2019,,,https://www.onetonline.org/link/details/41-2021.00
+Occupations (%),Parts Salespersons,Telephone Conversations,Every day,94.38,17,08/2023,62.8776,99.4030,https://www.onetonline.org/link/details/41-2022.00
+Occupations (%),Retail Salespersons,Telephone Conversations,Every day,90.27,30,08/2018,50.6441,98.8231,https://www.onetonline.org/link/details/41-2031.00
+Occupations (%),Advertising Sales Agents,Telephone Conversations,Every day,81.14,24,08/2026,53.8888,94.0610,https://www.onetonline.org/link/details/41-3011.00
+Occupations (%),Insurance Sales Agents,Telephone Conversations,Every day,100.0,18,08/2018,,,https://www.onetonline.org/link/details/41-3021.00
+Occupations (%),"Securities, Commodities, and Financial Services Sales Agents",Telephone Conversations,Every day,96.59,94,08/2022,79.8207,99.5099,https://www.onetonline.org/link/details/41-3031.00
+Occupations (%),Travel Agents,Telephone Conversations,Every day,100.0,22,07/2016,,,https://www.onetonline.org/link/details/41-3041.00
+Occupations (%),"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",Telephone Conversations,Every day,89.04,30,08/2026,60.8875,97.6973,https://www.onetonline.org/link/details/41-3091.00
+Occupations (%),"Sales Representatives, Wholesale and Manufacturing, Technical and Scientific Products",Telephone Conversations,Every day,100.0,29,07/2014,,,https://www.onetonline.org/link/details/41-4011.00
+Occupations (%),Solar Sales Representatives and Assessors,Telephone Conversations,Every day,98.74,18,08/2024,89.4413,99.8619,https://www.onetonline.org/link/details/41-4011.07
+Occupations (%),"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",Telephone Conversations,Every day,99.5,23,08/2020,95.6938,99.9445,https://www.onetonline.org/link/details/41-4012.00
+Occupations (%),Demonstrators and Product Promoters,Telephone Conversations,Every day,21.05,19,07/2016,7.3211,47.3659,https://www.onetonline.org/link/details/41-9011.00
+Occupations (%),Real Estate Sales Agents,Telephone Conversations,Every day,85.71,21,08/2026,,,https://www.onetonline.org/link/details/41-9022.00
+Occupations (%),Sales Engineers,Telephone Conversations,Every day,87.19,17,08/2022,60.2807,96.8298,https://www.onetonline.org/link/details/41-9031.00
+Occupations (%),Telemarketers,Telephone Conversations,Every day,93.42,15,08/2023,63.5649,99.1410,https://www.onetonline.org/link/details/41-9041.00
+Occupations (%),"Door-to-Door Sales Workers, News and Street Vendors, and Related Workers",Telephone Conversations,Every day,54.55,22,08/2018,,,https://www.onetonline.org/link/details/41-9091.00
+Occupations (%),First-Line Supervisors of Office and Administrative Support Workers,Telephone Conversations,Every day,97.79,45,07/2015,90.1924,99.5327,https://www.onetonline.org/link/details/43-1011.00
+Occupations (%),"Switchboard Operators, Including Answering Service",Telephone Conversations,Every day,100.0,27,08/2022,,,https://www.onetonline.org/link/details/43-2011.00
+Occupations (%),Telephone Operators,Telephone Conversations,Every day,100.0,17,08/2024,,,https://www.onetonline.org/link/details/43-2021.00
+Occupations (%),Bill and Account Collectors,Telephone Conversations,Every day,80.04,26,08/2018,36.3426,96.5723,https://www.onetonline.org/link/details/43-3011.00
+Occupations (%),Billing and Posting Clerks,Telephone Conversations,Every day,58.12,30,08/2026,41.9095,72.7504,https://www.onetonline.org/link/details/43-3021.00
+Occupations (%),"Bookkeeping, Accounting, and Auditing Clerks",Telephone Conversations,Every day,85.7,46,07/2017,67.9387,94.4317,https://www.onetonline.org/link/details/43-3031.00
+Occupations (%),Gambling Cage Workers,Telephone Conversations,Every day,33.97,23,08/2023,17.0924,56.2131,https://www.onetonline.org/link/details/43-3041.00
+Occupations (%),Payroll and Timekeeping Clerks,Telephone Conversations,Every day,72.25,24,08/2022,41.0605,90.6815,https://www.onetonline.org/link/details/43-3051.00
+Occupations (%),Procurement Clerks,Telephone Conversations,Every day,94.29,20,08/2022,62.6334,99.3894,https://www.onetonline.org/link/details/43-3061.00
+Occupations (%),Tellers,Telephone Conversations,Every day,88.15,24,08/2018,65.0408,96.7465,https://www.onetonline.org/link/details/43-3071.00
+Occupations (%),Brokerage Clerks,Telephone Conversations,Every day,100.0,19,07/2014,,,https://www.onetonline.org/link/details/43-4011.00
+Occupations (%),Correspondence Clerks,Telephone Conversations,Every day,79.06,17,08/2023,50.6987,93.2689,https://www.onetonline.org/link/details/43-4021.00
+Occupations (%),"Court, Municipal, and License Clerks",Telephone Conversations,Every day,81.72,19,08/2026,44.4189,96.1543,https://www.onetonline.org/link/details/43-4031.00
+Occupations (%),Customer Service Representatives,Telephone Conversations,Every day,100.0,27,08/2022,,,https://www.onetonline.org/link/details/43-4051.00
+Occupations (%),"Eligibility Interviewers, Government Programs",Telephone Conversations,Every day,81.29,27,08/2023,49.6247,95.0384,https://www.onetonline.org/link/details/43-4061.00
+Occupations (%),File Clerks,Telephone Conversations,Every day,99.81,22,08/2025,98.3893,99.9767,https://www.onetonline.org/link/details/43-4071.00
+Occupations (%),"Hotel, Motel, and Resort Desk Clerks",Telephone Conversations,Every day,96.59,13,08/2026,75.1937,99.6240,https://www.onetonline.org/link/details/43-4081.00
+Occupations (%),"Interviewers, Except Eligibility and Loan",Telephone Conversations,Every day,85.12,20,08/2021,55.2952,96.3559,https://www.onetonline.org/link/details/43-4111.00
+Occupations (%),"Library Assistants, Clerical",Telephone Conversations,Every day,67.44,30,08/2018,40.3547,86.3795,https://www.onetonline.org/link/details/43-4121.00
+Occupations (%),New Accounts Clerks,Telephone Conversations,Every day,90.28,17,08/2020,61.3396,98.1960,https://www.onetonline.org/link/details/43-4141.00
+Occupations (%),Order Clerks,Telephone Conversations,Every day,87.3,19,08/2023,45.1919,98.2863,https://www.onetonline.org/link/details/43-4151.00
+Occupations (%),"Human Resources Assistants, Except Payroll and Timekeeping",Telephone Conversations,Every day,93.47,32,07/2017,73.3932,98.6696,https://www.onetonline.org/link/details/43-4161.00
+Occupations (%),Receptionists and Information Clerks,Telephone Conversations,Every day,100.0,30,08/2023,,,https://www.onetonline.org/link/details/43-4171.00
+Occupations (%),Reservation and Transportation Ticket Agents and Travel Clerks,Telephone Conversations,Every day,78.1,20,07/2013,37.1754,95.5550,https://www.onetonline.org/link/details/43-4181.00
+Occupations (%),Cargo and Freight Agents,Telephone Conversations,Every day,60.92,18,08/2021,26.3660,87.1549,https://www.onetonline.org/link/details/43-5011.00
+Occupations (%),Freight Forwarders,Telephone Conversations,Every day,99.52,17,08/2024,93.8744,99.9640,https://www.onetonline.org/link/details/43-5011.01
+Occupations (%),Couriers and Messengers,Telephone Conversations,Every day,97.15,20,07/2016,82.9947,99.5825,https://www.onetonline.org/link/details/43-5021.00
+Occupations (%),Public Safety Telecommunicators,Telephone Conversations,Every day,100.0,24,08/2023,,,https://www.onetonline.org/link/details/43-5031.00
+Occupations (%),"Dispatchers, Except Police, Fire, and Ambulance",Telephone Conversations,Every day,100.0,20,08/2021,,,https://www.onetonline.org/link/details/43-5032.00
+Occupations (%),Postal Service Clerks,Telephone Conversations,Every day,61.67,36,07/2016,41.1355,78.7427,https://www.onetonline.org/link/details/43-5051.00
+Occupations (%),Postal Service Mail Carriers,Telephone Conversations,Every day,5.22,45,07/2016,0.9622,23.7834,https://www.onetonline.org/link/details/43-5052.00
+Occupations (%),"Postal Service Mail Sorters, Processors, and Processing Machine Operators",Telephone Conversations,Every day,17.11,43,07/2016,6.0452,39.8249,https://www.onetonline.org/link/details/43-5053.00
+Occupations (%),"Production, Planning, and Expediting Clerks",Telephone Conversations,Every day,85.96,25,08/2022,58.4556,96.3796,https://www.onetonline.org/link/details/43-5061.00
+Occupations (%),"Shipping, Receiving, and Inventory Clerks",Telephone Conversations,Every day,69.86,22,08/2019,37.6434,89.8942,https://www.onetonline.org/link/details/43-5071.00
+Occupations (%),Executive Secretaries and Executive Administrative Assistants,Telephone Conversations,Every day,99.12,45,07/2017,95.8340,99.8201,https://www.onetonline.org/link/details/43-6011.00
+Occupations (%),Legal Secretaries and Administrative Assistants,Telephone Conversations,Every day,67.27,21,08/2024,30.6591,90.5279,https://www.onetonline.org/link/details/43-6012.00
+Occupations (%),Medical Secretaries and Administrative Assistants,Telephone Conversations,Every day,89.86,29,08/2021,57.3966,98.3131,https://www.onetonline.org/link/details/43-6013.00
+Occupations (%),"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",Telephone Conversations,Every day,93.07,54,08/2019,75.1457,98.3533,https://www.onetonline.org/link/details/43-6014.00
+Occupations (%),Word Processors and Typists,Telephone Conversations,Every day,94.1,16,08/2026,73.5783,98.9184,https://www.onetonline.org/link/details/43-9022.00
+Occupations (%),Desktop Publishers,Telephone Conversations,Every day,44.5,22,08/2021,23.9557,67.1220,https://www.onetonline.org/link/details/43-9031.00
+Occupations (%),Insurance Claims and Policy Processing Clerks,Telephone Conversations,Every day,82.75,52,08/2022,58.1306,94.3087,https://www.onetonline.org/link/details/43-9041.00
+Occupations (%),"Mail Clerks and Mail Machine Operators, Except Postal Service",Telephone Conversations,Every day,89.13,31,07/2016,57.0800,98.0616,https://www.onetonline.org/link/details/43-9051.00
+Occupations (%),"Office Clerks, General",Telephone Conversations,Every day,93.32,81,08/2018,77.2583,98.2872,https://www.onetonline.org/link/details/43-9061.00
+Occupations (%),"Office Machine Operators, Except Computer",Telephone Conversations,Every day,61.08,19,07/2017,27.0299,86.9232,https://www.onetonline.org/link/details/43-9071.00
+Occupations (%),Proofreaders and Copy Markers,Telephone Conversations,Every day,29.27,18,07/2016,11.3572,57.2142,https://www.onetonline.org/link/details/43-9081.00
+Occupations (%),Statistical Assistants,Telephone Conversations,Every day,62.1,37,07/2015,36.9917,82.0573,https://www.onetonline.org/link/details/43-9111.00
+Occupations (%),"First-Line Supervisors of Farming, Fishing, and Forestry Workers",Telephone Conversations,Every day,68.99,99,08/2022,52.7379,81.5980,https://www.onetonline.org/link/details/45-1011.00
+Occupations (%),Agricultural Inspectors,Telephone Conversations,Every day,67.11,31,07/2013,42.7854,84.7722,https://www.onetonline.org/link/details/45-2011.00
+Occupations (%),Animal Breeders,Telephone Conversations,Every day,28.92,17,08/2018,8.3891,64.3862,https://www.onetonline.org/link/details/45-2021.00
+Occupations (%),"Graders and Sorters, Agricultural Products",Telephone Conversations,Every day,17.04,20,07/2017,4.3068,48.3692,https://www.onetonline.org/link/details/45-2041.00
+Occupations (%),Agricultural Equipment Operators,Telephone Conversations,Every day,58.9,23,08/2019,23.5461,86.9604,https://www.onetonline.org/link/details/45-2091.00
+Occupations (%),"Farmworkers and Laborers, Crop, Nursery, and Greenhouse",Telephone Conversations,Every day,16.73,51,08/2022,6.3767,37.1987,https://www.onetonline.org/link/details/45-2092.00
+Occupations (%),"Farmworkers, Farm, Ranch, and Aquacultural Animals",Telephone Conversations,Every day,36.73,27,08/2019,11.2087,72.7439,https://www.onetonline.org/link/details/45-2093.00
+Occupations (%),Fishing and Hunting Workers,Telephone Conversations,Every day,35.0,20,08/2025,,,https://www.onetonline.org/link/details/45-3031.00
+Occupations (%),Forest and Conservation Workers,Telephone Conversations,Every day,65.78,20,08/2023,29.9891,89.6103,https://www.onetonline.org/link/details/45-4011.00
+Occupations (%),Fallers,Telephone Conversations,Every day,40.9,13,08/2026,12.9687,76.2749,https://www.onetonline.org/link/details/45-4021.00
+Occupations (%),Logging Equipment Operators,Telephone Conversations,Every day,57.19,18,07/2017,27.1867,82.7033,https://www.onetonline.org/link/details/45-4022.00
+Occupations (%),Log Graders and Scalers,Telephone Conversations,Every day,52.48,27,07/2017,30.0950,73.9067,https://www.onetonline.org/link/details/45-4023.00
+Occupations (%),First-Line Supervisors of Construction Trades and Extraction Workers,Telephone Conversations,Every day,94.33,33,08/2020,78.2516,98.7145,https://www.onetonline.org/link/details/47-1011.00
+Occupations (%),Solar Energy Installation Managers,Telephone Conversations,Every day,75.81,17,08/2024,38.4116,94.0270,https://www.onetonline.org/link/details/47-1011.03
+Occupations (%),Boilermakers,Telephone Conversations,Every day,96.04,17,08/2025,84.2885,99.0940,https://www.onetonline.org/link/details/47-2011.00
+Occupations (%),Brickmasons and Blockmasons,Telephone Conversations,Every day,56.8,16,08/2018,43.9214,68.8270,https://www.onetonline.org/link/details/47-2021.00
+Occupations (%),Stonemasons,Telephone Conversations,Every day,49.4,17,08/2025,28.2016,70.8108,https://www.onetonline.org/link/details/47-2022.00
+Occupations (%),Carpenters,Telephone Conversations,Every day,44.12,42,08/2022,21.4040,69.5892,https://www.onetonline.org/link/details/47-2031.00
+Occupations (%),Carpet Installers,Telephone Conversations,Every day,53.18,22,07/2011,32.1218,73.1684,https://www.onetonline.org/link/details/47-2041.00
+Occupations (%),Floor Sanders and Finishers,Telephone Conversations,Every day,31.9,18,08/2021,7.4281,73.2186,https://www.onetonline.org/link/details/47-2043.00
+Occupations (%),Tile and Stone Setters,Telephone Conversations,Every day,28.71,21,08/2023,10.6584,57.6287,https://www.onetonline.org/link/details/47-2044.00
+Occupations (%),Cement Masons and Concrete Finishers,Telephone Conversations,Every day,55.41,17,08/2018,21.8973,84.6387,https://www.onetonline.org/link/details/47-2051.00
+Occupations (%),Terrazzo Workers and Finishers,Telephone Conversations,Every day,42.86,23,07/2015,19.7061,69.6299,https://www.onetonline.org/link/details/47-2053.00
+Occupations (%),Construction Laborers,Telephone Conversations,Every day,41.58,21,08/2020,13.4968,76.4499,https://www.onetonline.org/link/details/47-2061.00
+Occupations (%),"Paving, Surfacing, and Tamping Equipment Operators",Telephone Conversations,Every day,43.88,15,08/2020,18.7694,72.5738,https://www.onetonline.org/link/details/47-2071.00
+Occupations (%),Pile Driver Operators,Telephone Conversations,Every day,29.32,24,08/2018,10.8515,58.5749,https://www.onetonline.org/link/details/47-2072.00
+Occupations (%),Operating Engineers and Other Construction Equipment Operators,Telephone Conversations,Every day,52.58,22,08/2020,31.0461,73.1926,https://www.onetonline.org/link/details/47-2073.00
+Occupations (%),Tapers,Telephone Conversations,Every day,59.46,14,08/2026,30.3437,83.1628,https://www.onetonline.org/link/details/47-2082.00
+Occupations (%),Electricians,Telephone Conversations,Every day,80.92,18,08/2022,42.2285,96.0939,https://www.onetonline.org/link/details/47-2111.00
+Occupations (%),Glaziers,Telephone Conversations,Every day,35.09,25,08/2023,20.3652,53.3230,https://www.onetonline.org/link/details/47-2121.00
+Occupations (%),"Insulation Workers, Floor, Ceiling, and Wall",Telephone Conversations,Every day,29.35,22,07/2015,12.6994,54.2581,https://www.onetonline.org/link/details/47-2131.00
+Occupations (%),"Insulation Workers, Mechanical",Telephone Conversations,Every day,39.97,32,08/2023,23.0286,59.7071,https://www.onetonline.org/link/details/47-2132.00
+Occupations (%),"Painters, Construction and Maintenance",Telephone Conversations,Every day,80.72,20,08/2025,39.8629,96.3553,https://www.onetonline.org/link/details/47-2141.00
+Occupations (%),Paperhangers,Telephone Conversations,Every day,16.54,27,06/2008,6.5404,35.9621,https://www.onetonline.org/link/details/47-2142.00
+Occupations (%),Pipelayers,Telephone Conversations,Every day,41.35,14,08/2025,19.2798,67.5503,https://www.onetonline.org/link/details/47-2151.00
+Occupations (%),"Plumbers, Pipefitters, and Steamfitters",Telephone Conversations,Every day,44.6,45,08/2022,31.3855,58.6279,https://www.onetonline.org/link/details/47-2152.00
+Occupations (%),Solar Thermal Installers and Technicians,Telephone Conversations,Every day,64.63,15,07/2015,31.0679,88.1086,https://www.onetonline.org/link/details/47-2152.04
+Occupations (%),Reinforcing Iron and Rebar Workers,Telephone Conversations,Every day,50.36,22,07/2015,26.2680,74.2870,https://www.onetonline.org/link/details/47-2171.00
+Occupations (%),Sheet Metal Workers,Telephone Conversations,Every day,12.23,15,08/2023,1.1093,63.3939,https://www.onetonline.org/link/details/47-2211.00
+Occupations (%),Structural Iron and Steel Workers,Telephone Conversations,Every day,16.19,13,08/2026,2.6240,58.0506,https://www.onetonline.org/link/details/47-2221.00
+Occupations (%),Solar Photovoltaic Installers,Telephone Conversations,Every day,62.16,23,08/2024,33.9708,83.9839,https://www.onetonline.org/link/details/47-2231.00
+Occupations (%),"Helpers--Brickmasons, Blockmasons, Stonemasons, and Tile and Marble Setters",Telephone Conversations,Every day,27.31,23,07/2013,10.2169,55.3711,https://www.onetonline.org/link/details/47-3011.00
+Occupations (%),Helpers--Carpenters,Telephone Conversations,Every day,44.56,20,07/2013,16.8547,76.1166,https://www.onetonline.org/link/details/47-3012.00
+Occupations (%),Helpers--Electricians,Telephone Conversations,Every day,36.89,22,08/2023,20.6335,56.7933,https://www.onetonline.org/link/details/47-3013.00
+Occupations (%),"Helpers--Painters, Paperhangers, Plasterers, and Stucco Masons",Telephone Conversations,Every day,26.02,28,06/2007,9.9444,52.8435,https://www.onetonline.org/link/details/47-3014.00
+Occupations (%),"Helpers--Pipelayers, Plumbers, Pipefitters, and Steamfitters",Telephone Conversations,Every day,51.79,12,08/2026,19.5044,82.6463,https://www.onetonline.org/link/details/47-3015.00
+Occupations (%),Helpers--Roofers,Telephone Conversations,Every day,35.05,17,08/2026,15.9352,60.5649,https://www.onetonline.org/link/details/47-3016.00
+Occupations (%),Construction and Building Inspectors,Telephone Conversations,Every day,91.67,24,08/2024,,,https://www.onetonline.org/link/details/47-4011.00
+Occupations (%),Energy Auditors,Telephone Conversations,Every day,58.62,29,08/2022,,,https://www.onetonline.org/link/details/47-4011.01
+Occupations (%),Elevator and Escalator Installers and Repairers,Telephone Conversations,Every day,87.14,19,08/2023,65.5893,96.0110,https://www.onetonline.org/link/details/47-4021.00
+Occupations (%),Fence Erectors,Telephone Conversations,Every day,42.69,18,08/2019,26.4570,60.6730,https://www.onetonline.org/link/details/47-4031.00
+Occupations (%),Hazardous Materials Removal Workers,Telephone Conversations,Every day,61.04,14,08/2026,28.5760,85.9811,https://www.onetonline.org/link/details/47-4041.00
+Occupations (%),Highway Maintenance Workers,Telephone Conversations,Every day,25.2,28,07/2017,7.4891,58.3638,https://www.onetonline.org/link/details/47-4051.00
+Occupations (%),Rail-Track Laying and Maintenance Equipment Operators,Telephone Conversations,Every day,73.75,16,08/2026,29.9536,94.8634,https://www.onetonline.org/link/details/47-4061.00
+Occupations (%),Septic Tank Servicers and Sewer Pipe Cleaners,Telephone Conversations,Every day,79.17,23,07/2017,37.5896,95.9957,https://www.onetonline.org/link/details/47-4071.00
+Occupations (%),Segmental Pavers,Telephone Conversations,Every day,91.29,19,06/2008,56.8229,98.8164,https://www.onetonline.org/link/details/47-4091.00
+Occupations (%),Weatherization Installers and Technicians,Telephone Conversations,Every day,50.0,22,08/2020,,,https://www.onetonline.org/link/details/47-4099.03
+Occupations (%),"Rotary Drill Operators, Oil and Gas",Telephone Conversations,Every day,26.53,27,12/2005,9.7646,54.6478,https://www.onetonline.org/link/details/47-5012.00
+Occupations (%),"Excavating and Loading Machine and Dragline Operators, Surface Mining",Telephone Conversations,Every day,33.71,28,07/2013,16.0354,57.5287,https://www.onetonline.org/link/details/47-5022.00
+Occupations (%),"Earth Drillers, Except Oil and Gas",Telephone Conversations,Every day,34.86,20,07/2017,16.2542,59.6100,https://www.onetonline.org/link/details/47-5023.00
+Occupations (%),"Explosives Workers, Ordnance Handling Experts, and Blasters",Telephone Conversations,Every day,78.26,23,06/2006,,,https://www.onetonline.org/link/details/47-5032.00
+Occupations (%),Continuous Mining Machine Operators,Telephone Conversations,Every day,28.66,21,07/2016,12.1081,53.9593,https://www.onetonline.org/link/details/47-5041.00
+Occupations (%),"Roof Bolters, Mining",Telephone Conversations,Every day,27.42,15,07/2017,8.1759,61.5741,https://www.onetonline.org/link/details/47-5043.00
+Occupations (%),"Loading and Moving Machine Operators, Underground Mining",Telephone Conversations,Every day,18.49,38,08/2022,5.4280,47.2845,https://www.onetonline.org/link/details/47-5044.00
+Occupations (%),"Roustabouts, Oil and Gas",Telephone Conversations,Every day,74.35,17,08/2023,46.4221,90.6504,https://www.onetonline.org/link/details/47-5071.00
+Occupations (%),Helpers--Extraction Workers,Telephone Conversations,Every day,46.29,16,08/2018,15.8288,79.7916,https://www.onetonline.org/link/details/47-5081.00
+Occupations (%),"First-Line Supervisors of Mechanics, Installers, and Repairers",Telephone Conversations,Every day,86.11,43,08/2021,60.6810,96.1396,https://www.onetonline.org/link/details/49-1011.00
+Occupations (%),"Computer, Automated Teller, and Office Machine Repairers",Telephone Conversations,Every day,94.35,24,07/2015,77.4416,98.7858,https://www.onetonline.org/link/details/49-2011.00
+Occupations (%),"Radio, Cellular, and Tower Equipment Installers and Repairers",Telephone Conversations,Every day,55.33,22,08/2022,24.8919,82.2339,https://www.onetonline.org/link/details/49-2021.00
+Occupations (%),"Telecommunications Equipment Installers and Repairers, Except Line Installers",Telephone Conversations,Every day,91.75,22,08/2026,51.0396,99.1641,https://www.onetonline.org/link/details/49-2022.00
+Occupations (%),"Electric Motor, Power Tool, and Related Repairers",Telephone Conversations,Every day,40.32,24,07/2017,14.5489,72.8388,https://www.onetonline.org/link/details/49-2092.00
+Occupations (%),"Electrical and Electronics Installers and Repairers, Transportation Equipment",Telephone Conversations,Every day,10.03,17,08/2019,2.2254,35.3422,https://www.onetonline.org/link/details/49-2093.00
+Occupations (%),"Electrical and Electronics Repairers, Commercial and Industrial Equipment",Telephone Conversations,Every day,28.03,20,08/2021,10.0081,57.6919,https://www.onetonline.org/link/details/49-2094.00
+Occupations (%),"Electrical and Electronics Repairers, Powerhouse, Substation, and Relay",Telephone Conversations,Every day,59.1,28,07/2017,38.5381,76.8982,https://www.onetonline.org/link/details/49-2095.00
+Occupations (%),"Electronic Equipment Installers and Repairers, Motor Vehicles",Telephone Conversations,Every day,47.06,24,07/2016,24.4453,70.9515,https://www.onetonline.org/link/details/49-2096.00
+Occupations (%),Security and Fire Alarm Systems Installers,Telephone Conversations,Every day,98.93,23,07/2015,90.0200,99.8940,https://www.onetonline.org/link/details/49-2098.00
+Occupations (%),Aircraft Mechanics and Service Technicians,Telephone Conversations,Every day,16.52,21,08/2025,4.8885,43.2271,https://www.onetonline.org/link/details/49-3011.00
+Occupations (%),Automotive Body and Related Repairers,Telephone Conversations,Every day,18.93,15,08/2019,3.3506,61.1208,https://www.onetonline.org/link/details/49-3021.00
+Occupations (%),Automotive Glass Installers and Repairers,Telephone Conversations,Every day,89.21,16,07/2014,68.2133,96.9543,https://www.onetonline.org/link/details/49-3022.00
+Occupations (%),Automotive Service Technicians and Mechanics,Telephone Conversations,Every day,28.13,23,08/2026,11.0432,55.2418,https://www.onetonline.org/link/details/49-3023.00
+Occupations (%),Bus and Truck Mechanics and Diesel Engine Specialists,Telephone Conversations,Every day,57.22,26,08/2022,29.5273,81.0285,https://www.onetonline.org/link/details/49-3031.00
+Occupations (%),Farm Equipment Mechanics and Service Technicians,Telephone Conversations,Every day,5.11,31,08/2025,2.0037,12.4180,https://www.onetonline.org/link/details/49-3041.00
+Occupations (%),"Mobile Heavy Equipment Mechanics, Except Engines",Telephone Conversations,Every day,61.96,48,07/2017,40.4848,79.5857,https://www.onetonline.org/link/details/49-3042.00
+Occupations (%),Rail Car Repairers,Telephone Conversations,Every day,10.27,28,08/2019,1.7260,42.7070,https://www.onetonline.org/link/details/49-3043.00
+Occupations (%),Motorboat Mechanics and Service Technicians,Telephone Conversations,Every day,60.31,32,07/2015,38.1155,78.9475,https://www.onetonline.org/link/details/49-3051.00
+Occupations (%),Motorcycle Mechanics,Telephone Conversations,Every day,39.32,16,08/2021,13.1063,73.5691,https://www.onetonline.org/link/details/49-3052.00
+Occupations (%),Bicycle Repairers,Telephone Conversations,Every day,92.34,12,08/2026,69.4312,98.4599,https://www.onetonline.org/link/details/49-3091.00
+Occupations (%),Recreational Vehicle Service Technicians,Telephone Conversations,Every day,7.12,21,08/2025,1.0744,35.1073,https://www.onetonline.org/link/details/49-3092.00
+Occupations (%),Mechanical Door Repairers,Telephone Conversations,Every day,63.19,17,08/2026,32.3215,86.0578,https://www.onetonline.org/link/details/49-9011.00
+Occupations (%),"Control and Valve Installers and Repairers, Except Mechanical Door",Telephone Conversations,Every day,74.4,33,07/2017,53.6826,87.9322,https://www.onetonline.org/link/details/49-9012.00
+Occupations (%),"Heating, Air Conditioning, and Refrigeration Mechanics and Installers",Telephone Conversations,Every day,60.03,16,08/2026,36.5065,79.6906,https://www.onetonline.org/link/details/49-9021.00
+Occupations (%),Home Appliance Repairers,Telephone Conversations,Every day,97.35,26,08/2018,81.6226,99.6724,https://www.onetonline.org/link/details/49-9031.00
+Occupations (%),Industrial Machinery Mechanics,Telephone Conversations,Every day,17.26,25,08/2021,7.1546,36.0802,https://www.onetonline.org/link/details/49-9041.00
+Occupations (%),"Maintenance Workers, Machinery",Telephone Conversations,Every day,34.99,21,08/2024,10.3760,71.4444,https://www.onetonline.org/link/details/49-9043.00
+Occupations (%),Millwrights,Telephone Conversations,Every day,50.0,22,08/2024,,,https://www.onetonline.org/link/details/49-9044.00
+Occupations (%),"Refractory Materials Repairers, Except Brickmasons",Telephone Conversations,Every day,9.25,24,06/2007,1.0618,49.2112,https://www.onetonline.org/link/details/49-9045.00
+Occupations (%),Electrical Power-Line Installers and Repairers,Telephone Conversations,Every day,60.88,23,08/2021,47.1146,73.1052,https://www.onetonline.org/link/details/49-9051.00
+Occupations (%),Telecommunications Line Installers and Repairers,Telephone Conversations,Every day,83.64,20,08/2026,48.8456,96.4733,https://www.onetonline.org/link/details/49-9052.00
+Occupations (%),Camera and Photographic Equipment Repairers,Telephone Conversations,Every day,50.55,19,07/2015,25.7136,75.1234,https://www.onetonline.org/link/details/49-9061.00
+Occupations (%),Medical Equipment Repairers,Telephone Conversations,Every day,71.23,28,08/2023,51.3091,85.3251,https://www.onetonline.org/link/details/49-9062.00
+Occupations (%),Musical Instrument Repairers and Tuners,Telephone Conversations,Every day,80.0,20,08/2025,,,https://www.onetonline.org/link/details/49-9063.00
+Occupations (%),Watch and Clock Repairers,Telephone Conversations,Every day,52.65,18,08/2018,20.2802,82.9370,https://www.onetonline.org/link/details/49-9064.00
+Occupations (%),"Maintenance and Repair Workers, General",Telephone Conversations,Every day,73.7,54,08/2021,53.7660,87.0966,https://www.onetonline.org/link/details/49-9071.00
+Occupations (%),Wind Turbine Service Technicians,Telephone Conversations,Every day,40.41,30,08/2021,17.9969,67.6885,https://www.onetonline.org/link/details/49-9081.00
+Occupations (%),"Coin, Vending, and Amusement Machine Servicers and Repairers",Telephone Conversations,Every day,52.9,25,07/2017,37.0829,68.1556,https://www.onetonline.org/link/details/49-9091.00
+Occupations (%),Commercial Divers,Telephone Conversations,Every day,47.52,19,08/2026,24.2514,71.9129,https://www.onetonline.org/link/details/49-9092.00
+Occupations (%),Locksmiths and Safe Repairers,Telephone Conversations,Every day,96.15,26,08/2025,,,https://www.onetonline.org/link/details/49-9094.00
+Occupations (%),Riggers,Telephone Conversations,Every day,57.91,17,08/2020,22.8416,86.4761,https://www.onetonline.org/link/details/49-9096.00
+Occupations (%),Signal and Track Switch Repairers,Telephone Conversations,Every day,81.54,17,08/2021,38.6659,96.8684,https://www.onetonline.org/link/details/49-9097.00
+Occupations (%),"Helpers--Installation, Maintenance, and Repair Workers",Telephone Conversations,Every day,55.49,32,08/2020,33.2412,75.7351,https://www.onetonline.org/link/details/49-9098.00
+Occupations (%),Geothermal Technicians,Telephone Conversations,Every day,82.02,21,08/2020,57.7844,93.8298,https://www.onetonline.org/link/details/49-9099.01
+Occupations (%),First-Line Supervisors of Production and Operating Workers,Telephone Conversations,Every day,66.58,34,08/2020,43.3076,83.8586,https://www.onetonline.org/link/details/51-1011.00
+Occupations (%),"Aircraft Structure, Surfaces, Rigging, and Systems Assemblers",Telephone Conversations,Every day,14.72,33,07/2015,3.5075,45.0279,https://www.onetonline.org/link/details/51-2011.00
+Occupations (%),"Coil Winders, Tapers, and Finishers",Telephone Conversations,Every day,0.11,19,07/2017,0.0091,1.2680,https://www.onetonline.org/link/details/51-2021.00
+Occupations (%),Electrical and Electronic Equipment Assemblers,Telephone Conversations,Every day,0.0,17,08/2026,,,https://www.onetonline.org/link/details/51-2022.00
+Occupations (%),Electromechanical Equipment Assemblers,Telephone Conversations,Every day,11.71,22,07/2017,1.8321,48.5233,https://www.onetonline.org/link/details/51-2023.00
+Occupations (%),Engine and Other Machine Assemblers,Telephone Conversations,Every day,23.7,38,07/2014,11.6170,42.3259,https://www.onetonline.org/link/details/51-2031.00
+Occupations (%),Structural Metal Fabricators and Fitters,Telephone Conversations,Every day,21.63,32,08/2024,10.3140,39.8589,https://www.onetonline.org/link/details/51-2041.00
+Occupations (%),Fiberglass Laminators and Fabricators,Telephone Conversations,Every day,0.79,22,08/2020,0.0875,6.6965,https://www.onetonline.org/link/details/51-2051.00
+Occupations (%),Team Assemblers,Telephone Conversations,Every day,20.11,33,08/2020,8.8348,39.5433,https://www.onetonline.org/link/details/51-2092.00
+Occupations (%),Bakers,Telephone Conversations,Every day,4.59,21,08/2026,1.1211,16.9381,https://www.onetonline.org/link/details/51-3011.00
+Occupations (%),Butchers and Meat Cutters,Telephone Conversations,Every day,42.19,24,07/2016,21.1776,66.4737,https://www.onetonline.org/link/details/51-3021.00
+Occupations (%),"Meat, Poultry, and Fish Cutters and Trimmers",Telephone Conversations,Every day,14.09,17,07/2017,3.0226,46.3084,https://www.onetonline.org/link/details/51-3022.00
+Occupations (%),Slaughterers and Meat Packers,Telephone Conversations,Every day,15.82,16,07/2017,6.3253,34.3252,https://www.onetonline.org/link/details/51-3023.00
+Occupations (%),"Food and Tobacco Roasting, Baking, and Drying Machine Operators and Tenders",Telephone Conversations,Every day,20.2,26,07/2017,6.5008,47.9504,https://www.onetonline.org/link/details/51-3091.00
+Occupations (%),Food Cooking Machine Operators and Tenders,Telephone Conversations,Every day,0.09,20,08/2021,0.0090,0.9801,https://www.onetonline.org/link/details/51-3093.00
+Occupations (%),"Extruding and Drawing Machine Setters, Operators, and Tenders, Metal and Plastic",Telephone Conversations,Every day,14.91,19,08/2026,4.3598,40.2407,https://www.onetonline.org/link/details/51-4021.00
+Occupations (%),"Forging Machine Setters, Operators, and Tenders, Metal and Plastic",Telephone Conversations,Every day,12.8,17,08/2026,1.4812,58.8890,https://www.onetonline.org/link/details/51-4022.00
+Occupations (%),"Rolling Machine Setters, Operators, and Tenders, Metal and Plastic",Telephone Conversations,Every day,30.86,28,08/2018,8.7927,67.3804,https://www.onetonline.org/link/details/51-4023.00
+Occupations (%),"Cutting, Punching, and Press Machine Setters, Operators, and Tenders, Metal and Plastic",Telephone Conversations,Every day,0.73,17,08/2025,0.0696,7.2157,https://www.onetonline.org/link/details/51-4031.00
+Occupations (%),"Drilling and Boring Machine Tool Setters, Operators, and Tenders, Metal and Plastic",Telephone Conversations,Every day,20.56,32,08/2022,7.3683,45.7290,https://www.onetonline.org/link/details/51-4032.00
+Occupations (%),"Grinding, Lapping, Polishing, and Buffing Machine Tool Setters, Operators, and Tenders, Metal and Plastic",Telephone Conversations,Every day,8.44,21,08/2026,0.9121,48.0013,https://www.onetonline.org/link/details/51-4033.00
+Occupations (%),"Lathe and Turning Machine Tool Setters, Operators, and Tenders, Metal and Plastic",Telephone Conversations,Every day,18.54,24,08/2024,3.1015,61.7986,https://www.onetonline.org/link/details/51-4034.00
+Occupations (%),"Milling and Planing Machine Setters, Operators, and Tenders, Metal and Plastic",Telephone Conversations,Every day,12.93,22,08/2023,3.5550,37.4459,https://www.onetonline.org/link/details/51-4035.00
+Occupations (%),Machinists,Telephone Conversations,Every day,11.41,31,08/2020,3.4341,31.8100,https://www.onetonline.org/link/details/51-4041.00
+Occupations (%),"Pourers and Casters, Metal",Telephone Conversations,Every day,5.0,22,08/2024,0.9258,22.8326,https://www.onetonline.org/link/details/51-4052.00
+Occupations (%),"Model Makers, Metal and Plastic",Telephone Conversations,Every day,3.62,19,08/2025,1.0392,11.8378,https://www.onetonline.org/link/details/51-4061.00
+Occupations (%),"Patternmakers, Metal and Plastic",Telephone Conversations,Every day,21.77,19,08/2026,6.1210,54.2978,https://www.onetonline.org/link/details/51-4062.00
+Occupations (%),Foundry Mold and Coremakers,Telephone Conversations,Every day,1.32,21,08/2023,0.1483,10.7810,https://www.onetonline.org/link/details/51-4071.00
+Occupations (%),"Molding, Coremaking, and Casting Machine Setters, Operators, and Tenders, Metal and Plastic",Telephone Conversations,Every day,10.85,32,07/2016,3.2157,30.8443,https://www.onetonline.org/link/details/51-4072.00
+Occupations (%),"Multiple Machine Tool Setters, Operators, and Tenders, Metal and Plastic",Telephone Conversations,Every day,1.69,16,08/2021,0.1902,13.4925,https://www.onetonline.org/link/details/51-4081.00
+Occupations (%),Tool and Die Makers,Telephone Conversations,Every day,9.72,18,08/2021,1.4655,43.8039,https://www.onetonline.org/link/details/51-4111.00
+Occupations (%),"Welders, Cutters, Solderers, and Brazers",Telephone Conversations,Every day,16.26,43,08/2022,7.0894,33.0706,https://www.onetonline.org/link/details/51-4121.00
+Occupations (%),"Welding, Soldering, and Brazing Machine Setters, Operators, and Tenders",Telephone Conversations,Every day,22.43,26,08/2024,6.1465,56.0797,https://www.onetonline.org/link/details/51-4122.00
+Occupations (%),"Heat Treating Equipment Setters, Operators, and Tenders, Metal and Plastic",Telephone Conversations,Every day,24.26,23,07/2016,7.3711,56.3049,https://www.onetonline.org/link/details/51-4191.00
+Occupations (%),"Layout Workers, Metal and Plastic",Telephone Conversations,Every day,20.5,19,08/2018,6.0395,50.8614,https://www.onetonline.org/link/details/51-4192.00
+Occupations (%),"Plating Machine Setters, Operators, and Tenders, Metal and Plastic",Telephone Conversations,Every day,3.85,30,07/2016,0.9668,14.0984,https://www.onetonline.org/link/details/51-4193.00
+Occupations (%),Prepress Technicians and Workers,Telephone Conversations,Every day,52.81,31,07/2016,32.5832,72.1469,https://www.onetonline.org/link/details/51-5111.00
+Occupations (%),Printing Press Operators,Telephone Conversations,Every day,26.15,20,08/2020,8.1164,58.6775,https://www.onetonline.org/link/details/51-5112.00
+Occupations (%),Print Binding and Finishing Workers,Telephone Conversations,Every day,3.52,26,07/2015,1.0353,11.2938,https://www.onetonline.org/link/details/51-5113.00
+Occupations (%),Laundry and Dry-Cleaning Workers,Telephone Conversations,Every day,11.63,29,08/2026,3.7646,30.6794,https://www.onetonline.org/link/details/51-6011.00
+Occupations (%),"Pressers, Textile, Garment, and Related Materials",Telephone Conversations,Every day,14.6,22,07/2017,1.8583,60.6734,https://www.onetonline.org/link/details/51-6021.00
+Occupations (%),Sewing Machine Operators,Telephone Conversations,Every day,8.19,40,07/2017,1.7865,30.4597,https://www.onetonline.org/link/details/51-6031.00
+Occupations (%),Shoe and Leather Workers and Repairers,Telephone Conversations,Every day,68.64,17,08/2022,40.4873,87.5615,https://www.onetonline.org/link/details/51-6041.00
+Occupations (%),Shoe Machine Operators and Tenders,Telephone Conversations,Every day,0.38,20,08/2024,0.0423,3.3898,https://www.onetonline.org/link/details/51-6042.00
+Occupations (%),"Tailors, Dressmakers, and Custom Sewers",Telephone Conversations,Every day,60.71,22,08/2020,25.7810,87.2960,https://www.onetonline.org/link/details/51-6052.00
+Occupations (%),Textile Bleaching and Dyeing Machine Operators and Tenders,Telephone Conversations,Every day,26.1,15,08/2023,11.0905,49.9943,https://www.onetonline.org/link/details/51-6061.00
+Occupations (%),"Textile Cutting Machine Setters, Operators, and Tenders",Telephone Conversations,Every day,12.01,21,08/2019,1.9136,48.8573,https://www.onetonline.org/link/details/51-6062.00
+Occupations (%),"Textile Knitting and Weaving Machine Setters, Operators, and Tenders",Telephone Conversations,Every day,0.83,20,08/2023,0.0898,7.1842,https://www.onetonline.org/link/details/51-6063.00
+Occupations (%),"Textile Winding, Twisting, and Drawing Out Machine Setters, Operators, and Tenders",Telephone Conversations,Every day,0.34,23,08/2019,0.0363,3.0702,https://www.onetonline.org/link/details/51-6064.00
+Occupations (%),"Extruding and Forming Machine Setters, Operators, and Tenders, Synthetic and Glass Fibers",Telephone Conversations,Every day,63.73,18,08/2019,26.0159,89.7736,https://www.onetonline.org/link/details/51-6091.00
+Occupations (%),Fabric and Apparel Patternmakers,Telephone Conversations,Every day,48.16,20,07/2016,21.3292,76.0971,https://www.onetonline.org/link/details/51-6092.00
+Occupations (%),Upholsterers,Telephone Conversations,Every day,19.74,18,07/2016,3.9637,59.4498,https://www.onetonline.org/link/details/51-6093.00
+Occupations (%),Cabinetmakers and Bench Carpenters,Telephone Conversations,Every day,0.0,17,08/2026,,,https://www.onetonline.org/link/details/51-7011.00
+Occupations (%),Furniture Finishers,Telephone Conversations,Every day,13.51,21,07/2017,2.9230,44.7601,https://www.onetonline.org/link/details/51-7021.00
+Occupations (%),"Patternmakers, Wood",Telephone Conversations,Every day,53.52,24,08/2021,29.8822,75.6752,https://www.onetonline.org/link/details/51-7032.00
+Occupations (%),"Sawing Machine Setters, Operators, and Tenders, Wood",Telephone Conversations,Every day,2.66,19,07/2013,0.3127,19.2163,https://www.onetonline.org/link/details/51-7041.00
+Occupations (%),"Woodworking Machine Setters, Operators, and Tenders, Except Sawing",Telephone Conversations,Every day,16.22,31,07/2015,5.2824,40.1930,https://www.onetonline.org/link/details/51-7042.00
+Occupations (%),Nuclear Power Reactor Operators,Telephone Conversations,Every day,97.27,41,07/2014,82.1505,99.6400,https://www.onetonline.org/link/details/51-8011.00
+Occupations (%),Power Distributors and Dispatchers,Telephone Conversations,Every day,100.0,18,08/2024,,,https://www.onetonline.org/link/details/51-8012.00
+Occupations (%),Power Plant Operators,Telephone Conversations,Every day,65.43,17,08/2024,37.2682,85.7794,https://www.onetonline.org/link/details/51-8013.00
+Occupations (%),Biomass Plant Technicians,Telephone Conversations,Every day,55.14,47,08/2020,30.3873,77.5861,https://www.onetonline.org/link/details/51-8013.03
+Occupations (%),Hydroelectric Plant Technicians,Telephone Conversations,Every day,52.4,30,08/2024,30.0090,73.8678,https://www.onetonline.org/link/details/51-8013.04
+Occupations (%),Stationary Engineers and Boiler Operators,Telephone Conversations,Every day,90.18,21,08/2023,51.4419,98.7604,https://www.onetonline.org/link/details/51-8021.00
+Occupations (%),Water and Wastewater Treatment Plant and System Operators,Telephone Conversations,Every day,81.82,22,08/2025,,,https://www.onetonline.org/link/details/51-8031.00
+Occupations (%),Chemical Plant and System Operators,Telephone Conversations,Every day,76.2,20,08/2026,47.8534,91.7847,https://www.onetonline.org/link/details/51-8091.00
+Occupations (%),Gas Plant Operators,Telephone Conversations,Every day,85.57,21,08/2023,57.7374,96.2614,https://www.onetonline.org/link/details/51-8092.00
+Occupations (%),"Petroleum Pump System Operators, Refinery Operators, and Gaugers",Telephone Conversations,Every day,69.33,25,08/2023,33.3033,91.0985,https://www.onetonline.org/link/details/51-8093.00
+Occupations (%),Biofuels Processing Technicians,Telephone Conversations,Every day,47.11,23,07/2016,27.3992,67.7606,https://www.onetonline.org/link/details/51-8099.01
+Occupations (%),Chemical Equipment Operators and Tenders,Telephone Conversations,Every day,7.43,12,08/2026,0.9893,39.1912,https://www.onetonline.org/link/details/51-9011.00
+Occupations (%),"Separating, Filtering, Clarifying, Precipitating, and Still Machine Setters, Operators, and Tenders",Telephone Conversations,Every day,50.0,12,08/2026,19.6822,80.3178,https://www.onetonline.org/link/details/51-9012.00
+Occupations (%),"Crushing, Grinding, and Polishing Machine Setters, Operators, and Tenders",Telephone Conversations,Every day,21.57,16,08/2024,6.4262,52.3992,https://www.onetonline.org/link/details/51-9021.00
+Occupations (%),"Grinding and Polishing Workers, Hand",Telephone Conversations,Every day,7.72,18,08/2023,0.9066,43.3199,https://www.onetonline.org/link/details/51-9022.00
+Occupations (%),"Mixing and Blending Machine Setters, Operators, and Tenders",Telephone Conversations,Every day,23.57,18,08/2023,8.3998,50.9212,https://www.onetonline.org/link/details/51-9023.00
+Occupations (%),"Cutters and Trimmers, Hand",Telephone Conversations,Every day,0.48,16,08/2019,0.0475,4.6966,https://www.onetonline.org/link/details/51-9031.00
+Occupations (%),"Extruding, Forming, Pressing, and Compacting Machine Setters, Operators, and Tenders",Telephone Conversations,Every day,24.85,40,07/2016,11.0575,46.8059,https://www.onetonline.org/link/details/51-9041.00
+Occupations (%),"Furnace, Kiln, Oven, Drier, and Kettle Operators and Tenders",Telephone Conversations,Every day,16.28,24,07/2015,4.1435,46.6529,https://www.onetonline.org/link/details/51-9051.00
+Occupations (%),"Inspectors, Testers, Sorters, Samplers, and Weighers",Telephone Conversations,Every day,40.15,22,08/2020,17.0498,68.6386,https://www.onetonline.org/link/details/51-9061.00
+Occupations (%),Jewelers and Precious Stone and Metal Workers,Telephone Conversations,Every day,54.96,18,08/2025,28.6089,78.7876,https://www.onetonline.org/link/details/51-9071.00
+Occupations (%),Gem and Diamond Workers,Telephone Conversations,Every day,86.75,15,08/2026,51.4777,97.5852,https://www.onetonline.org/link/details/51-9071.06
+Occupations (%),Dental Laboratory Technicians,Telephone Conversations,Every day,37.22,22,08/2022,15.2074,66.2195,https://www.onetonline.org/link/details/51-9081.00
+Occupations (%),Medical Appliance Technicians,Telephone Conversations,Every day,11.38,14,08/2026,1.7432,48.1962,https://www.onetonline.org/link/details/51-9082.00
+Occupations (%),Ophthalmic Laboratory Technicians,Telephone Conversations,Every day,56.62,28,07/2015,27.7975,81.5681,https://www.onetonline.org/link/details/51-9083.00
+Occupations (%),Packaging and Filling Machine Operators and Tenders,Telephone Conversations,Every day,0.52,30,07/2017,0.0615,4.3202,https://www.onetonline.org/link/details/51-9111.00
+Occupations (%),"Coating, Painting, and Spraying Machine Setters, Operators, and Tenders",Telephone Conversations,Every day,2.06,37,08/2022,0.5344,7.6089,https://www.onetonline.org/link/details/51-9124.00
+Occupations (%),Semiconductor Processing Technicians,Telephone Conversations,Every day,1.9,14,08/2026,0.1715,17.9190,https://www.onetonline.org/link/details/51-9141.00
+Occupations (%),Photographic Process Workers and Processing Machine Operators,Telephone Conversations,Every day,73.09,19,07/2017,41.4759,91.2324,https://www.onetonline.org/link/details/51-9151.00
+Occupations (%),Computer Numerically Controlled Tool Operators,Telephone Conversations,Every day,14.85,32,08/2023,4.3697,39.9778,https://www.onetonline.org/link/details/51-9161.00
+Occupations (%),Computer Numerically Controlled Tool Programmers,Telephone Conversations,Every day,25.01,24,08/2025,10.6239,48.3383,https://www.onetonline.org/link/details/51-9162.00
+Occupations (%),Adhesive Bonding Machine Operators and Tenders,Telephone Conversations,Every day,15.4,22,07/2015,4.9289,38.9746,https://www.onetonline.org/link/details/51-9191.00
+Occupations (%),"Cleaning, Washing, and Metal Pickling Equipment Operators and Tenders",Telephone Conversations,Every day,6.71,16,07/2017,1.0917,31.9003,https://www.onetonline.org/link/details/51-9192.00
+Occupations (%),Etchers and Engravers,Telephone Conversations,Every day,34.83,23,07/2017,16.5178,59.0744,https://www.onetonline.org/link/details/51-9194.00
+Occupations (%),"Stone Cutters and Carvers, Manufacturing",Telephone Conversations,Every day,26.74,32,07/2015,12.1811,48.9815,https://www.onetonline.org/link/details/51-9195.03
+Occupations (%),"Glass Blowers, Molders, Benders, and Finishers",Telephone Conversations,Every day,22.73,22,08/2026,,,https://www.onetonline.org/link/details/51-9195.04
+Occupations (%),"Potters, Manufacturing",Telephone Conversations,Every day,22.05,17,08/2020,6.6787,52.7897,https://www.onetonline.org/link/details/51-9195.05
+Occupations (%),"Paper Goods Machine Setters, Operators, and Tenders",Telephone Conversations,Every day,0.61,26,08/2018,0.0673,5.3229,https://www.onetonline.org/link/details/51-9196.00
+Occupations (%),Tire Builders,Telephone Conversations,Every day,7.55,17,08/2020,1.4511,31.1464,https://www.onetonline.org/link/details/51-9197.00
+Occupations (%),Helpers--Production Workers,Telephone Conversations,Every day,0.0,21,08/2026,,,https://www.onetonline.org/link/details/51-9198.00
+Occupations (%),Aircraft Cargo Handling Supervisors,Telephone Conversations,Every day,95.06,18,07/2016,79.5165,98.9635,https://www.onetonline.org/link/details/53-1041.00
+Occupations (%),"First-Line Supervisors of Helpers, Laborers, and Material Movers, Hand",Telephone Conversations,Every day,93.81,18,08/2024,76.3181,98.6159,https://www.onetonline.org/link/details/53-1042.00
+Occupations (%),Recycling Coordinators,Telephone Conversations,Every day,91.65,19,07/2014,58.6036,98.8383,https://www.onetonline.org/link/details/53-1042.01
+Occupations (%),First-Line Supervisors of Material-Moving Machine and Vehicle Operators,Telephone Conversations,Every day,83.47,17,08/2023,45.4279,96.8396,https://www.onetonline.org/link/details/53-1043.00
+Occupations (%),First-Line Supervisors of Passenger Attendants,Telephone Conversations,Every day,90.97,14,08/2026,61.1078,98.4768,https://www.onetonline.org/link/details/53-1044.00
+Occupations (%),"Airline Pilots, Copilots, and Flight Engineers",Telephone Conversations,Every day,6.24,30,08/2021,1.3541,24.4053,https://www.onetonline.org/link/details/53-2011.00
+Occupations (%),Commercial Pilots,Telephone Conversations,Every day,53.79,19,08/2024,37.4969,69.3197,https://www.onetonline.org/link/details/53-2012.00
+Occupations (%),Air Traffic Controllers,Telephone Conversations,Every day,62.4,54,07/2014,51.3638,72.2818,https://www.onetonline.org/link/details/53-2021.00
+Occupations (%),Airfield Operations Specialists,Telephone Conversations,Every day,90.23,23,08/2021,59.2836,98.3199,https://www.onetonline.org/link/details/53-2022.00
+Occupations (%),Flight Attendants,Telephone Conversations,Every day,25.56,23,08/2021,5.9339,65.1332,https://www.onetonline.org/link/details/53-2031.00
+Occupations (%),"Ambulance Drivers and Attendants, Except Emergency Medical Technicians",Telephone Conversations,Every day,63.18,22,08/2026,32.1179,86.1510,https://www.onetonline.org/link/details/53-3011.00
+Occupations (%),Heavy and Tractor-Trailer Truck Drivers,Telephone Conversations,Every day,48.57,42,08/2022,26.9589,70.7259,https://www.onetonline.org/link/details/53-3032.00
+Occupations (%),Light Truck Drivers,Telephone Conversations,Every day,63.61,29,08/2023,43.1455,80.1085,https://www.onetonline.org/link/details/53-3033.00
+Occupations (%),"Bus Drivers, School",Telephone Conversations,Every day,4.82,32,08/2026,0.7537,25.2253,https://www.onetonline.org/link/details/53-3051.00
+Occupations (%),"Bus Drivers, Transit and Intercity",Telephone Conversations,Every day,17.92,34,08/2018,4.5245,50.1386,https://www.onetonline.org/link/details/53-3052.00
+Occupations (%),Shuttle Drivers and Chauffeurs,Telephone Conversations,Every day,39.94,22,08/2025,19.8934,64.0369,https://www.onetonline.org/link/details/53-3053.00
+Occupations (%),Locomotive Engineers,Telephone Conversations,Every day,43.08,20,08/2026,25.4804,62.6129,https://www.onetonline.org/link/details/53-4011.00
+Occupations (%),"Rail Yard Engineers, Dinkey Operators, and Hostlers",Telephone Conversations,Every day,34.74,29,08/2021,15.3290,61.0167,https://www.onetonline.org/link/details/53-4013.00
+Occupations (%),"Railroad Brake, Signal, and Switch Operators and Locomotive Firers",Telephone Conversations,Every day,55.57,16,08/2026,32.5146,76.4529,https://www.onetonline.org/link/details/53-4022.00
+Occupations (%),Subway and Streetcar Operators,Telephone Conversations,Every day,17.18,29,08/2021,6.9882,36.4107,https://www.onetonline.org/link/details/53-4041.00
+Occupations (%),Sailors and Marine Oilers,Telephone Conversations,Every day,76.32,15,08/2026,51.6000,90.6921,https://www.onetonline.org/link/details/53-5011.00
+Occupations (%),"Captains, Mates, and Pilots of Water Vessels",Telephone Conversations,Every day,58.98,84,08/2022,40.9954,74.8463,https://www.onetonline.org/link/details/53-5021.00
+Occupations (%),Motorboat Operators,Telephone Conversations,Every day,10.01,17,08/2023,1.3689,47.1226,https://www.onetonline.org/link/details/53-5022.00
+Occupations (%),Ship Engineers,Telephone Conversations,Every day,47.81,15,08/2024,23.5404,73.1585,https://www.onetonline.org/link/details/53-5031.00
+Occupations (%),Bridge and Lock Tenders,Telephone Conversations,Every day,57.89,19,08/2020,,,https://www.onetonline.org/link/details/53-6011.00
+Occupations (%),Parking Attendants,Telephone Conversations,Every day,40.06,23,07/2015,19.2706,65.1793,https://www.onetonline.org/link/details/53-6021.00
+Occupations (%),Automotive and Watercraft Service Attendants,Telephone Conversations,Every day,86.19,29,07/2016,53.4832,97.1323,https://www.onetonline.org/link/details/53-6031.00
+Occupations (%),Aircraft Service Attendants,Telephone Conversations,Every day,17.41,14,08/2026,2.6184,62.3080,https://www.onetonline.org/link/details/53-6032.00
+Occupations (%),Traffic Technicians,Telephone Conversations,Every day,77.14,12,08/2026,43.9054,93.5688,https://www.onetonline.org/link/details/53-6041.00
+Occupations (%),Aviation Inspectors,Telephone Conversations,Every day,93.68,16,08/2021,73.3167,98.7649,https://www.onetonline.org/link/details/53-6051.01
+Occupations (%),"Transportation Vehicle, Equipment and Systems Inspectors, Except Aviation",Telephone Conversations,Every day,72.65,13,08/2026,31.8349,93.7917,https://www.onetonline.org/link/details/53-6051.07
+Occupations (%),Passenger Attendants,Telephone Conversations,Every day,19.36,15,08/2026,3.0086,65.0024,https://www.onetonline.org/link/details/53-6061.00
+Occupations (%),Dredge Operators,Telephone Conversations,Every day,23.8,20,06/2008,8.6743,50.6644,https://www.onetonline.org/link/details/53-7031.00
+Occupations (%),Hoist and Winch Operators,Telephone Conversations,Every day,33.52,13,08/2026,8.1831,74.0358,https://www.onetonline.org/link/details/53-7041.00
+Occupations (%),Industrial Truck and Tractor Operators,Telephone Conversations,Every day,21.82,17,08/2021,9.1044,43.7535,https://www.onetonline.org/link/details/53-7051.00
+Occupations (%),Cleaners of Vehicles and Equipment,Telephone Conversations,Every day,25.98,16,08/2022,10.1723,52.1059,https://www.onetonline.org/link/details/53-7061.00
+Occupations (%),Recycling and Reclamation Workers,Telephone Conversations,Every day,22.89,29,07/2012,11.3835,40.6808,https://www.onetonline.org/link/details/53-7062.04
+Occupations (%),Machine Feeders and Offbearers,Telephone Conversations,Every day,6.26,38,07/2016,1.8256,19.3200,https://www.onetonline.org/link/details/53-7063.00
+Occupations (%),"Packers and Packagers, Hand",Telephone Conversations,Every day,25.4,22,08/2020,9.5734,52.2755,https://www.onetonline.org/link/details/53-7064.00
+Occupations (%),Stockers and Order Fillers,Telephone Conversations,Every day,52.95,30,08/2026,30.4097,74.3502,https://www.onetonline.org/link/details/53-7065.00
+Occupations (%),Gas Compressor and Gas Pumping Station Operators,Telephone Conversations,Every day,75.57,18,07/2017,55.1701,88.6030,https://www.onetonline.org/link/details/53-7071.00
+Occupations (%),"Pump Operators, Except Wellhead Pumpers",Telephone Conversations,Every day,64.54,29,08/2021,36.4024,85.2686,https://www.onetonline.org/link/details/53-7072.00
+Occupations (%),Wellhead Pumpers,Telephone Conversations,Every day,95.07,18,08/2019,74.1935,99.2322,https://www.onetonline.org/link/details/53-7073.00
+Occupations (%),Refuse and Recyclable Material Collectors,Telephone Conversations,Every day,29.74,19,08/2023,14.5729,51.2212,https://www.onetonline.org/link/details/53-7081.00
+Work context,Executive Secretaries and Executive Administrative Assistants,Telephone Conversations,Every day,99.12,45,07/2017,95.8340,99.8201,https://www.onetonline.org/link/details/43-6011.00
+Work context,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",Telephone Conversations,Every day,93.07,54,08/2019,75.1457,98.3533,https://www.onetonline.org/link/details/43-6014.00
+Work context,Executive Secretaries and Executive Administrative Assistants,E-Mail,Every day,97.26,45,07/2017,83.9699,99.5862,https://www.onetonline.org/link/details/43-6011.00
+Work context,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",E-Mail,Every day,92.91,53,08/2019,74.5353,98.3217,https://www.onetonline.org/link/details/43-6014.00
+Work context,Executive Secretaries and Executive Administrative Assistants,Face-to-Face Discussions with Individuals and Within Teams,Every day,74.13,44,07/2017,49.5829,89.3007,https://www.onetonline.org/link/details/43-6011.00
+Work context,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",Face-to-Face Discussions with Individuals and Within Teams,Every day,78.68,54,08/2019,56.6249,91.2567,https://www.onetonline.org/link/details/43-6014.00
+Work context,Executive Secretaries and Executive Administrative Assistants,Written Letters and Memos,Every day,38.47,45,07/2017,18.8886,62.6594,https://www.onetonline.org/link/details/43-6011.00
+Work context,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",Written Letters and Memos,Every day,53.29,54,08/2019,28.5458,76.5148,https://www.onetonline.org/link/details/43-6014.00
+Work context,Executive Secretaries and Executive Administrative Assistants,Contact With Others,Constant contact with others,80.41,45,07/2017,61.0992,91.4737,https://www.onetonline.org/link/details/43-6011.00
+Work context,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",Contact With Others,Constant contact with others,87.31,54,08/2019,60.4676,96.8682,https://www.onetonline.org/link/details/43-6014.00
+Work context,Executive Secretaries and Executive Administrative Assistants,Work With or Contribute to a Work Group or Team,Extremely important,76.11,45,07/2017,59.7837,87.2288,https://www.onetonline.org/link/details/43-6011.00
+Work context,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",Work With or Contribute to a Work Group or Team,Extremely important,62.0,54,08/2019,37.8670,81.3678,https://www.onetonline.org/link/details/43-6014.00
+Response distribution (%),Executive Secretaries and Executive Administrative Assistants,Telephone Conversations,Never,0.0,45,07/2017,,,https://www.onetonline.org/link/details/43-6011.00
+Response distribution (%),Executive Secretaries and Executive Administrative Assistants,Telephone Conversations,Once a year or more but not every month,0.0,45,07/2017,,,https://www.onetonline.org/link/details/43-6011.00
+Response distribution (%),Executive Secretaries and Executive Administrative Assistants,Telephone Conversations,Once a month or more but not every week,0.0,45,07/2017,,,https://www.onetonline.org/link/details/43-6011.00
+Response distribution (%),Executive Secretaries and Executive Administrative Assistants,Telephone Conversations,Once a week or more but not every day,0.88,45,07/2017,0.1799,4.1660,https://www.onetonline.org/link/details/43-6011.00
+Response distribution (%),Executive Secretaries and Executive Administrative Assistants,Telephone Conversations,Every day,99.12,45,07/2017,95.8340,99.8201,https://www.onetonline.org/link/details/43-6011.00
+Importance (1 to 5),Executive Secretaries and Executive Administrative Assistants,Manage and maintain executives' schedules.,Incumbent,4.38,109,07/2017,,,https://www.onetonline.org/link/details/43-6011.00
+Importance (1 to 5),Executive Secretaries and Executive Administrative Assistants,Process payroll information.,Incumbent,4.26,54,07/2017,,,https://www.onetonline.org/link/details/43-6011.00
+Importance (1 to 5),Executive Secretaries and Executive Administrative Assistants,Make travel arrangements for executives.,Incumbent,4.23,97,07/2017,,,https://www.onetonline.org/link/details/43-6011.00
+Importance (1 to 5),Executive Secretaries and Executive Administrative Assistants,"Prepare invoices, reports, memos, letters, financial statements, and other documents, using word processing, spreadsheet, database, or presentation software.",Incumbent,4.17,138,07/2017,,,https://www.onetonline.org/link/details/43-6011.00
+BLS,Executive Secretaries and Executive Administrative Assistants,Employment,,"489,300",,2025,,,https://www.onetonline.org/link/summary/43-6011.00
+BLS,Executive Secretaries and Executive Administrative Assistants,Annual openings,,"43,300",,2025-35,,,https://www.onetonline.org/link/summary/43-6011.00
+BLS,Executive Secretaries and Executive Administrative Assistants,Annual median,,"$76,590",,2025,,,https://www.onetonline.org/link/summary/43-6011.00
+Annual pay,Executive Secretaries and Executive Administrative Assistants,Florida,25th,"$51,590",,2025,,,https://www.onetonline.org/link/localwages/43-6011.00?st=FL
+Annual pay,Executive Secretaries and Executive Administrative Assistants,Florida,Median,"$64,710",,2025,,,https://www.onetonline.org/link/localwages/43-6011.00?st=FL
+Annual pay,Executive Secretaries and Executive Administrative Assistants,Florida,75th,"$81,190",,2025,,,https://www.onetonline.org/link/localwages/43-6011.00?st=FL
+Annual pay,Executive Secretaries and Executive Administrative Assistants,Colorado,25th,"$57,920",,2025,,,https://www.onetonline.org/link/localwages/43-6011.00?st=CO
+Annual pay,Executive Secretaries and Executive Administrative Assistants,Colorado,Median,"$65,850",,2025,,,https://www.onetonline.org/link/localwages/43-6011.00?st=CO
+Annual pay,Executive Secretaries and Executive Administrative Assistants,Colorado,75th,"$82,620",,2025,,,https://www.onetonline.org/link/localwages/43-6011.00?st=CO
+Annual pay,Executive Secretaries and Executive Administrative Assistants,Georgia,25th,"$58,930",,2025,,,https://www.onetonline.org/link/localwages/43-6011.00?st=GA
+Annual pay,Executive Secretaries and Executive Administrative Assistants,Georgia,Median,"$68,290",,2025,,,https://www.onetonline.org/link/localwages/43-6011.00?st=GA
+Annual pay,Executive Secretaries and Executive Administrative Assistants,Georgia,75th,"$81,080",,2025,,,https://www.onetonline.org/link/localwages/43-6011.00?st=GA
+Annual pay,Executive Secretaries and Executive Administrative Assistants,Ohio,25th,"$57,640",,2025,,,https://www.onetonline.org/link/localwages/43-6011.00?st=OH
+Annual pay,Executive Secretaries and Executive Administrative Assistants,Ohio,Median,"$69,600",,2025,,,https://www.onetonline.org/link/localwages/43-6011.00?st=OH
+Annual pay,Executive Secretaries and Executive Administrative Assistants,Ohio,75th,"$82,460",,2025,,,https://www.onetonline.org/link/localwages/43-6011.00?st=OH
+Annual pay,Executive Secretaries and Executive Administrative Assistants,North Carolina,25th,"$58,480",,2025,,,https://www.onetonline.org/link/localwages/43-6011.00?st=NC
+Annual pay,Executive Secretaries and Executive Administrative Assistants,North Carolina,Median,"$70,140",,2025,,,https://www.onetonline.org/link/localwages/43-6011.00?st=NC
+Annual pay,Executive Secretaries and Executive Administrative Assistants,North Carolina,75th,"$83,260",,2025,,,https://www.onetonline.org/link/localwages/43-6011.00?st=NC
+Annual pay,Executive Secretaries and Executive Administrative Assistants,Arizona,25th,"$57,910",,2025,,,https://www.onetonline.org/link/localwages/43-6011.00?st=AZ
+Annual pay,Executive Secretaries and Executive Administrative Assistants,Arizona,Median,"$70,770",,2025,,,https://www.onetonline.org/link/localwages/43-6011.00?st=AZ
+Annual pay,Executive Secretaries and Executive Administrative Assistants,Arizona,75th,"$84,040",,2025,,,https://www.onetonline.org/link/localwages/43-6011.00?st=AZ
+Annual pay,Executive Secretaries and Executive Administrative Assistants,Texas,25th,"$58,790",,2025,,,https://www.onetonline.org/link/localwages/43-6011.00?st=TX
+Annual pay,Executive Secretaries and Executive Administrative Assistants,Texas,Median,"$71,990",,2025,,,https://www.onetonline.org/link/localwages/43-6011.00?st=TX
+Annual pay,Executive Secretaries and Executive Administrative Assistants,Texas,75th,"$87,040",,2025,,,https://www.onetonline.org/link/localwages/43-6011.00?st=TX
+Annual pay,Executive Secretaries and Executive Administrative Assistants,Illinois,25th,"$57,590",,2025,,,https://www.onetonline.org/link/localwages/43-6011.00?st=IL
+Annual pay,Executive Secretaries and Executive Administrative Assistants,Illinois,Median,"$74,390",,2025,,,https://www.onetonline.org/link/localwages/43-6011.00?st=IL
+Annual pay,Executive Secretaries and Executive Administrative Assistants,Illinois,75th,"$93,180",,2025,,,https://www.onetonline.org/link/localwages/43-6011.00?st=IL
+Annual pay,Executive Secretaries and Executive Administrative Assistants,Pennsylvania,25th,"$59,890",,2025,,,https://www.onetonline.org/link/localwages/43-6011.00?st=PA
+Annual pay,Executive Secretaries and Executive Administrative Assistants,Pennsylvania,Median,"$75,270",,2025,,,https://www.onetonline.org/link/localwages/43-6011.00?st=PA
+Annual pay,Executive Secretaries and Executive Administrative Assistants,Pennsylvania,75th,"$85,970",,2025,,,https://www.onetonline.org/link/localwages/43-6011.00?st=PA
+Annual pay,Executive Secretaries and Executive Administrative Assistants,Washington,25th,"$72,670",,2025,,,https://www.onetonline.org/link/localwages/43-6011.00?st=WA
+Annual pay,Executive Secretaries and Executive Administrative Assistants,Washington,Median,"$79,250",,2025,,,https://www.onetonline.org/link/localwages/43-6011.00?st=WA
+Annual pay,Executive Secretaries and Executive Administrative Assistants,Washington,75th,"$90,570",,2025,,,https://www.onetonline.org/link/localwages/43-6011.00?st=WA
+Annual pay,Executive Secretaries and Executive Administrative Assistants,New York,25th,"$68,470",,2025,,,https://www.onetonline.org/link/localwages/43-6011.00?st=NY
+Annual pay,Executive Secretaries and Executive Administrative Assistants,New York,Median,"$80,640",,2025,,,https://www.onetonline.org/link/localwages/43-6011.00?st=NY
+Annual pay,Executive Secretaries and Executive Administrative Assistants,New York,75th,"$100,400",,2025,,,https://www.onetonline.org/link/localwages/43-6011.00?st=NY
+Annual pay,Executive Secretaries and Executive Administrative Assistants,California,25th,"$72,110",,2025,,,https://www.onetonline.org/link/localwages/43-6011.00?st=CA
+Annual pay,Executive Secretaries and Executive Administrative Assistants,California,Median,"$89,000",,2025,,,https://www.onetonline.org/link/localwages/43-6011.00?st=CA
+Annual pay,Executive Secretaries and Executive Administrative Assistants,California,75th,"$107,090",,2025,,,https://www.onetonline.org/link/localwages/43-6011.00?st=CA
